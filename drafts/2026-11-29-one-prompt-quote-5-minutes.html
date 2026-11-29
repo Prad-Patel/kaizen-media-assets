@@ -1,0 +1,91 @@
+<p>A customer emails asking what a job will cost. You open last month's quote, copy it into a new document, retype the address, hunt for your current prices, add up the lines, check the VAT, fix the formatting, and an hour later it goes out. We'd tell any client the same thing: that hour is the easiest hour in the business to win back. With ChatGPT or Claude and one well-built prompt, the same quote takes about five minutes to check and send.</p>
+
+<p>This guide gives you the exact prompt, shows you how to set it up once so it uses your prices rather than guesses, and works through what it could save you in a normal month.</p>
+
+<h2>Why quotes eat so much time</h2>
+
+<p>The quote itself is rarely the hard part. The time goes on the bits around it: finding the last version, reading the enquiry properly, working out what the customer actually asked for, pulling the right prices, laying it out neatly and writing a covering note that does not sound like a robot. None of that needs your judgement, and all of it is exactly what AI assistants are good at.</p>
+
+<p>It also tends to happen at the worst time. In the <a href="https://www.electricaltimes.co.uk/uk-tradespeople-losing-ten-working-weeks-a-year-to-admin-they-could-automate-survey-finds/" target="_blank" rel="noopener">UK Admin Drain Report 2026</a>, a survey of 167 UK small business owners, respondents lost an average of 8 hours a week to repetitive admin, and 77% of the trades businesses in it said they do that admin in the evenings, after the working day. Quotes are a big part of that pile, and they are the part that wins you new work.</p>
+
+<h2>Speed wins the job, not just the evening back</h2>
+
+<p>Saving time is the obvious payoff. The bigger one is that a faster quote is more likely to land. Research published in the <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank" rel="noopener">Harvard Business Review</a>, based on 1.25 million leads, found that firms which got back to an enquiry within an hour were nearly seven times as likely to have a meaningful conversation with the customer as firms that waited even an hour longer. The same study found that the average response time was 42 hours.</p>
+
+<p>That research measured first replies rather than finished quotes, but the lesson carries over. If your quote arrives the same afternoon and a competitor's arrives on Thursday, you are the one the customer is already talking to.</p>
+
+<h2>The one-off setup: about 20 minutes</h2>
+
+<p>The trick that makes this work is giving the AI your real numbers once, so it never has to invent a price. Do this before you write a single quote.</p>
+
+<ol>
+<li><strong>Make a price list.</strong> One simple list of what you charge: day rates or hourly rates, fixed-price jobs, materials with your markup, call-out or delivery fees, minimum charges, and whether you are VAT registered. A spreadsheet export or a typed list both work.</li>
+<li><strong>Grab one good past quote.</strong> Pick a quote you were happy with. This shows the AI your layout, your tone and the terms you always include, such as payment terms and how long the quote is valid.</li>
+<li><strong>Put both somewhere it can reuse them.</strong> In Claude, create a Project and add the price list and past quote as project files. In ChatGPT, create a project or a custom GPT and upload them there. Then you never paste them again.</li>
+</ol>
+
+<p>From then on, each new quote is a copy and paste of the customer's enquiry plus the prompt below.</p>
+
+<h2>The simple prompt</h2>
+
+<p>This is the version on our video and slides. Paste it into the project you set up, then paste the enquiry underneath:</p>
+
+<blockquote><p>Turn this customer enquiry into a finished, itemised quote using only the prices in my price list. Lay it out like my example quote, add the total, and flag anything you had to assume. Then write a short, friendly covering email.</p></blockquote>
+
+<p>That is enough to get a usable draft. It works because it does three things at once: it ties the AI to your prices, it gives it a format to copy, and it asks it to show its assumptions instead of hiding them.</p>
+
+<h2>The detailed prompt</h2>
+
+<p>If you send a lot of quotes, use this fuller version. It is built the way we teach clients to prompt: a clear role and goal, your own information in labelled blocks, hard rules kept separate from preferences, an exact output layout, and a step where the AI asks before it guesses.</p>
+
+<blockquote>
+<p><strong>Role and goal.</strong> You are the quoting assistant for my business. Your job is to turn a customer enquiry into a finished, itemised quote I can check and send in under five minutes.</p>
+<p><strong>My business</strong><br>[Business name, what you do, where you work, and who your customers usually are]</p>
+<p><strong>My price list</strong><br>[Paste or attach your rates, fixed prices, materials and markup, call-out or delivery fees, minimum charge, and VAT status]</p>
+<p><strong>My example quote</strong><br>[Paste or attach one past quote you were happy with]</p>
+<p><strong>The enquiry</strong><br>[Paste the customer's email, message or call notes]</p>
+<p><strong>Hard rules</strong><br>
+1. Use only prices from my price list. Never invent, estimate or round a price.<br>
+2. If a line item is not on my price list, add it as "PRICE NEEDED" with no figure.<br>
+3. Show VAT as a separate line only if my price list says I am VAT registered.<br>
+4. Do not promise dates, guarantees or discounts unless they are in my example quote.</p>
+<p><strong>Preferences</strong><br>
+Plain English, no jargon. Friendly but brief. Group items in the order the work would happen. Round quantities up, not down.</p>
+<p><strong>Output layout</strong><br>
+1. Quote heading: customer name, job address or reference, date, and quote valid for [30] days.<br>
+2. A table with columns: Item, Quantity, Unit price, Line total.<br>
+3. Subtotal, VAT if applicable, and Total.<br>
+4. "What's included" and "What's not included", three bullets each at most.<br>
+5. Payment terms copied from my example quote.<br>
+6. A list headed "Assumptions to check" with every assumption you made.<br>
+7. A covering email of no more than 120 words.</p>
+<p><strong>Before you start.</strong> Ask me up to five questions about anything in the enquiry that is unclear or that would change the price. Do not guess. Wait for my answers, then write the quote.</p>
+</blockquote>
+
+<p><strong>Why it is built this way.</strong> The hard rules stop the single biggest risk, which is the AI making up a plausible-looking price. "PRICE NEEDED" turns a gap into something you can see instead of something you miss. The fixed layout means every quote looks the same, so you can check one in seconds. And the questions step catches the things a customer forgot to mention, such as access, sizes or deadlines, before they turn into an awkward second quote.</p>
+
+<h2>What it could save you</h2>
+
+<p>Here is our own illustrative example, so swap in your numbers. Say you write five quotes a week, and each one takes about an hour the old way. With the setup above, each one takes about five minutes to paste, answer a couple of questions and check. That is 55 minutes saved per quote:</p>
+
+<ul>
+<li>5 quotes x 55 minutes = about 4.6 hours a week</li>
+<li>Over a month, that is roughly 20 hours</li>
+<li>If your time is worth £40 an hour, that is around £800 of time a month you can spend on paid work, or on not working at 10pm</li>
+</ul>
+
+<p>On those assumptions, the setup pays for itself with the first quote. Both tools have free tiers you can test the prompt on, and ChatGPT Plus and Claude Pro are each about £20 a month in the UK at the time of writing. Check current prices on <a href="https://openai.com/chatgpt/pricing/" target="_blank" rel="noopener">ChatGPT's pricing page</a> or <a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude's pricing page</a> before you sign up.</p>
+
+<h2>Three things to check before you hit send</h2>
+
+<ul>
+<li><strong>Every price against your list.</strong> The rules make this rare, but you are the one signing the quote. A ten second scan of the table is enough.</li>
+<li><strong>The "Assumptions to check" list.</strong> This is where the value is. If it says it assumed standard access or a single visit, make sure that is true.</li>
+<li><strong>Customer details.</strong> Only paste what the quote needs. Name, job address and the enquiry are fine; bank details and anything sensitive are not needed.</li>
+</ul>
+
+<h2>Where this fits</h2>
+
+<p>One prompt is the quickest win, and for many businesses it is all they need. If you quote dozens of jobs a week, the next step is an online quote calculator on your website that prices common jobs instantly and sends you the enquiry already filled in. That is something we build for clients, and the price list you make today is the first piece of it.</p>
+
+<p>Start small: make the price list this week, run your next enquiry through the simple prompt, and time it. If it comes back in five minutes and reads like you wrote it, you have just found your evenings again.</p>

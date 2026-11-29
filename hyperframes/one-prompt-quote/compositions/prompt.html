@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ck-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ck-title .b { color: var(--blue, #2E7CF6); }
+    .ck-row { position: absolute; left: 80px; width: 840px; display: flex; gap: 28px; align-items: flex-start; background: #fff; border-radius: 26px; padding: 28px 32px; box-shadow: 0 10px 28px rgba(10,22,40,.08); }
+    .ck-num { flex: 0 0 70px; height: 70px; border-radius: 50%; background: var(--blue, #2E7CF6); color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 40px; display: flex; align-items: center; justify-content: center; }
+    .ck-h { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -.01em; line-height: 1.1; }
+    .ck-d { margin-top: 8px; font-size: 32px; line-height: 1.3; color: #3B4A63; }
+    #st-prompt { position: absolute; left: 80px; width: 840px; top: 330px; background: var(--navy, #0A1628); color: #fff; border-radius: 26px; padding: 34px 40px; font-size: 38px; line-height: 1.38; }
+    #st-prompt .lab { font-weight: 600; font-size: 28px; letter-spacing: .12em; text-transform: uppercase; color: var(--teal, #34D3A6); margin-bottom: 10px; }
+    #st-prompt .f { color: #8FB8FF; }
+  </style>
+  <div id="root" data-composition-id="prompt" data-width="1080" data-height="1920">
+    <div class="ck-title" id="p-title">Paste <span class="b">this.</span></div>
+    <div id="st-prompt"><div class="lab">The simple prompt</div>&ldquo;Turn this customer enquiry into a finished, itemised quote using <span class="f">only the prices in my price list.</span> Lay it out like my example quote, add the total, and <span class="f">flag anything you had to assume.</span> Then write a short, friendly covering email.&rdquo;</div>
+    <div id="p-note">The detailed prompt is on our blog.</div>
+    <div class="ck-row" id="p-r1" style="top: 870px"><div class="ck-num" style="background:#0E8F6B">&#10003;</div><div><div class="ck-h">Check prices. Check assumptions.</div><div class="ck-d">Then hit send.</div></div></div>
+  </div>
+  <style>#p-note { position: absolute; left: 80px; top: 790px; font-size: 32px; font-weight: 600; color: #3B4A63; }</style>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#st-prompt", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.3);
+    tl.fromTo("#p-note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.5);
+    tl.fromTo("#p-r1", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 5.8);
+    tl.to(["#p-title", "#st-prompt", "#p-note", "#p-r1"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 9.6);
+    window.__timelines["prompt"] = tl;
+  </script>
+</template>
