@@ -5,13 +5,14 @@
    "type": "cover",
    "kicker": "Wispr Flow how-to",
    "title": [
-    "Wispr Flow:",
+    "{logo} Wispr Flow:",
     "say it, don't type it,",
     "2 hours back a week."
    ],
    "subtitle": "The dictation app we use at Kaizen, in every app you type in.",
    "icon": "phone",
-   "highlight": "Simple prompt on slide 7"
+   "highlight": "Simple prompt on slide 7",
+   "inline_logo": "/home/user/kaizen-media-assets/brand/logos/wisprflow-mark.png"
   },
   {
    "type": "item",
@@ -25,14 +26,16 @@
    "label": "Why Wispr Flow, not the mic button",
    "detail": "It types wherever your cursor is: Gmail, Outlook, WhatsApp, your job software, ChatGPT. It tidies up as you go and learns the names it gets wrong. Mac, Windows, iPhone and Android.",
    "start": "No copying and pasting between apps.",
-   "icon": "repeat"
+   "icon": "repeat",
+   "logo": "/home/user/kaizen-media-assets/brand/logos/wisprflow-mark.png"
   },
   {
    "type": "item",
    "label": "Step 1: Install and hold one key",
    "detail": "Click where you would type, hold Fn on a Mac (Ctrl + Windows key on a PC), talk, let go. On iPhone it is a keyboard: switch to it with the globe key.",
    "start": "Start on the free plan to see if it suits you.",
-   "icon": "phone"
+   "icon": "phone",
+   "logo": "/home/user/kaizen-media-assets/brand/logos/wisprflow-mark.png"
   },
   {
    "type": "item",

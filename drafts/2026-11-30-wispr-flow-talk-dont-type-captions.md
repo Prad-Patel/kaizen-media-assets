@@ -10,6 +10,7 @@ service: /automate/
 Hook type: we-claim + tool + time payoff (how-to), tool named first.
 Sources: Stanford News 24 Aug 2016 (speech ~3x faster than phone typing); Wispr blog "Speak 4x faster than you type" (40 wpm typing vs 150+ speaking, via search); Zack Proser review (90 wpm typist, ~180 wpm with Flow, via search); American Express / Small Business Saturday UK via Startups Magazine (1,000 owners, 11 h/week admin); Wispr docs via search (Fn / Ctrl+Win push-to-talk, iPhone Flow keyboard via globe key, Dictionary, Snippets, Privacy Mode off by default); pricing via third-party pages (free 2,000 words/week desktop, Pro $15/month or $12/month annual). wisprflow.ai itself is unreachable from the session. 2 h/week and ~100 h/year are our own labelled illustration.
 Prompt rule: simple prompt on slide 7, detailed prompt in the blog.
+Assets r2 (Wispr Flow logo added at Prad's request, logo saved as brand/logos/wisprflow-mark.png): doc/..-r2.pdf, video/..-r2.mp4, image/..-3x2-r2.jpg, -4x5-r2.jpg.
 Format: carousel PDF (10 pages) for LinkedIn personal profile; carousel video (64.8s, silent) for Instagram and TikTok; 4:5 cover for X and as reel/TikTok cover; 3:2 cover for blog and Google Business.
 
 ## LinkedIn (personal profile, carousel PDF)
