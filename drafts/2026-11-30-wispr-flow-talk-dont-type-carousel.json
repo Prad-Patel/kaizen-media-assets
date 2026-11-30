@@ -1,0 +1,87 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Wispr Flow how-to",
+   "title": [
+    "Wispr Flow:",
+    "say it, don't type it,",
+    "2 hours back a week."
+   ],
+   "subtitle": "The dictation app we use at Kaizen, in every app you type in.",
+   "icon": "phone",
+   "highlight": "Simple prompt on slide 7"
+  },
+  {
+   "type": "item",
+   "label": "Why talk instead of type",
+   "detail": "In a Stanford test, speaking was about 3x faster than typing on a phone keyboard. UK owners spend about 11 hours a week on admin (American Express survey of 1,000 owners, 2026), and much of that is writing.",
+   "start": "You already know what you want to say.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Why Wispr Flow, not the mic button",
+   "detail": "It types wherever your cursor is: Gmail, Outlook, WhatsApp, your job software, ChatGPT. It tidies up as you go and learns the names it gets wrong. Mac, Windows, iPhone and Android.",
+   "start": "No copying and pasting between apps.",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Install and hold one key",
+   "detail": "Click where you would type, hold Fn on a Mac (Ctrl + Windows key on a PC), talk, let go. On iPhone it is a keyboard: switch to it with the globe key.",
+   "start": "Start on the free plan to see if it suits you.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Talk it out, messily",
+   "detail": "\"Hi Sarah, we can do the 14th, not the 12th, the worktop's late, price stays the same, could you clear the cupboards the night before.\" Say it like you would on the phone.",
+   "start": "It comes out as a tidy email.",
+   "icon": "followup"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Teach it your words",
+   "detail": "Add customer names, road names and products to the Dictionary so it stops mishearing them. Set up Snippets for things you type every day, like your booking link.",
+   "start": "Ten minutes once, better every day after.",
+   "icon": "task"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Longer reply? Add the prompt",
+   "detail": "Dictate your rough thoughts into ChatGPT or Claude, then finish with:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Turn what I just said into a short, friendly email to the customer, in British English. Keep every fact and date exactly as I said them. If anything is missing, ask me first.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "What it could give back",
+   "detail": "Say 3 of those 11 admin hours are typing. At about 3x the speed, that is roughly 1 hour of talking, so around 2 hours a week back, close to 100 hours a year. Illustrative, so time yours.",
+   "start": "And it gets done in the day, not at 9pm.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "Your audio goes to the cloud to be transcribed. Privacy Mode stops it being stored, but it is off by default, so switch it on. Then check names, dates and prices before you send.",
+   "start": "Flow writes it, you sign it off.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": [
+    "Hold the key.",
+    "Talk it out.",
+    "Check it."
+   ],
+   "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "What's the one email you always put off writing?",
+   "icon": "target"
+  }
+ ]
+}
