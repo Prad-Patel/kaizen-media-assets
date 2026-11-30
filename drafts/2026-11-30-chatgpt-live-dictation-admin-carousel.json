@@ -1,0 +1,87 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ChatGPT how-to",
+   "title": [
+    "ChatGPT dictation:",
+    "say it, don't type it,",
+    "2 hours back a week."
+   ],
+   "subtitle": "New on every plan, free included, since 18 November.",
+   "icon": "phone",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "Why talk instead of type",
+   "detail": "In a Stanford test, speaking was about 3x faster than typing on a phone keyboard. UK owners spend about 11 hours a week on admin (American Express survey of 1,000 owners, 2026), and much of that is writing.",
+   "start": "You already know what you want to say.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "What changed on 18 November",
+   "detail": "ChatGPT's Live Dictation now shows your words on screen as you speak, and the old 10-minute limit is gone. All plans, free included, on iPhone, Android, web and desktop.",
+   "start": "Not showing yet? Update the app. It is rolling out in stages.",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Tap the microphone",
+   "detail": "It is the small mic in the message box. Not the Voice button next to it: that starts a spoken chat where ChatGPT talks back.",
+   "start": "Mic = your words as text. Voice = a conversation.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Talk it out, messily",
+   "detail": "Say everything in whatever order it comes. \"The kitchen job, we can do the 14th not the 12th, worktop's late, price stays the same.\" Ums and restarts are fine.",
+   "start": "Parked or walking. Never while driving.",
+   "icon": "followup"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Finish with the simple prompt",
+   "detail": "Say it at the end, or paste it:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Turn what I just said into a short, friendly email to the customer, in British English. Keep every fact and date exactly as I said them. If anything is missing, ask me first.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Check, then send",
+   "detail": "Read the text before you send it to ChatGPT and fix any misheard names. Then read the draft, tweak anything that isn't you, and copy it into your email.",
+   "start": "Swap \"email\" for job notes, a staff message or a supplier order.",
+   "icon": "task"
+  },
+  {
+   "type": "item",
+   "label": "What it could give back",
+   "detail": "Say 3 of those 11 admin hours are typing. At about 3x the speed, that is roughly 1 hour of talking, so around 2 hours a week back, close to 100 hours a year. Illustrative, so time yours.",
+   "start": "And it gets done in the day, not at 9pm.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "Live text is not live editing: say \"scratch that\" and it stays in the transcript, so check names, dates and prices every time. Don't read out card numbers or sensitive customer details.",
+   "start": "ChatGPT drafts it, you sign it off.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": [
+    "Tap the mic.",
+    "Talk it out.",
+    "Check it."
+   ],
+   "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "What's the one email you always put off writing?",
+   "icon": "target"
+  }
+ ]
+}
