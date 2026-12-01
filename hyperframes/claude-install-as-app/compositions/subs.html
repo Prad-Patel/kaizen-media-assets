@@ -1,0 +1,15 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; }
+    .sb { position: absolute; left: 90px; width: 840px; top: 1230px; text-align: center; opacity: 0; }
+    .sb span { display: inline-block; background: rgba(10,22,40,.88); color: #fff; font-weight: 600; font-size: 42px; line-height: 1.3; padding: 14px 26px; border-radius: 18px; }
+  </style>
+  <div id="root" data-composition-id="subs" data-width="1080" data-height="1920">
+    <div class="sb" id="sb0"><span>So, Claude can now turn one sentence into your own desktop app.</span></div><div class="sb" id="sb1"><span>It&rsquo;s called Install as app, and it&rsquo;s on every plan, even the free one.</span></div><div class="sb" id="sb2"><span>Here&rsquo;s the one we&rsquo;d build first: a morning briefing.</span></div><div class="sb" id="sb3"><span>Open the Claude desktop app and paste this.</span></div><div class="sb" id="sb4"><span>Build me a morning briefing app. Show today&rsquo;s calendar,</span></div><div class="sb" id="sb5"><span>any customer emails I haven&rsquo;t replied to in two days, and the three things I should do first.</span></div><div class="sb" id="sb6"><span>Have a play with it, then hit Share, and Install as app.</span></div><div class="sb" id="sb7"><span>And that&rsquo;s it, it&rsquo;s got its own icon, sitting right there on your desktop.</span></div><div class="sb" id="sb8"><span>If your morning check takes fifteen minutes and this gets it down to three,</span></div><div class="sb" id="sb9"><span>that&rsquo;s about an hour back every week.</span></div><div class="sb" id="sb10"><span>So what would you build first? The detailed prompt&rsquo;s on our blog.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#sb0",{opacity:1},0.20); tl.set("#sb0",{opacity:0},5.70); tl.set("#sb1",{opacity:1},5.72); tl.set("#sb1",{opacity:0},9.88); tl.set("#sb2",{opacity:1},9.90); tl.set("#sb2",{opacity:0},13.35); tl.set("#sb3",{opacity:1},13.37); tl.set("#sb3",{opacity:0},15.98); tl.set("#sb4",{opacity:1},16.00); tl.set("#sb4",{opacity:0},19.14); tl.set("#sb5",{opacity:1},19.16); tl.set("#sb5",{opacity:0},24.56); tl.set("#sb6",{opacity:1},24.58); tl.set("#sb6",{opacity:0},28.50); tl.set("#sb7",{opacity:1},28.52); tl.set("#sb7",{opacity:0},32.82); tl.set("#sb8",{opacity:1},32.84); tl.set("#sb8",{opacity:0},36.79); tl.set("#sb9",{opacity:1},36.81); tl.set("#sb9",{opacity:0},39.10); tl.set("#sb10",{opacity:1},39.12); tl.set("#sb10",{opacity:0},43.30);
+    window.__timelines["subs"] = tl;
+  </script>
+</template>

@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ck-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ck-title .b { color: var(--blue, #2E7CF6); }
+    #st-prompt { position: absolute; left: 80px; width: 840px; top: 440px; background: var(--navy, #0A1628); color: #fff; border-radius: 26px; padding: 34px 40px; font-size: 40px; line-height: 1.38; }
+    #st-prompt .lab { font-weight: 600; font-size: 28px; letter-spacing: .12em; text-transform: uppercase; color: var(--teal, #34D3A6); margin-bottom: 10px; }
+    #st-prompt .f { color: #FFFFFF; }
+    #p-note { position: absolute; left: 80px; top: 1090px; font-size: 32px; font-weight: 600; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="prompt" data-width="1080" data-height="1920">
+    <div class="ck-title" id="p-title">Build this first: <span class="b">a morning briefing.</span></div>
+    <div id="st-prompt"><div class="lab">Paste into Claude desktop</div>&ldquo;Build me a morning briefing app. When I open it, show <span class="f" id="f1">today&rsquo;s calendar,</span> <span class="f" id="f2">any customer emails I haven&rsquo;t replied to in the last two days,</span> and <span class="f" id="f3">the three things I should do first.</span> Keep it on one screen.&rdquo;</div>
+    <div id="p-note">The detailed prompt is on our blog.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#st-prompt", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 2.1);
+    tl.set(["#f1", "#f2", "#f3"], { color: "#FFFFFF" }, 0);
+    tl.to("#f1", { color: "#34D3A6", duration: 0.3 }, 7.9);
+    tl.to("#f2", { color: "#34D3A6", duration: 0.3 }, 9.35);
+    tl.to("#f3", { color: "#34D3A6", duration: 0.3 }, 12.65);
+    tl.fromTo("#p-note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 5.0);
+    tl.to(["#p-title", "#st-prompt", "#p-note"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 14.48);
+    window.__timelines["prompt"] = tl;
+  </script>
+</template>

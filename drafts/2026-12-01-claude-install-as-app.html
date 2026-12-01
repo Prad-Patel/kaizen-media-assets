@@ -1,0 +1,88 @@
+<p>Every morning starts the same way in most small businesses. You open your inbox, scroll back through yesterday to see who is still waiting for a reply, flick over to the calendar, then scribble a to-do list on whatever is nearest. Fifteen minutes later you have not done any actual work yet. Claude can now turn one prompt into a small app that does that round-up for you, sits on your desktop with its own icon, and opens with a single click.</p>
+
+<p>Anthropic launched the feature, called "Install as app", on 24 November 2026. We have been building tools as Claude artifacts for a while (our tax paperwork chaser for an accountancy client took about two hours), and this is the change that makes them feel like real software rather than something buried in a chat. Here is what it does, how to build your first app, and what it could save you.</p>
+
+<h2>What "Install as app" actually does</h2>
+
+<p>An artifact is the interactive thing Claude builds alongside a chat: a calculator, a tracker, a dashboard, a small web page. Until now it lived inside Claude. According to <a href="https://claude.com/resources/articles/install-as-app" target="_blank" rel="noopener">Anthropic's announcement</a>, an installed artifact now gets its own icon and opens in its own window on a Mac or Windows computer, just like any other program.</p>
+
+<p>Three things make it more than a shortcut:</p>
+<ul>
+<li><strong>It can use Claude and your connectors.</strong> An app can read from the tools you have connected to Claude, such as your calendar and email, and ask Claude to summarise or sort what it finds.</li>
+<li><strong>It can get your attention.</strong> With your permission, an installed app can send notifications and sit in your menu bar or system tray.</li>
+<li><strong>It updates itself.</strong> When you ask Claude to change the artifact, the installed app picks up the change. There is nothing to package, sign or reinstall, and no API key or separate login, because it runs on your Claude account.</li>
+</ul>
+
+<p>Anthropic's own examples include "a meeting prep page that regularly pulls from their calendar and email" and "a tracker for the orders that need to ship that day". Those are exactly the jobs that eat a small business owner's morning.</p>
+
+<h2>Who can use it today</h2>
+
+<p>Install as app is rolling out in beta on all Claude plans, including Free, in the Claude desktop app for Mac and Windows. It is not available on the web version, on phones or on Linux, as <a href="https://thenextweb.com/news/claude-install-as-app-artifacts-mac-windows-desktop" target="_blank" rel="noopener">The Next Web's coverage</a> also notes. It is on by default for Team plans, and switched off on Enterprise until an owner turns it on.</p>
+
+<p>A few limits worth knowing before you start. You need to be online and signed in to Claude to open an app. Anything the app asks Claude to do counts towards your plan's usage limits. Claude Docs, Slides and Sheets cannot be installed. Because it is a beta and rolling out gradually, the option may take a few days to appear on your account, so update the desktop app first.</p>
+
+<h2>Build your first app: a morning briefing in one prompt</h2>
+
+<p>The quickest win for most owners is a morning briefing app: one window that shows today's appointments, the customer emails still waiting for a reply, and a short list of what to do first. Here is how to build it.</p>
+
+<ol>
+<li><strong>Update Claude for Mac or Windows</strong> and sign in.</li>
+<li><strong>Connect your calendar and email.</strong> In Claude's settings, open Connectors and switch on Google Calendar and Gmail (or the Microsoft equivalents if you use Outlook). Check what your plan includes here, as connector options vary by plan.</li>
+<li><strong>Paste the simple prompt below</strong> into a new chat.</li>
+<li><strong>Try it as an artifact first.</strong> Click around, then ask Claude for any changes in plain English ("make the email list shorter", "add tomorrow's first appointment").</li>
+<li><strong>Click Share, then "Install as app".</strong> It lands in your Applications folder on a Mac, or in the Start menu on Windows.</li>
+</ol>
+
+<p>The simple prompt:</p>
+
+<blockquote><p>Build me a morning briefing app. When I open it, show today's calendar, any customer emails I haven't replied to in the last two days, and the three things I should do first. Keep it on one screen.</p></blockquote>
+
+<p>When Claude asks for permission to read your calendar and email, say yes only for what the app needs. If you would like it to nudge you, give it permission to send a notification. That is the whole build.</p>
+
+<h2>What it could save you</h2>
+
+<p>Admin is where the hours go. In the <a href="https://www.electricaltimes.co.uk/uk-tradespeople-losing-ten-working-weeks-a-year-to-admin-they-could-automate-survey-finds/" target="_blank" rel="noopener">UK Admin Drain Report 2026</a>, a survey of 167 UK small business owners, respondents said they lose an average of 8 hours a week to repetitive admin. The morning round-up is a small but daily slice of that.</p>
+
+<p>Here is our worked example, so you can swap in your own numbers. Say checking the inbox and calendar and deciding what to do first takes you 15 minutes each morning. If the app cuts that to about 3 minutes of reading and deciding, you save 12 minutes a day. Over a five-day week that is an hour, and over a 48-week working year it is about 48 hours, more than a full working week back. Those are illustrative figures, not a promise, but the arithmetic is easy to test: time yourself on Monday without the app and on Friday with it.</p>
+
+<p>The other gain is harder to put a number on. A briefing that flags the customer who has waited two days for a reply is a briefing that stops a job slipping through the cracks.</p>
+
+<h2>Three more apps worth building</h2>
+
+<p>Once the first one works, the same pattern fits plenty of other daily jobs. A few we would suggest to a client:</p>
+<ul>
+<li><strong>A job price calculator.</strong> Materials, labour hours, your margin and VAT in, a clear price out. No connectors needed, so it works on any plan.</li>
+<li><strong>A today's orders tracker.</strong> The orders that need to go out today, ticked off as they ship, which is one of Anthropic's own examples.</li>
+<li><strong>A chase list.</strong> Unpaid invoices or quotes with no reply after a week, with a one-click draft of a polite follow-up for you to check and send.</li>
+</ul>
+
+<h2>One thing to watch</h2>
+
+<p>Installed apps can ask for three levels of access: what a browser could do, specific features such as notifications, or full access to your computer, which lets an app run programs and change or delete files. Anthropic does not review these apps, so keep full access for apps you built yourself, and say no to anything a simple briefing does not need. Claude also asks again after every update, which is a sensible safety net rather than a nuisance.</p>
+
+<h2>Where to start</h2>
+
+<p>Pick the one job you do every single morning and build that first. Fifteen minutes with the simple prompt above is enough to find out whether it earns its place on your desktop. If you would like help turning a daily process into a tool that runs itself, that is the kind of thing we build for small businesses every week.</p>
+
+<h2>The detailed prompt</h2>
+
+<p>The simple prompt gets you a working app. If you want one that fits your business properly, use this version instead. Fill in the bracketed parts first.</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are building a desktop briefing app for a small business owner. The goal is that I open it once each morning and know, within two minutes, what needs my attention today.</p>
+<p><strong>My business:</strong> [what you do, in one line, for example "a two-person plumbing and heating business"]<br>
+<strong>My working hours:</strong> [for example 8am to 5.30pm, Monday to Friday]<br>
+<strong>Who counts as a customer:</strong> [for example "anyone emailing about a job, a quote or an invoice; ignore newsletters, suppliers' marketing and receipts"]<br>
+<strong>My tools:</strong> [for example Google Calendar and Gmail, both connected]</p>
+<p><strong>Hard rules:</strong> Read only. Never send, delete, archive or reply to anything. Never show the full text of an email, only the sender, subject and a one-line summary. If you are unsure whether an email is from a customer, list it under "Check" rather than guessing.</p>
+<p><strong>Preferences:</strong> Plain English, large clear text, no more than one screen. Use my business colours if I give them: [colours, or "none"].</p>
+<p><strong>Layout, top to bottom:</strong><br>
+1. Today: each appointment with time, place and who it is with.<br>
+2. Waiting on me: customer emails with no reply from me for more than [48] hours, oldest first, with how long they have waited.<br>
+3. Do first: the three most important actions for today, each one line, with the reason.<br>
+4. Check: anything you were not sure how to sort.</p>
+<p><strong>Notifications:</strong> If I grant permission, send one notification at [8.00am] saying how many customers are waiting on a reply.</p>
+<p>Before you build anything, ask me up to five questions about anything above that is unclear. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: the role and goal tell Claude what "good" looks like, so it designs for a two-minute read rather than a full report. Your own context goes in labelled blocks so it is easy to change later. The hard rules are kept apart from preferences, because "never send an email" must not be traded off against anything, while colours can be. Spelling out the layout stops Claude inventing its own, and the questions step means the first version is built on your answers rather than its assumptions.</p>
