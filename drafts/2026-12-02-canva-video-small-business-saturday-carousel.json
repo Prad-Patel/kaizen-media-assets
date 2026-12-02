@@ -1,0 +1,83 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Canva in Claude and ChatGPT",
+   "title": [
+    "Canva + Claude:",
+    "your promo video,",
+    "no £500 shoot."
+   ],
+   "subtitle": "Make your Small Business Saturday video from one message.",
+   "icon": "target",
+   "highlight": "Simple prompt on slide 5"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "Since 23 November, Canva can make an editable, on-brand video from a written brief, inside Claude or ChatGPT. A UK videographer typically charges £500 to £1,500 for a short social clip (Whito price guide).",
+   "start": "Small Business Saturday is this Saturday, 5 December.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Connect Canva",
+   "detail": "Claude: new chat, tools menu, Manage connectors, Connect on Canva. ChatGPT: Settings, Apps and connectors, Canva. Needs paid plans. Canva says video is in \"select markets\" only.",
+   "start": "Ask for a video to see if it is live for you.",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Set up your Brand Kit",
+   "detail": "In Canva, add your logo, two or three brand colours and your fonts. The connector pulls from it, so the video looks like your business, not a stock template.",
+   "start": "Ten minutes once, on brand every time after.",
+   "icon": "grid"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Paste the prompt",
+   "detail": "Fill in the brackets and send:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Use Canva to make a 15-second vertical video for Small Business Saturday on 5 December. We are [business] in [town] and the offer is [offer]. Use my Brand Kit and show me the plan first.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Check the plan",
+   "detail": "Canva shows the scenes and every on-screen word before it makes anything. Check the offer, the date and your town. Fix it in plain English, then approve.",
+   "start": "No credits spent on a video that misses the point.",
+   "icon": "task"
+  },
+  {
+   "type": "item",
+   "label": "Step 5: Finish it in Canva",
+   "detail": "It opens in Canva's video editor. Add captions for sound-off viewers, swap in a phone clip of your real shop or team, then post to Instagram, TikTok and Google.",
+   "start": "Real footage plus AI beats AI alone.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "At the bottom of that range, one £500 clip a month is £6,000 a year. This route costs the plans you may already pay for, plus about an hour of your time. Illustrative numbers, not a promise.",
+   "start": "Good enough today beats perfect never.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "AI video is generated, not filmed, so it will not show your real shop unless you add it. And it can still get a price or date wrong. Check every word before you post.",
+   "start": "Canva makes it, you sign it off.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": ["Connect Canva.", "Brief it.", "Check it."],
+   "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "What would you put in your Small Business Saturday video?",
+   "icon": "target"
+  }
+ ]
+}
