@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ck-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ck-title .b { color: var(--blue, #2E7CF6); }
+    .ck-row { position: absolute; left: 80px; width: 840px; display: flex; gap: 28px; align-items: flex-start; background: #fff; border-radius: 26px; padding: 28px 32px; box-shadow: 0 10px 28px rgba(10,22,40,.08); }
+    .ck-num { flex: 0 0 70px; height: 70px; border-radius: 50%; background: var(--blue, #2E7CF6); color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 40px; display: flex; align-items: center; justify-content: center; }
+    .ck-h { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -.01em; line-height: 1.1; }
+    .ck-d { margin-top: 8px; font-size: 32px; line-height: 1.3; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="la" data-width="1080" data-height="1920">
+    <div class="ck-title" id="la-title">The <span class="b">7 layers</span></div>
+    <div class="ck-row" id="la-r0" style="top: 340px"><div class="ck-num">1</div><div><div class="ck-h">Tell it who it is.</div><div class="ck-d">Instructions in a Claude Project.</div></div></div>
+    <div class="ck-row" id="la-r1" style="top: 540px"><div class="ck-num">2</div><div><div class="ck-h">Give it your facts.</div><div class="ck-d">Price list and FAQs, so it stops guessing.</div></div></div>
+    <div class="ck-row" id="la-r2" style="top: 740px"><div class="ck-num">3</div><div><div class="ck-h">Connect your tools.</div><div class="ck-d">Gmail and your calendar.</div></div></div>
+    <div class="ck-row" id="la-r3" style="top: 940px"><div class="ck-num">4</div><div><div class="ck-h">Decide who sees what.</div><div class="ck-d">Who on the team gets access.</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#la-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.02);
+    tl.fromTo("#la-r0", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 0.08);
+    tl.fromTo("#la-r0 .ck-d", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 1.68);
+    tl.fromTo("#la-r0 .ck-num", { backgroundColor: "#2E7CF6" }, { backgroundColor: "#0E8F6B", duration: 0.3 }, 3.08);
+    tl.fromTo("#la-r1", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 4.67);
+    tl.fromTo("#la-r1 .ck-d", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 6.27);
+    tl.fromTo("#la-r1 .ck-num", { backgroundColor: "#2E7CF6" }, { backgroundColor: "#0E8F6B", duration: 0.3 }, 7.67);
+    tl.fromTo("#la-r2", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 9.01);
+    tl.fromTo("#la-r2 .ck-d", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 10.61);
+    tl.fromTo("#la-r2 .ck-num", { backgroundColor: "#2E7CF6" }, { backgroundColor: "#0E8F6B", duration: 0.3 }, 12.01);
+    tl.fromTo("#la-r3", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 12.67);
+    tl.fromTo("#la-r3 .ck-d", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 14.27);
+    tl.fromTo("#la-r3 .ck-num", { backgroundColor: "#2E7CF6" }, { backgroundColor: "#0E8F6B", duration: 0.3 }, 15.67);
+    tl.to(["#la-title", "#la-r0", "#la-r1", "#la-r2", "#la-r3"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 15.93);
+    window.__timelines["la"] = tl;
+  </script>
+</template>

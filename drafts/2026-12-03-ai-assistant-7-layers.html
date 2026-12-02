@@ -1,0 +1,57 @@
+<p>Getting an AI assistant takes about five minutes. Sign up for Claude or ChatGPT, type a question, get an answer. Getting one you would actually trust with your customers, your quotes and your inbox is a different job, and it is where most small businesses stall. The assistant guesses your prices, forgets what you do, and writes replies you would never send.</p>
+
+<p>The fix is not a better chatbot. It is building the layers around it. Big companies call this their internal AI stack, and engineers building it describe the same seven layers again and again. You do not need engineers to do it. Every layer has a small business version you can set up with tools you probably already pay for. This is the stack we build for clients, in plain English.</p>
+
+<h2>Layer 1: Tell it who it is</h2>
+
+<p>An assistant with no instructions answers like a stranger. Give it a permanent brief: who you are, what you sell, who your customers are, your tone of voice and what it must never do. In Claude, that brief goes in the custom instructions of a <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">Claude Project</a>; in ChatGPT, it goes in a Project or a custom GPT. Write it once and every chat in that project starts from it.</p>
+
+<p>Start with five lines: what the business does, the area you cover, three things you always say, three things you never say, and "if you are not sure, ask me".</p>
+
+<h2>Layer 2: Give it your facts so it stops guessing</h2>
+
+<p>When an AI does not know something, it fills the gap with something plausible. That is what people mean by "hallucinating", and it is the main reason owners stop trusting it. The answer is to give it your real information: your price list, your FAQs, your terms, your service areas, a few of your best past quotes. Upload them as files in the project's knowledge, and tell it to answer from those files first and say so when the answer is not in them.</p>
+
+<p>Keep the files short and current. One clear price list beats ten old ones, because the AI cannot tell which is the latest.</p>
+
+<h2>Layer 3: Connect it to the tools you use</h2>
+
+<p>An assistant that can only chat is a clever notepad. Connected to your tools, it can do jobs. Claude's connectors link it to Gmail, Google Calendar and Google Drive, so it can find the email a customer sent last week, check when you are free, or pull the right document. We have confirmed the Gmail and Calendar connectors work on a UK Claude plan. ChatGPT has its own equivalents under Apps and connectors.</p>
+
+<p>Start with read-only jobs: "find every customer email I have not replied to this week" is useful on day one and cannot send anything by mistake.</p>
+
+<h2>Layer 4: Decide who sees what</h2>
+
+<p>Once the assistant can read your inbox and your files, access matters. If a staff member uses the same project, they can ask it about anything you uploaded, including margins or pay. Keep separate projects for separate jobs: one for customer replies that the team shares, one for finance that only you can open. On team plans you can choose who each project is shared with.</p>
+
+<h2>Layer 5: Keep personal data out</h2>
+
+<p>The fastest way to get into trouble with AI is pasting customer details into a public chatbot. The <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/" target="_blank" rel="noopener">ICO's guidance on AI and data protection</a> is clear that UK GDPR still applies when you use AI tools. Use a business plan rather than a free personal account, check the setting that controls whether your chats are used for training, and strip names, addresses and account numbers from anything you paste unless the job truly needs them. Set one rule for the team: nothing the AI writes goes to a customer until a person has read it.</p>
+
+<h2>Layer 6: Use a cheaper model for routine jobs</h2>
+
+<p>You do not need the most powerful model to sort emails or tidy a list. The AI companies publish prices per model, and the gap is large: on <a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener">Anthropic's published API pricing</a> the top tier costs several times the mid tier. Most owners use a monthly plan rather than paying per use, but the same logic applies: use the faster, lighter model for routine jobs and save the top one for the hard thinking, and you run into usage limits far less often.</p>
+
+<h2>Layer 7: Test it before you trust it</h2>
+
+<p>Engineers call this "evals". For a small business it is simpler: write down ten real questions customers have asked you, with the answer you would give. Ask the assistant all ten. Mark each one right, nearly right or wrong. Fix the instructions or the files behind the wrong ones and run the ten again. Repeat it whenever you change your prices or your files. When it gets nine or ten right, you can start trusting it with first drafts.</p>
+
+<h2>Want a head start? Use this prompt</h2>
+
+<p>Paste this into a new Claude Project or ChatGPT Project and let it build layers 1, 2 and 7 with you:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are setting up an AI assistant for my small business. Your goal is to help me write its permanent instructions, list the files it needs, and create a ten-question test so I can check it before I trust it.</p>
+<p><strong>About my business:</strong> [what you do, where, who your customers are]</p>
+<p><strong>The jobs I want it to do:</strong> [for example: draft replies to enquiries, write quotes, summarise my inbox]</p>
+<p><strong>Hard rules:</strong> British English. Never invent prices, dates or policies; if the answer is not in my files, say so. Nothing goes to a customer without my approval.</p>
+<p><strong>Preferences:</strong> Friendly and plain, no jargon.</p>
+<p><strong>Output:</strong> (1) Draft instructions of no more than 200 words. (2) A checklist of the files I should upload. (3) Ten test questions a real customer might ask, with space for my correct answer.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything that is unclear. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: it separates the rules the assistant must never break from the tone you would like, it asks for an output you can check in one read, and it makes the AI ask rather than fill gaps with guesses, which is layer 2 in action.</p>
+
+<h2>Where to start this week</h2>
+
+<p>You do not need all seven layers on day one. Do layers 1, 2 and 7 this week: a five-line brief, your price list and FAQs, and a ten-question test. That alone turns a chatbot that guesses into an assistant that answers from your facts. Add the connections, access rules and model choice once it is passing the test. And if you would rather someone built the stack with you, that is exactly what we do.</p>
