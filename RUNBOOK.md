@@ -1357,6 +1357,8 @@ Prad asked for tomorrow's video to clone the premise of David Zedan's YouTube Sh
 
 **Hook (READ FIRST rule applies):** lead with the consequence and a payoff, tool named where there is one, along the lines of "Your AI assistant is 10% done. These 7 layers make it actually work" or "Why your AI gives wrong answers, and the 7 fixes". Pick one that passes the scroll test; a claim Kaizen can stand behind ("this is the stack we build for clients") is fine as long as nothing invented is claimed. Payoff figures must be sourced or labelled illustrative.
 
+**Already built (2026-12-02 evening, at Prad's request "Can we make it now"):** `drafts/2026-12-03-ai-assistant-7-layers*` (blog, captions, cover configs), `image/2026-12-03-ai-assistant-7-layers-{3x2,4x5}.jpg`, `video/2026-12-03-ai-assistant-7-layers.mp4` (44.5s, Archer Conversational n8n 55882, HyperFrames project `hyperframes/ai-assistant-7-layers/`), all URLs validated. The 2026-12-03 run must NOT rebuild it: check `posts_list` first (Prad may have had it published or scheduled from the 12-02 session), and if it has not gone out, present these drafts for a live approval and publish them.
+
 **Format:** Thursday is the Reactive day, no LinkedIn post. Build a voiced HyperFrames video (Archer Conversational `Fahco4VZzobUeiPqni1S`, `eleven_v3`, no stretch beyond 1.05x) with seven quick beats, one per layer, plus hook and end card, for Instagram, TikTok and X (X gets the 4:5 cover); blog (the seven layers as H2s) and Google Business as usual; service `/build/`. Present for approval as normal before anything publishes.
 
 ## Business details
