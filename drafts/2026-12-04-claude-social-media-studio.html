@@ -1,0 +1,106 @@
+<p>We built a social media studio inside Claude, and the cartoon in our video came straight out of it: an electrician character, his sidekick, the scenes, the animation and the voiceover. On our own build records, a narrated cartoon like that costs between $2.50 and $6 in tool fees, which is under £5. No animator, no voice studio, no editing suite.</p>
+
+<p>This is the case study for this week. It is our own build, not a client's, so here is exactly how it is put together and how you could set up the same thing for your business.</p>
+
+<h2>What we built</h2>
+
+<p>The studio is three things joined up:</p>
+<ul>
+<li><strong>A Claude Project</strong> with standing instructions, so Claude knows the brand, the voice and the formats before anyone types a word.</li>
+<li><strong>A skill</strong>: our own playbook for making social videos, written down once so Claude follows it every time.</li>
+<li><strong>Connected tools</strong>: Higgsfield for characters, scenes and animation, and ElevenLabs for voice and music, both plugged into Claude as connectors.</li>
+</ul>
+
+<p>You give it a brief in plain English. It comes back with a storyboard first, and only after you sign that off does it spend anything on generating pictures, clips and audio. Nothing is posted without a yes.</p>
+
+<h2>Step 1: a Claude Project with instructions</h2>
+
+<p>A Project is a workspace in Claude with its own instructions and files. Everything you put in the instructions applies to every chat inside it, so you stop re-explaining your business each time.</p>
+
+<p>Ours holds the things that never change from one video to the next:</p>
+<ul>
+<li>the brand: colours as hex codes, typefaces, the real logo file;</li>
+<li>the voice: who we are talking to and how (plain English, no jargon, no made-up claims);</li>
+<li>the formats: 1080 by 1920 for Reels and TikTok, 1080 by 1350 for feed posts, where text can and cannot go so the app buttons do not cover it.</li>
+</ul>
+
+<p>Set it once and every brief starts from the same place. That alone is what makes ten videos look like they came from one business rather than ten different freelancers.</p>
+
+<h2>Step 2: a skill that holds the playbook</h2>
+
+<p>Skills are folders of instructions that Claude loads when a task needs them, and you can upload your own as a ZIP from the Skills settings (<a href="https://support.claude.com/en/articles/12512180-what-are-skills" target="_blank" rel="noopener">Claude Help Centre</a>, <a href="https://www.anthropic.com/news/skills" target="_blank" rel="noopener">Anthropic</a>).</p>
+
+<p>We wrote ours from about 60 real video builds and the feedback on them. It is the difference between "make me a video" and a studio that already knows what goes wrong. A few of the rules inside it:</p>
+<ul>
+<li><strong>Storyboard first.</strong> One frame per scene with the words, timing and what is shown, plus the full voiceover script. Nothing is generated until it is signed off.</li>
+<li><strong>Brand comes first.</strong> Real logo, real fonts, from the first draft.</li>
+<li><strong>Characters stay on model.</strong> Make a character sheet once and pass it as a reference on every scene, so the electrician looks like the same man in every shot.</li>
+<li><strong>Smooth beats busy.</strong> "Too much chopping and changing" was the most common complaint we had, so the skill sets gentle camera moves and dissolves as the default.</li>
+<li><strong>Nothing goes out without a yes.</strong> Every post is shown with its caption, account and time before it is scheduled.</li>
+<li><strong>Report the cost every time.</strong> Every video gets an itemised tool bill, including the takes we did not use.</li>
+</ul>
+
+<p>That last rule is where our cost figure comes from.</p>
+
+<h2>Step 3: connect Higgsfield and ElevenLabs</h2>
+
+<p>Both tools run an MCP server, which is the standard way to plug an outside tool into Claude. In Claude you add each one as a custom connector, sign in, and Claude can then use it inside the Project:</p>
+<ul>
+<li><strong>Higgsfield</strong> makes the character sheets, the scene stills and the short animated clips (<a href="https://higgsfield.ai/mcp" target="_blank" rel="noopener">Higgsfield MCP</a>).</li>
+<li><strong>ElevenLabs</strong> does the voiceover and the music bed (<a href="https://elevenlabs.io/blog/elevenlabs-mcp-in-claude" target="_blank" rel="noopener">ElevenLabs MCP in Claude</a>).</li>
+</ul>
+
+<p>ElevenLabs says its connector signs in with your account rather than an API key, and that you can revoke it at any time. Check that your Claude plan includes custom connectors before you start.</p>
+
+<h2>What came out: the electrician</h2>
+
+<p>The cartoon in our video started as a one-paragraph brief for a self-employed electrician. From that, the studio:</p>
+<ol>
+<li>drew a character sheet: front, side, back, and four expressions from happy to horrified;</li>
+<li>drew a sidekick, a small blue star, on its own sheet;</li>
+<li>made each scene as a still using both sheets as references, so neither character drifted;</li>
+<li>animated a handful of key scenes as short clips, and gave the rest slow camera moves;</li>
+<li>added the narration and captions, then a branded end card.</li>
+</ol>
+
+<p>Animating only the scenes that need it is part of why the cost stays low. A five-second clip on a good model is about 36 cents on our records; a 2K still is about 10 cents.</p>
+
+<h2>What it costs</h2>
+
+<p>Our build records put a narrated story explainer with stills and clips at $2.50 to $6 in tool costs. That is under £5 at current exchange rates. A narrated video made only from graphics comes in at about 40 cents. Those are the tool fees on top of your subscriptions, not what we charge anyone.</p>
+
+<p>The bigger saving is time. The storyboard, the character, the scenes and the voice all come back from one brief in one place, rather than from four different apps.</p>
+
+<h2>Set up your own: the starting prompt</h2>
+
+<p>Here is the simple version to paste into a new Claude Project's instructions:</p>
+
+<blockquote><p>You are the social media studio for [business name]. Our colours are [hex codes] and our tone is [three words]. Every video is 1080 by 1920. Always send me a storyboard and script before you make anything, and never post without my yes.</p></blockquote>
+
+<p>And the detailed version, the way we would write it for a client:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are the in-house social video producer for [business name]. Your job is to turn a short brief into a storyboard, then into a finished vertical video with captions, for Instagram, TikTok and Facebook.</p>
+<p><strong>Our business (fill in):</strong><br>
+What we do: [one sentence]<br>
+Who we sell to: [one sentence]<br>
+Where we work: [town or area]<br>
+Brand colours: [hex codes]<br>
+Fonts: [names]<br>
+Logo: [attach the file to the Project]</p>
+<p><strong>Hard rules:</strong><br>
+1. Storyboard and voiceover script first. Generate nothing until I approve them.<br>
+2. Every fact on screen comes from our own website or what I tell you. If you are not sure, ask.<br>
+3. No invented reviews, results or customer stories.<br>
+4. Never post, schedule or send anything without my explicit yes.<br>
+5. Tell me the tool cost of every video, including retakes.</p>
+<p><strong>Preferences:</strong> plain English; smooth camera moves rather than fast cuts; recurring characters made from one character sheet and reused.</p>
+<p><strong>Output for each brief:</strong> a numbered storyboard (scene, on-screen words, seconds, what is shown), the full voiceover script, a one-line music brief, then a list of questions only I can answer.</p>
+<p><strong>Before you start:</strong> ask me up to five questions about anything you need. Do not guess.</p>
+</blockquote>
+
+<p>It is built that way for a reason. The fill-in block gives Claude the facts it would otherwise invent. The hard rules are kept apart from the preferences so it knows which ones can bend. The fixed output layout means every storyboard arrives in the same shape, and the questions step stops it guessing at things only you know.</p>
+
+<h2>One thing to watch</h2>
+
+<p>Say plainly that the pictures are AI-made, and switch on each platform's AI-content label when you post. It keeps you on the right side of the platforms and of your customers.</p>
