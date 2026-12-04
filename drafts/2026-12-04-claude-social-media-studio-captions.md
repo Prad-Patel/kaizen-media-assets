@@ -29,7 +29,7 @@ Most people skip step 2, and get a different-looking video every time.
 
 If you could hand one marketing job to a setup like this, which would it be?
 
-LinkedIn first comment: Watch the full electrician cartoon: [[INSTAGRAM_URL]] | Full setup, with the Project instructions to copy: https://kaizenaiconsulting.com/claude-social-media-studio/ | Want one built for your business? https://calendly.com/prad-kaizenaiconsulting/new-meeting
+LinkedIn first comment: Watch the full electrician cartoon: https://www.instagram.com/reel/DgKlc-1zRIq/ | Full setup, with the Project instructions to copy: https://kaizenaiconsulting.com/claude-social-media-studio/ | Want one built for your business? https://calendly.com/prad-kaizenaiconsulting/new-meeting
 
 Kaizen page reshare line: Prad's breakdown of the social media studio we run inside Claude, and what a cartoon ad really costs in tools.
 
@@ -42,7 +42,7 @@ Here's our setup:
 2️⃣ Skills: our video playbook, plus HyperFrames to build the video
 3️⃣ Higgsfield for characters and animation, ElevenLabs for the voice
 
-One brief in, a narrated cartoon out. Want to see the full electrician cartoon? It's on our page: [[INSTAGRAM_URL]]
+One brief in, a narrated cartoon out. Want to see the full electrician cartoon? It's on our page: https://www.instagram.com/reel/DgKlc-1zRIq/
 The full setup, with the instructions to copy, is on our blog (link in bio).
 
 Which job would you hand it first?
@@ -56,7 +56,7 @@ cartoon ads for under £5 each, made in claude. project + skills (incl hyperfram
 ## X
 
 Our Claude social media studio: a Project, skills incl. HyperFrames, Higgsfield + ElevenLabs. Cartoon ads for under £5.
-Full cartoon: [[INSTAGRAM_URL]]
+Full cartoon: https://www.instagram.com/reel/DgKlc-1zRIq/
 How: https://kaizenaiconsulting.com/claude-social-media-studio/
 Book: https://calendly.com/prad-kaizenaiconsulting/new-meeting
 
