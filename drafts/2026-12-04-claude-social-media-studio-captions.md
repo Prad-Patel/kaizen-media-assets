@@ -13,7 +13,7 @@ We built a social media studio inside Claude: one Project with our brand rules, 
 
 ## LinkedIn (Friday, personal profile, then Kaizen page reshare)
 
-Our latest cartoon ad cost under £5 in tools to make. No animator, no voice studio.
+Our latest cartoon ad cost under £5 in tools. No animator needed.
 
 It came out of a social media studio we built inside Claude, and it is three pieces joined up.
 
