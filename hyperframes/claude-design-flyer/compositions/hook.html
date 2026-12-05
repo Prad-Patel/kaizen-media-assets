@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    #hk-logo { position: absolute; left: 80px; top: 190px; height: 96px; }
+    #hk-kicker { position: absolute; left: 80px; top: 330px; font-weight: 600; font-size: 34px; letter-spacing: .14em; text-transform: uppercase; color: #0B8F6C; }
+    #hk-big { position: absolute; left: 70px; top: 385px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 112px; line-height: 1; letter-spacing: -.035em; color: var(--navy, #0A1628); transform-origin: 0% 60%; }
+    #hk-line { position: absolute; left: 80px; top: 560px; right: 150px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 64px; line-height: 1.1; letter-spacing: -.015em; }
+    #hk-line .b { color: var(--blue, #2E7CF6); }
+    #hk-artbox { position: absolute; left: 60px; right: 60px; top: 760px; height: 470px; overflow: hidden; border-radius: 28px; }
+    #hk-art { width: 100%; height: 100%; object-fit: cover; object-position: 50% 56%; transform-origin: 50% 40%; }
+    #hk-chip { position: absolute; left: 80px; top: 1110px; background: #0E8F6B; color: #fff; font-weight: 700; font-size: 38px; padding: 16px 28px; border-radius: 40px; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <img id="hk-logo" src="assets/kaizen-k.png" alt="Kaizen" />
+    <div id="hk-kicker">Claude Design</div>
+    <div id="hk-big">Your next flyer.</div>
+    <div id="hk-line">No <span class="b">£100 designer bill.</span></div>
+    <div id="hk-artbox"><img id="hk-art" src="assets/art.jpg" alt="" /></div>
+    <div id="hk-chip">Every plan. Even Free.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 is the thumbnail: the full hook is already on screen.
+    tl.fromTo("#hk-art", { scale: 1.0 }, { scale: 1.08, duration: 8.0, ease: "none" }, 0);
+    tl.fromTo("#hk-big", { scale: 1 }, { scale: 1.06, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 1.6);
+    tl.fromTo("#hk-line .b", { color: "#2E7CF6" }, { color: "#0B8F6C", duration: 0.3 }, 2.4);
+    tl.fromTo("#hk-chip", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 3.5);
+    tl.to(["#hk-logo", "#hk-kicker", "#hk-big", "#hk-line", "#hk-artbox", "#hk-chip"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 7.78);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
