@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; }
+    #ot-flood { position: absolute; inset: 0; background: var(--navy, #0A1628); transform-origin: 50% 100%; }
+    #ot-line1, #ot-line2 { position: absolute; left: 80px; right: 150px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 76px; line-height: 1.04; letter-spacing: -.02em; }
+    #ot-line1 { top: 230px; color: #fff; }
+    #ot-card { position: absolute; left: 80px; width: 840px; top: 380px; background: #16294A; color: #fff; border-radius: 26px; padding: 30px 36px; font-size: 34px; line-height: 1.36; }
+    #ot-line2 { top: 920px; color: var(--teal, #34D3A6); }
+    #ot-brand { position: absolute; left: 80px; top: 1110px; display: flex; align-items: center; gap: 26px; }
+    #ot-brand img { height: 84px; }
+    #ot-url { font-size: 38px; color: #CFDCF2; letter-spacing: .02em; }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1080" data-height="1920">
+    <div id="ot-flood"></div>
+    <div id="ot-line1">Set it up this week.</div>
+    <div id="ot-card">&ldquo;Keep an eye on my business subscriptions and bills in my email. Every Monday, list anything that went up in price, any trial about to start charging and any tool I have not opened in a month. Tell me what each one costs a year and ask me before you do anything.&rdquo;</div>
+    <div id="ot-line2">Detailed prompt: on our blog.</div>
+    <div id="ot-brand"><img src="assets/kaizen-k.png" alt="Kaizen" /><span id="ot-url">kaizenaiconsulting.com</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ot-flood", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "power2.inOut" }, 0);
+    tl.fromTo("#ot-line1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0.3);
+    tl.fromTo("#ot-card", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.5);
+    tl.fromTo("#ot-line2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.3);
+    tl.fromTo("#ot-brand", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 2.7);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>
