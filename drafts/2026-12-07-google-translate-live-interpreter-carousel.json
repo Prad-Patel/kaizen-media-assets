@@ -1,0 +1,83 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Google Translate Live Translate",
+   "title": [
+    "Google Translate:",
+    "a free interpreter",
+    "in your headphones."
+   ],
+   "subtitle": "Talk to customers in 70+ languages and skip the £50-an-hour booking.",
+   "icon": "phone",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "Live Translate plays the other person's words into your headphones, translated, as they speak. It works in the UK on Android and iPhone, and on 2 December Google moved it to a new model it says is nearly twice as fast.",
+   "start": "Free, in the Google Translate app.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Get ready once",
+   "detail": "Update Google Translate. Tap the language name and download the two languages your customers or suppliers speak most. It helps where signal is weak.",
+   "start": "Five minutes, before you need it.",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Pair any headphones",
+   "detail": "Any Bluetooth earbuds or wired headphones work. Open the app, tap Live translate and test it on a foreign-language video for two minutes. On Android it can also play through the phone's earpiece.",
+   "start": "Keep a spare pair in the van or behind the counter.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Talk, then reply",
+   "detail": "Tell the customer you're using a translation app. Use Conversation to reply: you speak, the phone says it in their language. Short sentences, one point at a time.",
+   "start": "\"The job is £450. It takes two days.\"",
+   "icon": "team"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Print a phrase card",
+   "detail": "Paste this into Gemini, Claude or ChatGPT:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "I run [type of business] in the UK. Write the 20 phrases I say most often to customers, translated into [language], with a simple pronunciation guide. Lay it out as a two-column table I can print on one page.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 5: Put numbers in writing",
+   "detail": "Type prices, dates and addresses into the app and show the screen. Afterwards, send your quote in English and in their language so there's a clear record.",
+   "start": "A misheard number costs most.",
+   "icon": "invoice"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "A private interpreter is about £50 an hour, often with a one-hour minimum. One booking a month is about £600 a year. Live Translate costs nothing beyond your phone. Illustrative numbers, not a promise.",
+   "start": "Plus the jobs you win by being understood.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "AI translation is good, not perfect. Keep a professional interpreter for anything legal, medical or safety-critical, and don't share bank details through it.",
+   "start": "Everyday chats, yes. Contracts, no.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": ["Update it.", "Pair it.", "Talk."],
+   "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "Which language would make the biggest difference to your customers?",
+   "icon": "target"
+  }
+ ]
+}
