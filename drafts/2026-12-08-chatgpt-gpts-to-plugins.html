@@ -1,0 +1,73 @@
+<p>Thursday 11 December. That is the day OpenAI switches off custom GPTs, according to its own <a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" target="_blank" rel="noopener">retirement and migration FAQ</a>. If you built a GPT for your business, the one that writes your quotes in your house style, answers staff questions from your price list or turns rough notes into proposals, its page stops working that day. The good news is that the instructions and files behind it do not have to go with it. There is a "Migrate to plugin" button, it takes a few minutes, and the plugin it creates can do more than the GPT ever could.</p>
+
+<p>We use ChatGPT and Claude for client work every day, and the hours a well-built assistant saves only add up if it keeps running. So here is what changes, how to move a GPT across this week, and the prompt we would use to check the new version before you rely on it.</p>
+
+<h2>What is changing on Thursday</h2>
+
+<p>OpenAI's FAQ is plain about the date: custom GPTs are scheduled to retire on 11 December 2026, and on that day "custom GPTs and their GPT pages become inaccessible". A small group of Enterprise and FedRAMP workspaces with an approved deferral get until 28 February 2027, but that does not apply to a normal Plus, Pro or Business account.</p>
+
+<p>Three things do not change. Your old conversations with a GPT stay in your chat history, so nothing you already produced is lost. GPTs keep working right up to the retirement date. And the replacement, plugins, is already live: OpenAI's <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt" target="_blank" rel="noopener">Plugins in ChatGPT</a> page describes a plugin as a bundle of apps and skills for a task, found in the Plugins section of the sidebar on web, desktop and mobile. ChatGPT uses your installed plugins automatically when they are relevant, so you no longer have to remember to open a particular GPT first.</p>
+
+<h2>First, work out which GPTs are yours</h2>
+
+<p>This matters because only the person who created a GPT can migrate it. If a colleague built your team's quoting GPT on their account, they have to move it, not you. If you only use someone else's GPT, such as a public one from a software supplier, you do not need to do anything except look out for the creator's replacement.</p>
+
+<p>Open ChatGPT, go to <strong>My GPTs</strong> and write down every GPT you made and still use. For each one, note three things: what it is for, whether it has knowledge files, and whether it connects to another service through a custom action. That last one is the only part that needs real work, and we cover it below.</p>
+
+<h2>How to move a GPT to a plugin</h2>
+
+<ol>
+<li><strong>Finish any edits and publish.</strong> Migration copies the latest published version only. Drafts do not come across, and once migrated the original GPT becomes read-only. Publishing does not mean making it public; "Only me" counts.</li>
+<li><strong>Select Migrate to plugin.</strong> In My GPTs, choose the GPT and select <strong>Migrate to plugin</strong>, then follow the steps. If the button is not there yet, OpenAI says migration may reach accounts at different times; check the notice in your account, and make sure you are in the account or workspace where you created the GPT.</li>
+<li><strong>Check what came across.</strong> Your instructions become a skill inside the new plugin, your knowledge files are copied in as reference files, and any connected apps are added as apps, each needing its own sign-in. Open each part and read it.</li>
+<li><strong>Test it against the old one.</strong> The plugin may answer differently. OpenAI recommends comparing familiar prompts and at least one harder case before you switch. The prompt below does that for you.</li>
+<li><strong>Share it again if your team used it.</strong> A migrated plugin starts private. On Business plans, Share Plugin can prefill the original GPT's audience; check it and select Save before telling people to switch.</li>
+</ol>
+
+<p>If your GPT was really just a place to keep instructions and files together for ongoing work, OpenAI also suggests a project instead: New project in the sidebar, your instructions in Project settings, your files uploaded. Either route keeps the work.</p>
+
+<h2>The simple test prompt</h2>
+
+<p>Before you migrate, ask your old GPT three typical requests and save the answers. Then, in a new chat with the plugin installed, paste this along with those answers:</p>
+
+<blockquote><p>Here are three requests I gave my old custom GPT and its answers. Do the same three requests now. Then list every difference in tone, format, facts or missing steps, worst first.</p></blockquote>
+
+<p>Ten minutes of this tells you whether you can switch on Thursday with confidence, or whether a skill needs a tweak first.</p>
+
+<h2>The detailed test prompt</h2>
+
+<p>For a GPT your business leans on, such as quoting or customer replies, use this fuller version. Fill in the bracketed blocks.</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are checking that my new ChatGPT plugin does the job my old custom GPT did, before I switch my team over on 11 December.</p>
+<p><strong>What the GPT was for:</strong> [one or two lines, for example "turns a customer enquiry into an itemised quote in our format"]</p>
+<p><strong>Its reference files:</strong> [price list, templates, FAQs, with the dates they were last updated]</p>
+<p><strong>Test cases:</strong> [three normal requests and one awkward one, each with the old GPT's answer pasted in full]</p>
+<p><strong>Hard rules:</strong> Use only my reference files for prices and policies. Say where each figure came from. If the plugin cannot do something the GPT did, say so plainly rather than working around it.</p>
+<p><strong>Preferences:</strong> UK spelling. Short sentences. Flag anything a customer would notice first.</p>
+<p><strong>Output layout:</strong> 1. A table: test case, old answer summary, new answer summary, pass or fail. 2. Every difference, worst first. 3. The exact wording to add to the plugin's skill to fix each failure. 4. Anything that relied on a custom action and will need rebuilding.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything you need to do this well. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: the role and goal say what a pass looks like. The labelled blocks keep your real material separate from anything the model might assume. Hard rules sit apart from preferences so it knows which ones cannot bend. The fixed layout gives you a one-page verdict, and step three hands you the fix rather than just the problem. The questions step stops it guessing where your test cases are thin.</p>
+
+<h2>What it saves you</h2>
+
+<p>The saving here is keeping what you already have. Here is our illustrative example: a quoting or reply GPT that saves 20 minutes a day, five days a week, over 48 working weeks, is worth 80 hours a year. Rebuilding it from memory after Thursday could cost an afternoon of rewriting instructions and finding the right files again, and the first few weeks of answers would be worse while you tuned it. Migrating takes a few minutes, and testing takes ten. Your own numbers will differ, but for most owners the maths is one-sided.</p>
+
+<p>There is an upside as well. A GPT sat on its own page and waited to be opened. A plugin can bundle several skills with the apps they need, and ChatGPT reaches for it when your request fits. Think of a plugin as packaging (<a href="https://mixed-news.com/en/openai-retiring-custom-gpts-what-carries-over-to-plugins/" target="_blank" rel="noopener">Mixed has a good rundown of what carries over</a>): one plugin for "quotes" could hold your pricing skill, your terms and a connection to your email, rather than three separate GPTs.</p>
+
+<h2>What does not come across</h2>
+
+<ul>
+<li><strong>Custom actions.</strong> If your GPT called another service through an action, that connection does not transfer. Check whether a ready-made app covers the job; if not, rebuilding it may need a custom MCP server, which is technical work. Start on these first.</li>
+<li><strong>The chosen model.</strong> The GPT's selected model does not carry over, so answers may read differently.</li>
+<li><strong>Sharing settings.</strong> Public GPTs do not become public plugins automatically; that needs a separate submission.</li>
+<li><strong>Unpublished drafts.</strong> Anything you never published stays behind.</li>
+</ul>
+
+<h2>Our suggestion</h2>
+
+<p>Do it today, not Thursday morning. List the GPTs you made, migrate the one your business uses most, run the test prompt and fix anything that fails. Then do the rest. It is about an hour for a typical small business with two or three GPTs, and it protects tools that have been quietly saving you time all year.</p>
+
+<p>If your GPT relied on a custom action, or you would like a hand turning a few loose GPTs into one plugin your whole team can use, book a free 30 minute call with us and we will look at it together.</p>
