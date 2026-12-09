@@ -1,0 +1,78 @@
+<p>Every small business has a handful of jobs that come round again and again. A new enquiry arrives, so someone copies the details into a spreadsheet and sends a holding reply. An invoice gets paid, so someone updates the tracker and thanks the customer. A review lands, so someone forwards it to the team. Each one takes a few minutes. Together they eat the week. In a <a href="https://startupsmagazine.co.uk/small-businesses-spend-more-time-on-admin-than-growing-their-business" target="_blank" rel="noopener">July 2026 survey of 1,000 UK small business owners for American Express and Small Business Saturday UK</a>, owners said they spend around 11 hours a week on admin and finance tasks, nearly twice the time they spend growing the business.</p>
+
+<p>n8n is the automation tool we use ourselves: our own daily content pipeline runs on it. It has always been powerful, but building a workflow meant learning its editor, which is where most owners give up. That step has now gone. n8n's built-in MCP server lets Claude or ChatGPT build the workflow for you: you describe the job in plain English, and the assistant creates it inside your n8n account, checks it, runs a test and fixes what breaks. This guide shows you how to switch it on, the prompt to use, and what it could give you back.</p>
+
+<h2>What has changed</h2>
+
+<p>n8n links your apps together: when something happens in one (a form is filled in, an email arrives, a payment lands), it does something in another. Each automation is called a workflow, and once it is switched on it runs on n8n's servers, day and night, whether or not your laptop is open.</p>
+
+<p>Until recently, an AI assistant connected to n8n could only run workflows you had already built. In <a href="https://blog.n8n.io/n8n-mcp-server/" target="_blank" rel="noopener">n8n's announcement</a>, the company says its MCP server "can now build workflows from a prompt (and not just run them)". You tell Claude or ChatGPT what you want, and it:</p>
+
+<ul>
+<li><strong>Builds the workflow</strong> directly in your n8n account, choosing the apps and steps.</li>
+<li><strong>Validates it</strong>, which catches most mistakes before anything runs.</li>
+<li><strong>Runs a test</strong>, generating test data if it needs to.</li>
+<li><strong>Fixes it</strong> if the test fails, by reading the error and trying again.</li>
+</ul>
+
+<p>All of that happens in the chat while you watch. n8n's own example was a single sentence: a daily 7am email with the weather forecast, sent from Gmail. The assistant built it in a few minutes, and the only thing missing was the email address to send it to.</p>
+
+<p>Two things make this better than asking a chatbot to do the job each time. The workflow runs without you, at 2pm or 2am. And it does the same fixed steps every time, so Monday's result looks like Friday's.</p>
+
+<h2>Set it up in three steps</h2>
+
+<p><strong>Step 1: Switch on MCP in n8n.</strong> In your n8n account, go to Instance settings, then Instance-level MCP, and select Enable MCP access. You need to be the account owner or an admin. If you do not have n8n yet, sign up for n8n Cloud or install the free Community Edition on your own server.</p>
+
+<p><strong>Step 2: Connect Claude or ChatGPT.</strong> On the same page, select Connect, pick your assistant from the list, and follow the steps. For Claude.ai and ChatGPT there is a one-click setup, or you can paste the server address into the assistant's connector settings. Approve the access when n8n asks. <a href="https://docs.n8n.io/advanced-ai/accessing-n8n-mcp-server/" target="_blank" rel="noopener">n8n's setup guide</a> has the exact steps for each assistant. You can see every connected assistant on that page and revoke access with one click.</p>
+
+<p><strong>Step 3: Describe one job, check it, switch it on.</strong> Pick something you copy from one place to another, or do every week. Good first candidates for a small business:</p>
+
+<ul>
+<li>New website enquiry goes into a spreadsheet, and the customer gets a same-day acknowledgement.</li>
+<li>New booking in your calendar sends a reminder the day before.</li>
+<li>Paid invoice updates your tracker and sends a thank-you.</li>
+<li>Every Monday at 8am, a summary of last week's enquiries lands in your inbox.</li>
+</ul>
+
+<p>Paste the prompt below, fill in the brackets, and let it build. Open the workflow in n8n afterwards to see each step laid out, and test it with one real example before you rely on it.</p>
+
+<h2>The prompt to use</h2>
+
+<p><strong>The simple version.</strong> This is the one on our slides, short enough to paste as is:</p>
+
+<blockquote><p>Using n8n, build a workflow for my business. Every time [something happens], do [these steps]. Test it with one example and show me the result before you switch it on.</p></blockquote>
+
+<p><strong>The detailed prompt.</strong> For a workflow you can trust with customers, give the assistant your real context and clear rules:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are helping me, the owner of a small UK business, build one reliable workflow in n8n that removes a repeat admin job from my week.</p>
+<p><strong>My business:</strong> [what you do, how many people, which apps you use: email, calendar, spreadsheet, accounts, website form]</p>
+<p><strong>The job today:</strong> [describe exactly what happens now, step by step, and roughly how often, for example: a website form arrives about 10 times a week, I copy the name, phone and job into my "Enquiries" Google Sheet, then email them to say I will call within a day]</p>
+<p><strong>The trigger:</strong> [what should start it: a new form entry, a new email with a certain subject, a paid invoice, or a time such as every Monday at 8am]</p>
+<p><strong>Apps to use:</strong> [name them, for example Gmail, not a generic email node; Google Sheets, not an HTTP request]</p>
+<p><strong>Hard rules:</strong> Never send anything to a customer without using my wording below. Never delete or overwrite existing rows or records. Use n8n's built-in nodes rather than code wherever possible. If a step fails, email me rather than guessing.</p>
+<p><strong>My wording:</strong> [paste the reply or message you want sent, with the parts that should change in brackets]</p>
+<p><strong>Preferences:</strong> As few steps as possible. Name the workflow clearly so I can find it later. British spelling in anything customers see.</p>
+<p><strong>Output layout:</strong> Before building, show me a numbered plan: the trigger, each step and which app it uses. After building, run one test with a real example and show me the result. Then tell me any decision you made that I did not ask for. Do not publish it until I say so.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything you need to get this right. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: describing the job as it happens today gives the assistant the real steps rather than an idealised version. Naming the apps matters because, as n8n itself warns, the assistant will otherwise guess between similar options and does not always guess well. The hard rules stop it sending made-up messages or deleting data, and asking it to list the decisions it made catches the small choices it does not always mention. The questions at the end catch the detail you forgot, such as which address replies should come from.</p>
+
+<h2>What it costs</h2>
+
+<p>The MCP server is built into every edition of n8n, including the free, self-hosted Community Edition, so there is nothing extra to buy for the building part. Running workflows is where the cost sits. <a href="https://n8n.io/pricing/" target="_blank" rel="noopener">n8n's pricing page</a> lists the Cloud Starter plan from about €20 a month billed annually, for 2,500 workflow runs a month, which is plenty for a handful of admin jobs. The Community Edition is free if you, or someone you trust, can run it on your own server. You also need a Claude or ChatGPT plan that supports connectors. Check the live pricing page before you commit, as prices and limits change.</p>
+
+<h2>What it could save</h2>
+
+<p>Here is a simple worked example. Say two jobs take you about 15 minutes each on a working day: logging enquiries and sending acknowledgements, and keeping your invoice tracker up to date. That is half an hour a day, or two and a half hours a week. Over 48 working weeks, that is about 120 hours a year, three full working weeks, handed to a workflow that costs around €20 a month on Cloud. These are illustrative numbers on our assumptions, not a promise.</p>
+
+<p>The less obvious gain is speed. An enquiry that gets an instant, friendly acknowledgement is one that is less likely to ring the next business on the list. A workflow never forgets to reply on a busy Friday.</p>
+
+<h2>One thing to watch</h2>
+
+<p>n8n calls this a public preview. Its own team uses it daily, but says complex workflows with lots of branches often need a second pass, and the assistant sometimes makes a first version more complicated than it needs to be. A quick "make this simpler" usually fixes that. Test every workflow with a real example, keep anything that sends money or makes a promise to a customer behind an approval step, and check the run history in n8n for the first week. And if you edit a workflow by hand, tell the assistant to look at the latest version before it changes anything, or it may overwrite your edits.</p>
+
+<h2>Where to start</h2>
+
+<p>Pick the one job you would most like never to do again. Switch on MCP in n8n, connect Claude or ChatGPT, paste the prompt, and read the plan before you let it publish. If it saves you even 15 minutes a day, that is a working week back by the summer. Start with whichever job annoys you most, and if you would like a hand choosing, our free 30 minute AI audit is a good place to begin.</p>

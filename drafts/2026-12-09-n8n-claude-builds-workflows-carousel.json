@@ -1,0 +1,87 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "n8n + Claude or ChatGPT",
+   "title": [
+    "n8n:",
+    "describe a job once,",
+    "it runs without you."
+   ],
+   "subtitle": "Tell Claude or ChatGPT the job. It builds the n8n workflow, tests it and fixes what breaks.",
+   "icon": "repeat",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "n8n's built-in MCP server now lets Claude or ChatGPT build workflows, not just run them. It builds, checks, runs a test and fixes errors, right in your n8n account.",
+   "start": "In every n8n edition, including the free one.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Why it matters",
+   "detail": "UK small business owners say they spend about 11 hours a week on admin, nearly twice the time they spend growing the business (American Express, July 2026).",
+   "start": "Most of it is the same few jobs, again and again.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Switch on MCP",
+   "detail": "In n8n, go to Instance settings, then Instance-level MCP, and select Enable MCP access. You need to be the owner or an admin.",
+   "start": "No n8n yet? Start on Cloud or the free Community Edition.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Connect your AI",
+   "detail": "On the same page, select Connect, pick Claude.ai or ChatGPT and use the one-click setup. Approve access when n8n asks. Revoke it there any time.",
+   "start": "A couple of minutes, once.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Describe one job",
+   "detail": "Paste this into Claude or ChatGPT:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Using n8n, build a workflow for my business. Every time [something happens], do [these steps]. Test it with one example and show me the result before you switch it on.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Check, then switch on",
+   "detail": "Open it in n8n to see each step. Test with one real example. Name the apps you want (Gmail, Google Sheets), or it will guess.",
+   "start": "Keep anything that pays or promises behind an approval.",
+   "icon": "invoice"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "Two 15-minute jobs a day is 2.5 hours a week, about 120 hours a year: three working weeks. n8n Cloud from about €20 a month. Illustrative numbers, not a promise.",
+   "start": "Plus every enquiry answered in seconds.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "It's a public preview. n8n says complex, branching workflows often need a second pass, and first versions can be over-built. \"Make this simpler\" usually fixes it.",
+   "start": "Test first. Then trust it.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": [
+    "Describe it.",
+    "Check it.",
+    "Switch it on."
+   ],
+   "body": "Want help choosing your first automation? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "Which job would you hand to an automation first?",
+   "icon": "target"
+  }
+ ]
+}
