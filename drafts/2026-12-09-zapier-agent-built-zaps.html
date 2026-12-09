@@ -1,0 +1,76 @@
+<p>Every small business has a handful of jobs that come round again and again. A new enquiry arrives, so someone copies the details into a spreadsheet and sends a holding reply. An invoice gets paid, so someone updates the tracker and thanks the customer. A review lands, so someone forwards it to the team. Each one takes a few minutes. Together they eat the week. In a <a href="https://startupsmagazine.co.uk/small-businesses-spend-more-time-on-admin-than-growing-their-business" target="_blank" rel="noopener">July 2026 survey of 1,000 UK small business owners for American Express and Small Business Saturday UK</a>, owners said they spend around 11 hours a week on admin and finance tasks, nearly twice the time they spend growing the business.</p>
+
+<p>Automation tools have been able to take these jobs off your plate for years, but setting one up meant learning a new editor, picking triggers and mapping fields. Most owners never got round to it. That changed on 1 December. Zapier opened its new agent-built Zaps to every free and paid account: you describe the job in plain English to Claude or ChatGPT, and the assistant builds the automation, tests it and switches it on in Zapier, where it keeps running after you close the chat. This guide shows you how to set it up, the prompt to use, and what it could give you back.</p>
+
+<h2>What has changed</h2>
+
+<p>Zapier is the automation service that links your apps together: when something happens in one (a form is filled in, an email arrives, a payment lands), it does something in another. Each of these automations is called a Zap. Until now you built Zaps yourself in Zapier's editor.</p>
+
+<p>With the new release, which Zapier announced as <a href="https://zapier.com/blog/agent-built-zaps/" target="_blank" rel="noopener">"Your agent builds it. Zapier keeps it running"</a>, the building moves into the AI assistant you already use. You connect Zapier to Claude, ChatGPT or another assistant once. From then on, you can tell it something like "every time someone fills in my website form, add them to my enquiries sheet and send them a friendly reply", and it chooses the app connections, writes the steps, tests them and deploys the Zap.</p>
+
+<p>Three things make this more useful than asking a chatbot to do the job each time:</p>
+
+<ul>
+<li><strong>It runs without you.</strong> The Zap lives on Zapier, so it fires when the trigger happens, at 2pm or 2am, whether or not your laptop is open.</li>
+<li><strong>It does the same thing every time.</strong> Zapier says the automation runs as fixed steps and only uses AI where a step genuinely needs judgment, such as sorting an email or drafting a reply. Monday's result looks like Friday's.</li>
+<li><strong>It looks after itself.</strong> When a login expires or a column gets renamed, Zapier says it will try to fix the Zap on its own, and it asks you first before any high-risk or low-confidence change.</li>
+</ul>
+
+<p>Every Zap your assistant builds also shows up in your Zapier account, with a history of each run, so you can see exactly what it did and switch it off with one click.</p>
+
+<h2>Set it up in three steps</h2>
+
+<p><strong>Step 1: Connect Zapier to your assistant.</strong> Go to <a href="https://zapier.com/mcp" target="_blank" rel="noopener">zapier.com/mcp</a>, sign in or create a free account, and follow the steps for the assistant you use. In Claude, Zapier appears as a connector you add once; in ChatGPT it is added as an app. Zapier says it takes about a minute. While you are there, connect the apps you want it to work with, such as Gmail, Google Sheets, your calendar or your accounts package. Your assistant gets access to those apps through Zapier, but never sees your passwords.</p>
+
+<p><strong>Step 2: Pick one job.</strong> Zapier's own advice is to start with one task: something you keep copying from one place to another, or something you do every week. Good first candidates for a small business:</p>
+
+<ul>
+<li>New website enquiry goes into a spreadsheet, and the customer gets a same-day acknowledgement.</li>
+<li>New booking in your calendar sends a reminder the day before.</li>
+<li>Paid invoice updates your tracker and sends a thank-you.</li>
+<li>Every Monday at 8am, a summary of last week's enquiries lands in your inbox.</li>
+</ul>
+
+<p><strong>Step 3: Describe it, check it, switch it on.</strong> Paste the prompt below into your assistant, fill in the brackets, and let it build. Read the plan it shows you before you say yes, and test it with one real example before you rely on it.</p>
+
+<h2>The prompt to use</h2>
+
+<p><strong>The simple version.</strong> This is the one on our slides, short enough to paste as is:</p>
+
+<blockquote><p>Using Zapier, build an automation for my business. Every time [something happens], do [these steps]. Show me the plan and test it with one example before you switch it on.</p></blockquote>
+
+<p><strong>The detailed prompt.</strong> For an automation you can trust with customers, give the assistant your real context and clear rules:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are helping me, the owner of a small UK business, build one reliable automation in Zapier that removes a repeat admin job from my week.</p>
+<p><strong>My business:</strong> [what you do, how many people, which apps you use: email, calendar, spreadsheet, accounts, website form]</p>
+<p><strong>The job today:</strong> [describe exactly what happens now, step by step, and roughly how often, for example: a website form arrives about 10 times a week, I copy the name, phone and job into my "Enquiries" Google Sheet, then email them to say I will call within a day]</p>
+<p><strong>The trigger:</strong> [what should start it: a new form entry, a new email with a certain subject, a paid invoice, or a time such as every Monday at 8am]</p>
+<p><strong>Hard rules:</strong> Never send anything to a customer without using my wording below. Never delete or overwrite existing rows or records. Use AI only for steps that need judgment; everything else should be a fixed step. If a step fails, notify me by email rather than guessing.</p>
+<p><strong>My wording:</strong> [paste the reply or message you want sent, with the parts that should change in brackets]</p>
+<p><strong>Preferences:</strong> Keep it to as few steps as possible. Name the Zap clearly so I can find it later. British spelling in anything customers see.</p>
+<p><strong>Output layout:</strong> Before building, show me a numbered plan: the trigger, each step, which app it uses, and roughly how many Zapier tasks it will use per run. After building, run one test with a real example and show me the result before switching it on.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything you need to get this right. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: describing the job as it happens today gives the assistant the real steps rather than an idealised version, the hard rules stop it sending made-up messages to customers or deleting data, the "show me the plan" step means you approve the design before anything runs, and the task count tells you up front whether it fits your plan. The questions at the end catch the detail you forgot to mention, such as which email address replies should come from.</p>
+
+<h2>What it costs</h2>
+
+<p>Zapier says agent-built Zaps are open to all free and paid accounts, and that every free account gets a Pro trial until 31 December 2026. The connection between Zapier and your assistant (Zapier calls it Zapier MCP) is free to use until 5 January 2027, after which each action the assistant takes through it uses one task. The automations themselves use tasks in the normal way: roughly one task for each action a Zap performs.</p>
+
+<p>Once the trial ends, the limits of your plan apply. <a href="https://zapier.com/pricing" target="_blank" rel="noopener">Zapier's pricing page</a> lists the Free plan at 100 tasks a month with two-step Zaps (one trigger, one action), and the Professional plan, which allows multi-step Zaps, from $19.99 a month billed annually. A simple "form to spreadsheet" Zap fits the free plan; one that also sends an email needs a paid plan. Check the live pricing page before you build anything you depend on, because Zapier is still in beta and the details may change.</p>
+
+<h2>What it could save</h2>
+
+<p>Here is a simple worked example. Say two jobs take you about 15 minutes each on a working day: logging enquiries and sending acknowledgements, and keeping your invoice tracker up to date. That is half an hour a day, or two and a half hours a week. Over 48 working weeks, that is about 120 hours a year, three full working weeks, handed to an automation that costs nothing on the free plan or about $20 a month on Professional. These are illustrative numbers on our assumptions, not a promise.</p>
+
+<p>The less obvious gain is speed. An enquiry that gets an instant, friendly acknowledgement is one that is less likely to ring the next business on the list. An automation never forgets to reply on a busy Friday.</p>
+
+<h2>One thing to watch</h2>
+
+<p>An automation does exactly what it is told, every time, including the mistakes. Test each Zap with a real example before you rely on it, keep anything that sends money or makes a promise to a customer behind an approval step, and check the run history in Zapier for the first week. Zapier's help pages also note a couple of limits in the beta, such as one agent-built Zap not being able to call another.</p>
+
+<h2>Where to start</h2>
+
+<p>Pick the one job you would most like never to do again. Connect Zapier to Claude or ChatGPT, paste the prompt, and read the plan before you switch it on. If it saves you even 15 minutes a day, that is a working week back by the summer. Start with whichever job annoys you most, and if you would like a hand choosing, our free 30 minute AI audit is a good place to begin.</p>

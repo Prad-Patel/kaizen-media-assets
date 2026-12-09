@@ -1,0 +1,83 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Zapier agent-built Zaps",
+   "title": [
+    "Zapier:",
+    "describe a job once,",
+    "it runs without you."
+   ],
+   "subtitle": "Tell Claude or ChatGPT the job. It builds the automation and Zapier keeps it running.",
+   "icon": "repeat",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "Since 1 December, Claude or ChatGPT can build a Zap for you from plain English. It picks the apps, tests the steps and switches it on. The Zap runs on Zapier, so it keeps working after you close the chat.",
+   "start": "Open to free and paid Zapier accounts.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Why it matters",
+   "detail": "UK small business owners say they spend about 11 hours a week on admin, nearly twice the time they spend growing the business (American Express, July 2026).",
+   "start": "Most of it is the same few jobs, again and again.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Connect Zapier",
+   "detail": "Go to zapier.com/mcp, sign in and add Zapier to Claude (as a connector) or ChatGPT (as an app). Connect the apps you want it to use: Gmail, Sheets, your calendar.",
+   "start": "About a minute. It never sees your passwords.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Pick one job",
+   "detail": "Something you copy from one place to another, or do every week. A new enquiry into a sheet with a same-day reply. A paid invoice into your tracker.",
+   "start": "Start with the one that annoys you most.",
+   "icon": "target"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Describe it",
+   "detail": "Paste this into Claude or ChatGPT:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Using Zapier, build an automation for my business. Every time [something happens], do [these steps]. Show me the plan and test it with one example before you switch it on.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Check, then switch on",
+   "detail": "Read the plan it shows you. Test with one real example. Every Zap appears in your Zapier account with a history of each run, and switches off with one click.",
+   "start": "Keep anything that pays or promises behind an approval.",
+   "icon": "invoice"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "Two 15-minute jobs a day is 2.5 hours a week, about 120 hours a year: three working weeks. Free plan: 100 tasks a month. Illustrative numbers, not a promise.",
+   "start": "Plus every enquiry answered in seconds.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "It's still in beta. Free accounts get a Pro trial to 31 December, then free plan limits apply (one trigger, one action). Check zapier.com/pricing before you rely on it.",
+   "start": "Test first. Then trust it.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": ["Describe it.", "Check it.", "Switch it on."],
+   "body": "Want help choosing your first automation? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "Which job would you hand to an automation first?",
+   "icon": "target"
+  }
+ ]
+}
