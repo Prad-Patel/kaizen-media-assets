@@ -1,0 +1,36 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    #st-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 76px; line-height: 1.04; letter-spacing: -.02em; }
+    .st-card { position: absolute; left: 80px; width: 840px; background: #fff; border-radius: 30px; padding: 36px 44px 40px; box-shadow: 0 14px 36px rgba(10,22,40,.10); }
+    .st-h { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 56px; line-height: 1.08; letter-spacing: -.02em; color: #D93A3F; }
+    .st-big { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 150px; line-height: 1; letter-spacing: -.04em; transform-origin: 0% 60%; }
+    .st-sub { margin-top: 10px; font-size: 38px; font-weight: 600; line-height: 1.25; }
+    .st-row { margin-top: 16px; font-size: 32px; color: #3B4A63; }
+    #st-src { position: absolute; left: 80px; right: 150px; top: 1110px; font-size: 30px; line-height: 1.35; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="stat" data-width="1080" data-height="1920">
+    <div id="st-title">Bonus: <span style="color:var(--blue,#2E7CF6)">your brand.</span></div>
+    <div class="st-card" id="st-c1" style="top: 330px">
+      <div class="st-h" style="color:var(--navy,#0A1628)">Save it as a style.</div>
+      <div class="st-sub">Your colours, fonts and best posts. Then every flyer matches.</div>
+    </div>
+    <div class="st-card" id="st-c2" style="top: 690px">
+      <div class="st-big" id="st-b2" style="color:#0B8F6C">&pound;800</div>
+      <div class="st-sub">a year back if you skip two &pound;400 reshoots.</div>
+      <div class="st-row" id="st-r1">Half-day styled shoot: &pound;350 to &pound;425</div>
+    </div>
+    <div id="st-src">Shoot prices: Whito UK study, Aug 2026. &pound;800 is our own example: use your own numbers.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#st-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#st-c1", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 1.0);
+    tl.fromTo("#st-c2", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 7.1);
+    tl.fromTo("#st-r1", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 8.4);
+    tl.fromTo("#st-src", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 10.0);
+    tl.fromTo("#st-b2", { scale: 0.85 }, { scale: 1, duration: 0.4, ease: "back.out(2)" }, 13.2);
+    tl.to(["#st-title", "#st-c1", "#st-c2", "#st-src"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 16.58);
+    window.__timelines["stat"] = tl;
+  </script>
+</template>
