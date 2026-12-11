@@ -25,7 +25,7 @@ We rebuilt it with Claude in one day. Three changes did the work:
 
 Since launch: more calls, more quote requests, better Google ranking and more reviews.
 
-Agencies typically quote £3,000 to £6,000 for a site like this. Claude, Supabase and Vercel, one day.
+Agencies typically quote £3,000 to £6,000 for a site like this. We did it in a day because our Claude was already set up for it: skills with our build playbooks, connectors to our tools, and lessons from every build before.
 
 Would an instant price on your website bring you more enquiries, or more time-wasters?
 
@@ -53,6 +53,8 @@ Would an instant price work on your site?
 ## TikTok
 
 we rebuilt an electrician's website with claude in 1 day. emergency call button first, instant price for 7 jobs, whatsapp for the talkers. more calls and quote requests since. full case study on our blog, link in bio #aitools #uksmallbusiness #smallbusinessuk #aiforbusiness
+
+Carousel (LinkedIn document, replaces the video on LinkedIn): doc/2026-12-11-claude-electrician-website-instant-quote-r2.pdf, title "Electrician website built with Claude in 1 day".
 
 ## X
 

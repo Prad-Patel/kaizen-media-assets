@@ -1,14 +1,73 @@
 {
   "footer": "kaizenaiconsulting.com",
   "slides": [
-    {"type": "cover", "kicker": "Claude case study", "title": ["An electrician's website,", "built in 1 day,", "with an instant price"], "subtitle": "Agencies typically quote £3,000 to £6,000 for a small business site. We built this one with Claude, Supabase and Vercel.", "icon": "phone"},
-    {"type": "item", "label": "The problem", "detail": "A local electrician with a strong reputation and a website that did nothing with it. Dated on a phone, weak on Google, a thin Business Profile. Work came by word of mouth.", "start": "Search for your own main service on your phone. Do you show up?", "icon": "alert"},
-    {"type": "shot", "label": "Emergencies first", "image": "/home/user/kaizen-media-assets/image/2026-12-11-claude-electrician-website-instant-quote-shot-home.png", "caption": "The homepage opens on the urgent job and one big call button. Client anonymised: name, logo and numbers blurred."},
-    {"type": "shot", "label": "An instant price", "image": "/home/user/kaizen-media-assets/image/2026-12-11-claude-electrician-website-instant-quote-shot-quote.png", "caption": "\"What do you need?\" Seven common jobs. The customer gets a ballpark, the business gets the lead."},
-    {"type": "item", "label": "A human route", "detail": "Next to the calculator: call or WhatsApp, on every page. A calculator should never be the only way in.", "start": "Put your phone number and one chat option beside every form.", "icon": "followup"},
-    {"type": "item", "label": "Why a price matters", "detail": "Just a third of Brits get a written quote for jobs over £500, and 36% of homeowners whose bill ran over had relied on online research for prices (Checkatrade). People look for prices online anyway.", "start": "Give a rough price on your site, even a range.", "icon": "cost"},
-    {"type": "item", "label": "Since launch", "detail": "More calls, more quote requests, a better Google ranking and more reviews. We keep the client's exact numbers private.", "start": "Track calls and enquiries for a month before and after any change.", "icon": "target"},
-    {"type": "item", "label": "How one day was possible", "detail": "Claude did the design and the code. Vercel hosts it and Supabase runs the database, so there are no servers to look after. A person checks every price and phone link before launch.", "start": "Write a one-page brief: what you do, the jobs you want, where, and why people trust you.", "icon": "task"},
-    {"type": "end", "title": ["A front desk,", "not a brochure."], "body": "It answers the emergency, prices the planned job and passes the lead on, at any hour.", "cta": "Would an instant price on your website bring you more enquiries, or more time-wasters?", "icon": "target"}
+    {
+      "type": "cover",
+      "kicker": "Claude case study",
+      "title": [
+        "An electrician's website,",
+        "built in 1 day,",
+        "with an instant price"
+      ],
+      "subtitle": "Agencies typically quote £3,000 to £6,000 for a small business site. We built this one with Claude, Supabase and Vercel.",
+      "icon": "phone"
+    },
+    {
+      "type": "item",
+      "label": "The problem",
+      "detail": "A local electrician with a strong reputation and a website that did nothing with it. Dated on a phone, weak on Google, a thin Business Profile. Work came by word of mouth.",
+      "start": "Search for your own main service on your phone. Do you show up?",
+      "icon": "alert"
+    },
+    {
+      "type": "shot",
+      "label": "Emergencies first",
+      "image": "/home/user/kaizen-media-assets/image/2026-12-11-claude-electrician-website-instant-quote-shot-home.png",
+      "caption": "The homepage opens on the urgent job and one big call button. Client anonymised: name, logo and numbers blurred."
+    },
+    {
+      "type": "shot",
+      "label": "An instant price",
+      "image": "/home/user/kaizen-media-assets/image/2026-12-11-claude-electrician-website-instant-quote-shot-quote.png",
+      "caption": "\"What do you need?\" Seven common jobs. The customer gets a ballpark, the business gets the lead."
+    },
+    {
+      "type": "item",
+      "label": "A human route",
+      "detail": "Next to the calculator: call or WhatsApp, on every page. A calculator should never be the only way in.",
+      "start": "Put your phone number and one chat option beside every form.",
+      "icon": "followup"
+    },
+    {
+      "type": "item",
+      "label": "Why a price matters",
+      "detail": "Just a third of Brits get a written quote for jobs over £500, and 36% of homeowners whose bill ran over had relied on online research for prices (Checkatrade). People look for prices online anyway.",
+      "start": "Give a rough price on your site, even a range.",
+      "icon": "cost"
+    },
+    {
+      "type": "item",
+      "label": "Since launch",
+      "detail": "More calls, more quote requests, a better Google ranking and more reviews. We keep the client's exact numbers private.",
+      "start": "Track calls and enquiries for a month before and after any change.",
+      "icon": "target"
+    },
+    {
+      "type": "item",
+      "label": "How one day was possible",
+      "detail": "We had already set Claude up for this: skills with our own build playbooks, connectors to the tools we use, and lessons from every build before. So it works quickly, correctly and to our standards. Vercel hosts it, Supabase runs the database.",
+      "start": "Write your process down once as a skill, so your AI follows it every time.",
+      "icon": "task"
+    },
+    {
+      "type": "end",
+      "title": [
+        "A front desk,",
+        "not a brochure."
+      ],
+      "body": "It answers the emergency, prices the planned job and passes the lead on, at any hour.",
+      "cta": "Would an instant price on your website bring you more enquiries, or more time-wasters?",
+      "icon": "target"
+    }
   ]
 }
