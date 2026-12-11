@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ttl { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ttl .b { color: var(--blue, #2E7CF6); }
+    .row { position: absolute; left: 80px; width: 840px; display: flex; gap: 26px; align-items: center; background: #fff; border-radius: 26px; padding: 24px 30px; box-shadow: 0 10px 28px rgba(10,22,40,.08); }
+    .num { flex: 0 0 64px; height: 64px; border-radius: 50%; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 36px; display: flex; align-items: center; justify-content: center; }
+    .rh { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -.01em; line-height: 1.1; }
+    .shot { position: absolute; left: 80px; width: 920px; border-radius: 22px; overflow: hidden; box-shadow: 0 16px 40px rgba(10,22,40,.16); border: 3px solid #fff; }
+    .shot img { display: block; width: 100%; transform-origin: 20% 40%; }
+  </style>
+  <div id="root" data-composition-id="problem" data-width="1080" data-height="1920">
+    <div class="ttl" id="p-t">The <span style="color:#D93A3F">old</span> site.</div>
+    <div class="row" id="p-1" style="top: 360px"><div class="num" style="background:#D93A3F">&#10005;</div><div class="rh">Looked dated on a phone</div></div>
+    <div class="row" id="p-2" style="top: 520px"><div class="num" style="background:#D93A3F">&#10005;</div><div class="rh">Hard to find on Google</div></div>
+    <div class="row" id="p-3" style="top: 680px"><div class="num" style="background:#D93A3F">&#10005;</div><div class="rh">Not bringing in work</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-t", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#p-1", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 0.9);
+    tl.fromTo("#p-2", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 2.1);
+    tl.fromTo("#p-3", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 3.5);
+    tl.to(["#p-t", "#p-1", "#p-2", "#p-3"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 5.15);
+    window.__timelines["problem"] = tl;
+  </script>
+</template>

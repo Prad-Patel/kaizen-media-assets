@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ttl { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ttl .b { color: var(--blue, #2E7CF6); }
+    .row { position: absolute; left: 80px; width: 840px; display: flex; gap: 26px; align-items: center; background: #fff; border-radius: 26px; padding: 24px 30px; box-shadow: 0 10px 28px rgba(10,22,40,.08); }
+    .num { flex: 0 0 64px; height: 64px; border-radius: 50%; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 36px; display: flex; align-items: center; justify-content: center; }
+    .rh { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -.01em; line-height: 1.1; }
+    .shot { position: absolute; left: 80px; width: 920px; border-radius: 22px; overflow: hidden; box-shadow: 0 16px 40px rgba(10,22,40,.16); border: 3px solid #fff; }
+    .shot img { display: block; width: 100%; transform-origin: 20% 40%; }
+    .chip { position: absolute; left: 80px; background: #0E8F6B; color: #fff; font-weight: 700; font-size: 38px; padding: 16px 28px; border-radius: 40px; }
+  </style>
+  <div id="root" data-composition-id="quote" data-width="1080" data-height="1920">
+    <div class="ttl" id="q-t">2. <span class="b">An instant price.</span></div>
+    <div class="shot" id="q-shot" style="top: 360px"><img id="q-img" src="assets/quote.jpg" alt="Instant price calculator" /></div>
+    <div class="chip" id="q-c1" style="top: 850px">7 common jobs</div>
+    <div class="chip" id="q-c2" style="top: 950px; background: var(--blue, #2E7CF6)">Customer gets a ballpark. You get the lead.</div>
+    <div class="row" id="q-r3" style="top: 1060px"><div class="num" style="background:var(--navy,#0A1628)">3</div><div class="rh">Or just call, or WhatsApp</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#q-t", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#q-shot", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.3);
+    tl.fromTo("#q-img", { scale: 1 }, { scale: 1.05, duration: 10.5, ease: "none" }, 0.3);
+    tl.fromTo("#q-c1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 2.0);
+    tl.fromTo("#q-c2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 4.3);
+    tl.fromTo("#q-r3", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 7.4);
+    tl.to(["#q-t", "#q-shot", "#q-c1", "#q-c2", "#q-r3"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 11.1);
+    window.__timelines["quote"] = tl;
+  </script>
+</template>

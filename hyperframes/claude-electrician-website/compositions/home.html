@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ttl { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ttl .b { color: var(--blue, #2E7CF6); }
+    .row { position: absolute; left: 80px; width: 840px; display: flex; gap: 26px; align-items: center; background: #fff; border-radius: 26px; padding: 24px 30px; box-shadow: 0 10px 28px rgba(10,22,40,.08); }
+    .num { flex: 0 0 64px; height: 64px; border-radius: 50%; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 36px; display: flex; align-items: center; justify-content: center; }
+    .rh { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -.01em; line-height: 1.1; }
+    .shot { position: absolute; left: 80px; width: 920px; border-radius: 22px; overflow: hidden; box-shadow: 0 16px 40px rgba(10,22,40,.16); border: 3px solid #fff; }
+    .shot img { display: block; width: 100%; transform-origin: 20% 40%; }
+    #h-ring { position: absolute; left: 97px; top: 730px; width: 196px; height: 65px; border: 6px solid #0E8F6B; border-radius: 40px; }
+    #h-note { position: absolute; left: 80px; top: 1000px; font-size: 34px; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="home" data-width="1080" data-height="1920">
+    <div class="ttl" id="h-t">1. <span class="b">Emergencies first.</span></div>
+    <div class="shot" id="h-shot" style="top: 380px"><img id="h-img" src="assets/home.jpg" alt="New homepage" /></div>
+    <div id="h-ring"></div>
+    <div id="h-note">Client anonymised: name, logo and numbers blurred.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#h-t", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#h-shot", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.3);
+    tl.fromTo("#h-img", { scale: 1 }, { scale: 1.06, duration: 5.0, ease: "none" }, 0.3);
+    tl.fromTo("#h-note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.8);
+    tl.fromTo("#h-ring", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 2.9);
+    tl.to(["#h-t", "#h-shot", "#h-ring", "#h-note"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 5.13);
+    window.__timelines["home"] = tl;
+  </script>
+</template>
