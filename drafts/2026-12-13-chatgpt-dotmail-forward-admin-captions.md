@@ -37,7 +37,7 @@ Simple prompt in the video, detailed prompt on our blog, link in bio.
 #aitools #uksmallbusiness #smallbusinessuk #chatgpt
 
 ## TikTok
-ChatGPT now has its own email address. Forward it your quotes, enquiries and invoices and get the work back: that's 4 hours a week on our numbers. Pro and Business now. Simple prompt in the video, detailed prompt on our blog, link in bio. #aitools #uksmallbusiness #smallbusinessuk #chatgpt
+ChatGPT's dots now have their own email address. Forward one your quotes, enquiries and invoices and get the work back: that's 4 hours a week on our numbers. Pro and Business now. Simple prompt in the video, detailed prompt on our blog, link in bio. #aitools #uksmallbusiness #smallbusinessuk #chatgpt
 
 ## Google Business
 ChatGPT's assistants, called dots, can now have their own email address. Forward a supplier quote, an enquiry or an invoice and the dot emails back the work. Our new guide covers setup, five jobs to forward first, a simple and a detailed prompt, and the one setting to be careful with.
