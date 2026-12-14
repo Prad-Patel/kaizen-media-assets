@@ -1,0 +1,83 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Gemini Business plugin",
+   "title": [
+    "Gemini:",
+    "check your rivals'",
+    "prices in 15 minutes."
+   ],
+   "subtitle": "Prices and reviews, side by side, instead of an afternoon of tabs.",
+   "icon": "target",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "On 10 December Google added plugins to the Gemini app. The Business plugin compares your prices and reviews with competitors, reviews last month's results and drafts marketing posts.",
+   "start": "Google's post mentions no price for it.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Install it",
+   "detail": "Update the Gemini app, or open gemini.google.com, signed in with your business Google account. Install the Business plugin and connect only the apps you're happy for it to read.",
+   "start": "Not there yet? Skip to slide 6 anyway.",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: List your rivals",
+   "detail": "Write down three to five competitors by name and town, plus the two or three jobs or products you most often lose on price.",
+   "start": "It can only compare what you point it at.",
+   "icon": "team"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Call it in a chat",
+   "detail": "Start a new chat, type @ and pick the Business plugin. Then paste the prompt on the next slide with your brackets filled in.",
+   "start": "One chat, once a month.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Paste this prompt",
+   "detail": "Fill in the brackets:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Compare my prices and Google reviews with [competitor 1], [competitor 2] and [competitor 3] in [town] for [your main service]. Show it as a table, then give me three things to change this month.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 5: Act on three things",
+   "detail": "Match or explain a price gap, win on a complaint your rivals keep getting, and chase reviews if they have three times yours. Then ask it for a Google post about what you do better.",
+   "start": "Paste this month's table in next month.",
+   "icon": "invoice"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "Checking five rivals by hand is about two hours. With the plugin, call it 15 minutes. Once a month, that's about 21 hours a year back. Illustrative numbers, not a promise.",
+   "start": "Plus the quotes you stop losing on price.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "Plenty of businesses don't publish prices. Treat any figure without a link as unknown, and click through before you change your own prices.",
+   "start": "No link, no number.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": ["List them.", "Ask Gemini.", "Act."],
+   "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "Which competitor would you check first?",
+   "icon": "target"
+  }
+ ]
+}
