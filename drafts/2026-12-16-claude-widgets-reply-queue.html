@@ -1,0 +1,70 @@
+<p>Every small business has the same leak. A customer emails about a quote, you see it on your phone between jobs, you mean to reply later, and by the time you get back to it they have booked someone who answered first. Nobody decides to ignore them. The email just slides down the inbox under newsletters and receipts.</p>
+
+<p>Claude can now plug that leak from your phone's Home Screen. On 14 December Anthropic launched Home Screen widgets: you describe a widget in a chat, Claude builds it, and it sits on your phone next to your apps, updating itself through the day. We think the most useful first widget for almost any small business is a simple one: a list of customers who are waiting on a reply from you, oldest first. This guide shows how to make it, the exact prompt, and what it could be worth.</p>
+
+<h2>What Claude's widgets are</h2>
+
+<p>According to <a href="https://claude.com/changelog/home-screen-widgets-from-claude" target="_blank" rel="noopener">Anthropic's changelog</a>, you can now ask Claude in a chat to make a widget for your Home Screen, and it keeps updating when the Claude app is closed. <a href="https://claude.com/resources/articles/make-widgets" target="_blank" rel="noopener">Anthropic's guide to making widgets</a> fills in the detail:</p>
+
+<ul>
+<li><strong>Who gets it.</strong> It is in beta on the Pro, Max and Ultra plans, in the Claude app on iPhone and iPad (iOS 26.4 or later) and Android (Android 12 or later). Update the app first.</li>
+<li><strong>What it can read.</strong> Each widget can use one app you have connected to Claude, or websites you approve, and it can use Claude itself to summarise what it finds.</li>
+<li><strong>How often it updates.</strong> Usually every 15 to 60 minutes. If you do not open the Claude app for seven days, updates pause until you do.</li>
+<li><strong>What it costs.</strong> There is no separate charge, but building a widget and its updates count towards your plan's usage limits, even when the app is closed.</li>
+</ul>
+
+<p>Anthropic's own examples include a meeting-prep widget, a launch countdown and a list of store orders from a spreadsheet. Ours is aimed at the job that most often costs a small business money.</p>
+
+<h2>Why a reply widget is worth having</h2>
+
+<p>Speed wins work. A study of 1.25 million sales leads published in the <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" target="_blank" rel="noopener">Harvard Business Review</a> found that firms which got back to an online enquiry within an hour were nearly seven times as likely to have a meaningful conversation with that customer as firms that waited even one hour more, and over 60 times as likely as firms that waited a day. It is an older, mostly American study, but anyone who has lost a quote to a quicker competitor will recognise it.</p>
+
+<p>The problem is rarely effort. It is visibility. Your inbox shows you everything in the order it arrived, so the customer who matters is buried under the delivery notice that does not. A widget that shows only the people waiting on you, with how long they have waited, turns "I must check my email" into a glance at your phone.</p>
+
+<h2>Step 1: Connect Gmail to Claude</h2>
+
+<p>The widget needs somewhere to read from, so connect your business email first. In the Claude app or at claude.ai, open Settings, then Connectors, and connect Gmail with the account your customers write to. Each widget can use one connected app, so keep this one to email.</p>
+
+<p>If your business email is on Outlook rather than Gmail, check the connector list in your app: the same idea works with any email connector Claude supports, and Anthropic notes that most health and finance connectors are not supported for widgets yet.</p>
+
+<h2>Step 2: Ask Claude for the widget</h2>
+
+<p><strong>The simple prompt.</strong> Open a new chat in the Claude app on your phone and paste this:</p>
+
+<blockquote><p>Make me a Home Screen widget that shows customer emails I haven't replied to yet, oldest first, with how long each one has been waiting. Leave out newsletters, receipts and notifications.</p></blockquote>
+
+<p>Claude will usually ask for permission to use Gmail before it builds anything. Say yes, have a look at the first version, and ask for changes in plain English ("make anything over four hours red", "show the subject line, not the first sentence").</p>
+
+<p><strong>The detailed prompt.</strong> For a widget you can rely on every day, give Claude your context and clear rules:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are building me, the owner of a small UK business, a Home Screen widget so no customer waits too long for a reply.</p>
+<p><strong>My business:</strong> [what you do, your opening hours, who usually emails you: new enquiries, existing customers, suppliers]</p>
+<p><strong>What counts as a customer email:</strong> [for example: anything from my website form, anyone asking for a quote, booking or price, and replies from existing customers; not suppliers, newsletters, receipts, delivery notices or automated alerts]</p>
+<p><strong>Hard rules:</strong> Only read my inbox, never send, delete or label anything. Show each person's first name and the subject only, nothing from the body of the email. An email drops off the list as soon as I reply to it. If you are not sure whether something is from a customer, include it rather than hide it.</p>
+<p><strong>Preferences:</strong> Oldest first. Green under one hour, amber up to four hours, red after that. A count of how many are waiting at the top.</p>
+<p><strong>Output layout:</strong> A title "Waiting on you", the count, then up to five rows of name, subject and time waited, and the time it last updated at the bottom. Tapping a row should open that email.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything you need to get this right. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: spelling out what counts as a customer stops the widget filling up with receipts, the hard rules keep it read-only and keep private details off your lock screen, and "include it rather than hide it" means a mistake costs you a glance rather than a customer. The colour bands turn the list into a to-do you can read in a second.</p>
+
+<h2>Step 3: Put it on your Home Screen</h2>
+
+<p>On iPhone, Anthropic's guide says to touch and hold your Home Screen, tap Edit, then Add Widget, choose Claude, swipe to Widgets and tap Add Widget, then tap Choose and pick yours. On Android, add it from your widget list in the usual way; Android also lets you scroll longer lists and match the widget to your wallpaper. Put it on your first screen, where you will see it every time you unlock your phone.</p>
+
+<h2>Step 4: Make it part of your day</h2>
+
+<p>The habit is simple: anything red gets a reply before your next job, even if it is only "Thanks, I will send the quote by 5pm." Ask Claude in the same chat to draft those quick replies for you. Once that works, the same approach makes other useful widgets: today's bookings from your calendar, or orders from a shared spreadsheet, each from its one connected app.</p>
+
+<h2>What it could save</h2>
+
+<p>On our own illustrative numbers: if you check your inbox ten times a day for three minutes just to see who is waiting, that is two and a half hours a week. A glance at a widget takes seconds. The bigger number is the work you stop losing. If one enquiry a month that would have gone cold gets a reply in time and turns into a £400 job, that is £4,800 a year of work you were already being offered. These are worked examples, not a promise; your own numbers will depend on how many enquiries you get and what a job is worth.</p>
+
+<h2>One thing to watch</h2>
+
+<p>Widgets are in beta, and Anthropic says Claude may not get one right on the first try, so check the list against your inbox for the first few days. Remember too that your Home Screen is visible to anyone who sees your phone, which is why the prompt keeps it to first names and subjects. And because updates use your plan's allowance, one or two widgets you actually use beat a screen full of them.</p>
+
+<h2>Where to start</h2>
+
+<p>Update the Claude app, connect Gmail, paste the simple prompt and put the widget on your first screen today. If you would like help setting Claude up for jobs like this across your business, our free 30 minute AI audit is a good place to start.</p>

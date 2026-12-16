@@ -1,0 +1,16 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {"type": "cover", "kicker": "Claude widgets", "title": ["Claude widgets:", "never leave a", "customer waiting."], "subtitle": "Build a Home Screen widget that shows every customer waiting on a reply, oldest first.", "icon": "phone", "highlight": "Simple prompt on slide 6"},
+  {"type": "item", "label": "What's new", "detail": "Since 14 December you can ask Claude in a chat to build a widget for your phone's Home Screen. It updates itself every 15 to 60 minutes, even with the app closed.", "start": "Beta on Pro, Max and Ultra. iOS 26.4+ or Android 12+.", "icon": "data"},
+  {"type": "shot", "label": "The one we'd build first", "image": "/home/user/kaizen-media-assets/image/2026-12-16-claude-widgets-reply-queue-mock.png", "caption": "Customers waiting on a reply, oldest first. Our mock-up, demo data."},
+  {"type": "item", "label": "Why it matters", "detail": "Firms that answered an online enquiry within an hour were nearly 7 times as likely to reach the customer as firms that waited an hour longer (Harvard Business Review study, 1.25m leads).", "start": "The reply you forget is the job you lose.", "icon": "followup"},
+  {"type": "item", "label": "Step 1: Connect Gmail", "detail": "Update the Claude app. Then in Settings, Connectors, connect the Gmail account your customers write to. Each widget reads from one connected app.", "start": "Keep this widget to email only.", "icon": "repeat"},
+  {"type": "item", "label": "Step 2: Paste this prompt", "detail": "In a new chat on your phone:", "start": "The detailed prompt is on our blog.", "icon": "quote", "feature": true, "quote": "Make me a Home Screen widget that shows customer emails I haven't replied to yet, oldest first, with how long each one has been waiting. Leave out newsletters, receipts and notifications.", "start_label": "Want better results?"},
+  {"type": "item", "label": "Step 3: Add it to your screen", "detail": "iPhone: touch and hold the Home Screen, tap Edit, Add Widget, choose Claude, then pick yours. Android: add it from your widget list.", "start": "Put it on your first screen.", "icon": "grid"},
+  {"type": "item", "label": "Step 4: Clear the reds", "detail": "Anything waiting over four hours gets a reply before your next job, even a quick 'quote by 5pm'. Ask Claude in the same chat to draft it.", "start": "A glance replaces ten inbox checks.", "icon": "task"},
+  {"type": "item", "label": "What it could save", "detail": "Ten inbox checks a day at three minutes is 2.5 hours a week. And one rescued £400 job a month is £4,800 a year. Illustrative numbers, not a promise.", "start": "Work you were already being offered.", "icon": "cost"},
+  {"type": "item", "label": "One thing to watch", "detail": "It's a beta, so check it against your inbox for the first few days. Keep it to first names and subjects: your Home Screen is on show.", "start": "Updates count towards your Claude usage.", "icon": "alert"},
+  {"type": "end", "title": ["Connect it.", "Ask Claude.", "Reply first."], "body": "Want help setting Claude up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.", "cta": "What would you put on your Home Screen widget?", "icon": "target"}
+ ]
+}
