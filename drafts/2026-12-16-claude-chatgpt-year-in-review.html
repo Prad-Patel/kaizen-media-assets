@@ -1,0 +1,73 @@
+<p>Most owners mean to sit down in the quiet week after Christmas and look properly at the year. Which months were strong, which customers paid the bills, which products quietly stopped selling, and what to change in January. In practice it means a day of exporting reports, building pivot tables and squinting at columns, so it gets pushed to "next week" and January starts the same way December ended.</p>
+
+<p>That day is now about half an hour. Claude and ChatGPT can both read a spreadsheet you upload, do the sums, draw the charts and write up what they found in plain English. You bring one export from your till, accounts or booking system and a good prompt, and you get your year in review and a short plan for 2027 before your coffee goes cold. This guide shows exactly how to do it, with the prompt we would give a client.</p>
+
+<h2>Why the year-end review never happens</h2>
+
+<p>It is not that owners do not care about their numbers. It is that the numbers sit behind hours of admin. The <a href="https://smebusinessnews.co.uk/2026/07/20/amex-sme-barometer-small-business-owners-spend-nearly-twice-the-time-on-admin-than-growing-their-business/" target="_blank" rel="noopener">American Express SME Business Barometer</a> (July 2026, 1,000 UK small business owners) found owners spend an average of 11 hours a week on admin and finance tasks, about six working days a month, against roughly 3.6 days a month on sales and growing the business. After a year like that, a full day in a spreadsheet is the last thing anyone wants to volunteer for.</p>
+
+<p>The AI does not replace your judgement here. It removes the slow part: sorting, totalling, comparing months and turning a wall of rows into something you can read. You still decide what to do about it.</p>
+
+<h2>What Claude and ChatGPT can do with your file</h2>
+
+<p>Both assistants now run real calculations on uploaded files rather than guessing from a glance at the text.</p>
+
+<ul>
+<li><strong>Claude.</strong> Anthropic's help pages say <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude" target="_blank" rel="noopener">code execution and file creation</a> is available on every plan, Free included, on the web, desktop and mobile apps. Switch it on under Settings, then Capabilities. It reads CSV and Excel files up to 30MB each, can draw charts and can hand you back a finished spreadsheet or report.</li>
+<li><strong>ChatGPT.</strong> OpenAI's <a href="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt" target="_blank" rel="noopener">data analysis</a> feature does the same job. Free users can upload a few files a day; paid plans get far more. If an answer looks partial on a big file, OpenAI suggests asking it to look at specific sheets or splitting the file.</li>
+</ul>
+
+<p>Either is fine for this. Use the one you already pay for, or whichever you are already comfortable with.</p>
+
+<h2>Step 1: Export one year of sales</h2>
+
+<p>Pull one file covering 1 January to today from wherever your sales live: Xero, QuickBooks, FreeAgent, Square, Shopify, SumUp, your booking system, or the spreadsheet you keep yourself. A sales or invoice report with a date, customer, product or service, and amount on each row is ideal. Export it as CSV or Excel.</p>
+
+<p>Before you upload, delete columns you do not need, especially customer email addresses, phone numbers and home addresses. The analysis only needs names (or account codes) and amounts. If you want to compare against costs, export a second file of expenses by category.</p>
+
+<h2>Step 2: Upload it and paste the prompt</h2>
+
+<p><strong>The simple prompt.</strong> Upload your file, then paste this with the brackets filled in:</p>
+
+<blockquote><p>This is my [business type]'s sales for 2026. Show my best and worst months, my top 10 customers and products, and anything that dropped off. Then give me three things to do in January.</p></blockquote>
+
+<p>That gets you a useful first pass in a few minutes. For a review you can actually plan from, give it your context and some firm rules.</p>
+
+<p><strong>The detailed prompt.</strong></p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are a careful analyst helping me, the owner of a small UK business, review 2026 from my own sales data and set three priorities for January 2027.</p>
+<p><strong>My business:</strong> [what you sell, who to, how many staff, anything unusual about this year such as a move, a new service or a quiet summer]</p>
+<p><strong>The data:</strong> [say what each file is, for example "sales.csv is every invoice from Xero, 1 Jan to 15 Dec 2026; costs.csv is expenses by category"]</p>
+<p><strong>What I want to know:</strong> [for example: is the new service worth keeping, which customers have gone quiet, are my prices keeping up]</p>
+<p><strong>Hard rules:</strong> Calculate every figure from the files using code, never estimate. Show the total you calculated for the year so I can check it against my accounts. If a column is unclear or data looks missing, say so rather than guessing. Keep anything you write about named customers to facts from the data.</p>
+<p><strong>Preferences:</strong> Plain English, short paragraphs, pounds to the nearest pound, readable on a phone.</p>
+<p><strong>Output layout:</strong> (1) The year in five lines. (2) A chart of sales by month, with the best and worst months named. (3) A table of the top 10 customers and top 10 products or services, with their share of sales. (4) Customers who bought in the first half of the year but not since. (5) Three priorities for January, each tied to a number above. (6) A one-page summary as a downloadable file.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything you need to get this right. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: the labelled blocks give the assistant your real context instead of leaving it to assume, "using code, never estimate" pushes it to run the sums rather than eyeball them, and asking for the yearly total is your quick check that it read the whole file. The questions at the end catch things like refunds, VAT or a column it misread, before they skew the answer.</p>
+
+<h2>Step 3: Check the total, then push back</h2>
+
+<p>Before you read any conclusions, compare the yearly total it reports with the figure in your accounts. If they match, the analysis is working from the right data. If not, ask why: usually it is a header row, refunds, or a column of VAT included twice.</p>
+
+<p>Then interrogate it like you would a bookkeeper. "Why was March so low?" "Which of the quiet customers were worth more than £1,000?" "What happens to the year if I put prices up 5% on the top three services?" Each follow-up takes seconds because the file is already loaded.</p>
+
+<h2>Step 4: Turn it into a January plan</h2>
+
+<p>The useful output is not the chart, it is the three priorities. Good ones are specific and tied to a number: "call the six customers who spent over £1,000 in the first half and have not ordered since", "drop the product that made 2% of sales and took the most time", "book the quiet-month offer for March now". Ask it to draft the first email to the lapsed customers while you are there. Save the one-page summary somewhere you will see it in January.</p>
+
+<h2>What it could save</h2>
+
+<p>On our own illustrative numbers: pulling the reports, building the pivot tables and writing up a year-end review by hand is easily a working day for a small business, say seven hours. With one export and the prompt above, call it 30 minutes including the checking. That is about six and a half hours back in the week you least want to spend on admin, and if you repeat the review every quarter, around 26 hours across the year. These are worked examples, not a promise, and a messy export will take longer the first time.</p>
+
+<p>The bigger win is the bit that never happened before: a review you actually did, and three changes made in January rather than March.</p>
+
+<h2>One thing to watch</h2>
+
+<p>Keep personal data out of the file. Strip customer emails, phone numbers and addresses before you upload, and if you are on a business plan, check your workspace settings for how uploads are handled. And treat the AI's conclusions as a first draft from a quick junior analyst: the figures are calculated, but the "why" is a suggestion for you to check.</p>
+
+<h2>Where to start</h2>
+
+<p>Pick a quiet half hour before New Year, export one file, and run the simple prompt. If the answer surprises you, run the detailed one. If you would like help setting AI up for jobs like this across your business, our free 30 minute AI audit is a good place to start.</p>

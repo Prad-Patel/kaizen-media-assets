@@ -1,0 +1,15 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {"type": "cover", "kicker": "Claude or ChatGPT", "title": ["Claude or ChatGPT:", "your 2026 review", "in 30 minutes."], "subtitle": "One sales export, one prompt, and a January plan. Not a lost day in a spreadsheet.", "icon": "data", "highlight": "Simple prompt on slide 5"},
+  {"type": "item", "label": "Why it never happens", "detail": "UK owners already spend about 11 hours a week on admin and finance (Amex SME Barometer, July 2026). A day of pivot tables after Christmas is the first thing to go.", "start": "The slow part is the bit AI now does.", "icon": "calendar"},
+  {"type": "item", "label": "Step 1: Switch it on", "detail": "Claude: Settings, then Capabilities, switch on code execution and file creation. It works on every plan, Free included. ChatGPT reads spreadsheets as standard.", "start": "Use whichever you already have.", "icon": "repeat"},
+  {"type": "item", "label": "Step 2: Export sales", "detail": "Pull 1 January to today from Xero, QuickBooks, Square, Shopify or your own sheet. Date, customer, item and amount on each row. Delete emails, phones and addresses first.", "start": "CSV or Excel both work.", "icon": "invoice"},
+  {"type": "item", "label": "Step 3: Paste this prompt", "detail": "Upload the file, then fill in the bracket:", "start": "The detailed prompt is on our blog.", "icon": "quote", "feature": true, "quote": "This is my [business type]'s sales for 2026. Show my best and worst months, my top 10 customers and products, and anything that dropped off. Then give me three things to do in January.", "start_label": "Want better results?"},
+  {"type": "item", "label": "Step 4: Check the total", "detail": "Ask for the year's total and compare it with your accounts. If it's out, ask why: usually refunds, VAT or a header row.", "start": "Matching total, trustworthy answer.", "icon": "task"},
+  {"type": "item", "label": "Step 5: Ask the follow-ups", "detail": "Why was March low? Which quiet customers spent over £1,000? What if prices went up 5% on my top three? Each answer takes seconds.", "start": "Then ask it to draft the win-back email.", "icon": "followup"},
+  {"type": "item", "label": "What it could save", "detail": "A year-end review by hand is about a working day. With one export and the prompt, call it 30 minutes. Quarterly, that's around 26 hours a year back. Illustrative, not a promise.", "start": "Plus a plan you actually made.", "icon": "cost"},
+  {"type": "item", "label": "One thing to watch", "detail": "The figures are calculated, but the reasons it gives are suggestions. Treat it like a quick junior analyst and check anything you act on.", "start": "Numbers from code, judgement from you.", "icon": "alert"},
+  {"type": "end", "title": ["Export it.", "Ask it.", "Plan January."], "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.", "cta": "What's the one number you'd want to know about your year?", "icon": "target"}
+ ]
+}
