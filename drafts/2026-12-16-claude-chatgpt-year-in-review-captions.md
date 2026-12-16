@@ -2,7 +2,7 @@
 
 Blog title: Claude or ChatGPT: Upload Your 2026 Sales and Get Your Year in Review in 30 Minutes, Not a Lost Day
 Slug: claude-chatgpt-year-in-review
-seoTitle: Your 2026 Year in Review in 30 Minutes with Claude or ChatGPT
+seoTitle: Claude or ChatGPT: Your Year in Review in 30 Minutes
 seoDescription: Upload one sales export to Claude or ChatGPT and get your best months, top customers and a three-point January plan, with the prompt to paste.
 service: /automate/
 Hook type: tool + time payoff (how-to), tool named first.
