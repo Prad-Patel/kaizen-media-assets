@@ -1,0 +1,15 @@
+{
+  "footer": "kaizenaiconsulting.com",
+  "slides": [
+    {"type": "cover", "kicker": "Claude Code case study", "title": ["Free-trial enquiries", "doubled in the", "first month"], "subtitle": "A new website and a trial tracker that follows up on its own, built in Claude Code for Streets Ahead Dance Company in Enfield.", "icon": "target"},
+    {"type": "item", "label": "One job for the website", "detail": "Streets Ahead teaches street dance, acro and musical theatre to ages 4 to 18. We gave the new site one job: get a parent to book a free trial. The button sits on every page.", "start": "Make the one action that brings you work the loudest thing on every page.", "icon": "phone"},
+    {"type": "shot", "label": "Book a Free Trial, everywhere", "image": "/home/user/kaizen-media-assets/image/2026-12-18-streets-ahead-dance-studio-shot-home.png", "caption": "Classes, ages and \"no experience needed\" answered before the first scroll."},
+    {"type": "shot", "label": "Three steps, under two minutes", "image": "/home/user/kaizen-media-assets/image/2026-12-18-streets-ahead-dance-studio-shot-trial.png", "caption": "Class, date, details. \"Not sure\" is an option, so hesitation never stops a booking."},
+    {"type": "shot", "label": "Every trial on one board", "image": "/home/user/kaizen-media-assets/image/2026-12-18-streets-ahead-dance-studio-shot-leads.png", "caption": "Enquiry, booked, attended, very keen, missed. Names and numbers blurred."},
+    {"type": "item", "label": "Follow-ups send themselves", "detail": "Each column has its own email. Move a family to a new stage and the right follow-up goes out on its own, so nobody has to remember on a busy Saturday.", "start": "List your customer's stages and the one message each stage deserves.", "icon": "followup"},
+    {"type": "shot", "label": "They edit the site themselves", "image": "/home/user/kaizen-media-assets/image/2026-12-18-streets-ahead-dance-studio-shot-content.png", "caption": "Events, teachers, FAQs and gallery, live within seconds. No developer needed."},
+    {"type": "item", "label": "How we built it", "detail": "Website and back office built from the ground up in Claude Code inside VS Code. Supabase runs the database, Resend sends the emails.", "start": "Build around how your business actually works, not a generic template.", "icon": "task"},
+    {"type": "item", "label": "The result", "detail": "Trial enquiries doubled in the first month. Kathy at the studio: \"He is so knowledgeable and always there when I need help.\"", "start": "Measure enquiries for a month before and after any change.", "icon": "target"},
+    {"type": "end", "title": ["Interest fades fast.", "Follow-ups shouldn't."], "body": "One board for every trial, and the right email at every stage, sent on its own.", "cta": "How many of your enquiries go quiet because nobody followed up in time?", "icon": "followup"}
+  ]
+}
