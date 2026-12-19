@@ -8,7 +8,8 @@
 #     "image":    "path/to/illustration.jpg",   // the Gemini image, no text in it
 #     "kicker":   "Zapier vs Make vs n8n in 2026",
 #     "headline": ["Three platforms.", "One right fit."],
-#     "footer":   true                           // navy footer bar (Instagram cover)
+#     "footer":   true,                          // navy footer bar (Instagram cover)
+#     "align":    "left"                         // optional, default "right"; use "left" on 4:5 so the reel icon does not cover the headline
 #   }
 #
 # The illustration is drawn full-bleed (object-fit: cover), the type is set in
@@ -51,6 +52,8 @@ fonts = "".join([
 kicker = cfg.get("kicker", "")
 lines = cfg.get("headline", [])
 footer = bool(cfg.get("footer", False))
+align = cfg.get("align", "right")  # "left" keeps type clear of the Instagram reel icon (top-right)
+assert align in ("left", "right", "center")
 
 scale = w / 1200.0
 kicker_size = round(30 * scale)
@@ -85,7 +88,7 @@ html = """<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;padding:0}
 #stage{position:relative;width:%dpx;height:%dpx;overflow:hidden;background:#EAF0F9}
 #bg{position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover}
-#copy{position:absolute;top:%dpx;left:%dpx;right:%dpx;text-align:right}
+#copy{position:absolute;top:%dpx;left:%dpx;right:%dpx;text-align:%s}
 #kicker{font-family:'Inter',sans-serif;font-weight:600;font-size:%dpx;letter-spacing:.14em;
   text-transform:uppercase;color:#0FA47E;text-shadow:%s;margin-bottom:%dpx}
 #head{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:%dpx;line-height:1.04;
@@ -96,7 +99,7 @@ html,body{margin:0;padding:0}
   <div id="copy"><div id="kicker">%s</div><div id="head">%s</div></div>
   %s%s
 </div></body></html>""" % (
-    fonts, w, h, pad, pad, pad, kicker_size, halo, round(18 * scale),
+    fonts, w, h, pad, pad, pad, align, kicker_size, halo, round(18 * scale),
     head_size, halo, img_data, kicker, head_html, logo_html, footer_html)
 
 pathlib.Path("cover.html").write_text(html)

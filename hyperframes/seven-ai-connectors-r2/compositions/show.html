@@ -1,0 +1,89 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; background: #0B1220; }
+    #top { position: absolute; left: 0; top: 0; width: 1080px; height: 760px; background: radial-gradient(120% 90% at 50% 20%, #2B3E8F 0%, #142046 45%, #0B1220 100%); overflow: hidden; }
+    .kai { position: absolute; left: 230px; top: 120px; width: 620px; height: 620px; transform-origin: 50% 80%; }
+    #hk { position: absolute; left: 70px; top: 170px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 34px; letter-spacing: .14em; text-transform: uppercase; color: #34D3A6; }
+    #num { position: absolute; right: 160px; top: 170px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 64px; color: #ffffff; }
+    #panel { position: absolute; left: 0; top: 760px; width: 1080px; height: 1160px; background: #161B24; }
+    #grid { position: absolute; left: 140px; top: 990px; width: 700px; display: flex; flex-wrap: wrap; gap: 34px; justify-content: center; filter: blur(2px); }
+    .gt { width: 150px; height: 150px; border-radius: 34px; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 62px; display: flex; align-items: center; justify-content: center; }
+    #dir { position: absolute; left: 40px; top: 960px; width: 900px; height: 430px; }
+    #side { position: absolute; left: 0; top: 0; width: 330px; }
+    .sd { display: flex; align-items: center; gap: 14px; font-size: 28px; color: #8C97AD; padding: 9px 16px; border-radius: 12px; margin-bottom: 4px; white-space: nowrap; }
+    .dot { width: 22px; height: 22px; border-radius: 6px; flex: 0 0 22px; }
+    .card { position: absolute; left: 360px; top: 0; width: 520px; opacity: 0; }
+    .cnum { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 30px; color: #34D3A6; margin-bottom: 14px; letter-spacing: .08em; text-transform: uppercase; }
+    .tile { width: 120px; height: 120px; border-radius: 28px; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 52px; display: flex; align-items: center; justify-content: center; }
+    .cn { margin-top: 22px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 50px; color: #fff; line-height: 1.05; }
+    .cdesc { margin-top: 14px; font-size: 32px; line-height: 1.3; color: #C3CCDD; }
+    .pill { display: inline-block; margin-top: 24px; background: #0E8F6B; color: #fff; font-weight: 700; font-size: 30px; padding: 10px 24px; border-radius: 30px; }
+  </style>
+  <div id="root" data-composition-id="show" data-width="1080" data-height="1920">
+    <div id="top"><img class="kai" id="kai-idle" src="assets/kai-idle.png" alt="" /><img class="kai" id="kai-present" src="assets/kai-present.png" alt="" /><img class="kai" id="kai-point" src="assets/kai-point.png" alt="" /><img class="kai" id="kai-think" src="assets/kai-think.png" alt="" /><img class="kai" id="kai-celebrate" src="assets/kai-celebrate.png" alt="" /><div id="hk">Claude + ChatGPT plugins</div></div>
+    <div id="panel"></div>
+    <div id="grid"><div class="gt" style="background:#2E7CF6">A</div><div class="gt" style="background:#1F5FD1">Ah</div><div class="gt" style="background:#3B4A63">N</div><div class="gt" style="background:#0E8F6B">C</div><div class="gt" style="background:#7A5AF8">H</div><div class="gt" style="background:#D9532B">@</div><div class="gt" style="background:#5E7D2E">G</div></div>
+    <div id="dir"><div id="side"><div class="sd" id="sd0"><span class="dot" style="background:#2E7CF6"></span>Apify</div><div class="sd" id="sd1"><span class="dot" style="background:#1F5FD1"></span>Ahrefs</div><div class="sd" id="sd2"><span class="dot" style="background:#3B4A63"></span>Notion</div><div class="sd" id="sd3"><span class="dot" style="background:#0E8F6B"></span>Chatfuel</div><div class="sd" id="sd4"><span class="dot" style="background:#7A5AF8"></span>Higgsfield</div><div class="sd" id="sd5"><span class="dot" style="background:#D9532B"></span>HubSpot / Mailchimp</div><div class="sd" id="sd6"><span class="dot" style="background:#5E7D2E"></span>Granola</div></div><div class="card" id="cd0"><div class="cnum">1 of 7</div><div class="tile" style="background:#2E7CF6">A</div><div class="cn">Apify</div><div class="cdesc">Pull data from websites, maps and social pages for research.</div><div class="pill">&#10003; Connected</div></div><div class="card" id="cd1"><div class="cnum">2 of 7</div><div class="tile" style="background:#1F5FD1">Ah</div><div class="cn">Ahrefs</div><div class="cdesc">Keyword volumes, ranking difficulty and who links to rivals.</div><div class="pill">&#10003; Connected</div></div><div class="card" id="cd2"><div class="cnum">3 of 7</div><div class="tile" style="background:#3B4A63">N</div><div class="cn">Notion</div><div class="cdesc">Pages and databases your AI can read, fill and reuse.</div><div class="pill">&#10003; Connected</div></div><div class="card" id="cd3"><div class="cnum">4 of 7</div><div class="tile" style="background:#0E8F6B">C</div><div class="cn">Chatfuel</div><div class="cdesc">Automate Instagram and WhatsApp messages and comments.</div><div class="pill">&#10003; Connected</div></div><div class="card" id="cd4"><div class="cnum">5 of 7</div><div class="tile" style="background:#7A5AF8">H</div><div class="cn">Higgsfield</div><div class="cdesc">Generate images, video and sound for any project.</div><div class="pill">&#10003; Connected</div></div><div class="card" id="cd5"><div class="cnum">6 of 7</div><div class="tile" style="background:#D9532B">@</div><div class="cn">HubSpot / Mailchimp</div><div class="cdesc">Your contacts, audiences and email campaigns.</div><div class="pill">&#10003; Connected</div></div><div class="card" id="cd6"><div class="cnum">7 of 7</div><div class="tile" style="background:#5E7D2E">G</div><div class="cn">Granola</div><div class="cdesc">Meeting notes and transcripts your AI can search.</div><div class="pill">&#10003; Connected</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#grid", { opacity: 1 }, { opacity: 0, duration: 0.3 }, 9.22);
+    tl.fromTo("#dir", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 9.32);
+    tl.set(".kai", { opacity: 0 }, 0); tl.set("#kai-idle", { opacity: 1 }, 0);
+    tl.to(".kai", { y: -14, duration: 1.6, ease: "sine.inOut", yoyo: true, repeat: 48 }, 0);
+    tl.fromTo(".gt", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.55 }, 0.4);
+    tl.to(".gt", { y: -10, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1, stagger: 0.2 }, 7.22);
+    tl.set("#kai-idle", { opacity: 0 }, 7.22); tl.set("#kai-present", { opacity: 1 }, 7.22);
+    tl.fromTo("#kai-present", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 7.22);
+    tl.fromTo("#side .sd", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, stagger: 0.12 }, 9.42);
+    tl.set("#sd0", { backgroundColor: "#2A3550", color: "#ffffff" }, 12.99);
+    tl.fromTo("#cd0", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 12.99);
+    tl.fromTo("#cd0 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 14.59);
+    tl.set("#kai-present", { opacity: 0 }, 12.99); tl.set("#kai-point", { opacity: 1 }, 12.99);
+    tl.fromTo("#kai-point", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 12.99);
+    tl.set("#sd1", { backgroundColor: "#2A3550", color: "#ffffff" }, 23.8);
+    tl.set("#sd0", { backgroundColor: "rgba(0,0,0,0)", color: "#8C97AD" }, 23.8);
+    tl.fromTo("#cd1", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 23.8);
+    tl.to("#cd0", { opacity: 0, x: -40, duration: 0.2 }, 23.6);
+    tl.fromTo("#cd1 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 25.4);
+    tl.set("#kai-point", { opacity: 0 }, 23.8); tl.set("#kai-think", { opacity: 1 }, 23.8);
+    tl.fromTo("#kai-think", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 23.8);
+    tl.set("#sd2", { backgroundColor: "#2A3550", color: "#ffffff" }, 35.81);
+    tl.set("#sd1", { backgroundColor: "rgba(0,0,0,0)", color: "#8C97AD" }, 35.81);
+    tl.fromTo("#cd2", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 35.81);
+    tl.to("#cd1", { opacity: 0, x: -40, duration: 0.2 }, 35.61);
+    tl.fromTo("#cd2 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 37.41);
+    tl.set("#kai-think", { opacity: 0 }, 35.81); tl.set("#kai-present", { opacity: 1 }, 35.81);
+    tl.fromTo("#kai-present", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 35.81);
+    tl.set("#sd3", { backgroundColor: "#2A3550", color: "#ffffff" }, 43.26);
+    tl.set("#sd2", { backgroundColor: "rgba(0,0,0,0)", color: "#8C97AD" }, 43.26);
+    tl.fromTo("#cd3", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 43.26);
+    tl.to("#cd2", { opacity: 0, x: -40, duration: 0.2 }, 43.06);
+    tl.fromTo("#cd3 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 44.86);
+    tl.set("#kai-present", { opacity: 0 }, 43.26); tl.set("#kai-point", { opacity: 1 }, 43.26);
+    tl.fromTo("#kai-point", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 43.26);
+    tl.set("#sd4", { backgroundColor: "#2A3550", color: "#ffffff" }, 50.27);
+    tl.set("#sd3", { backgroundColor: "rgba(0,0,0,0)", color: "#8C97AD" }, 50.27);
+    tl.fromTo("#cd4", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 50.27);
+    tl.to("#cd3", { opacity: 0, x: -40, duration: 0.2 }, 50.07);
+    tl.fromTo("#cd4 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 51.87);
+    tl.set("#kai-point", { opacity: 0 }, 50.27); tl.set("#kai-celebrate", { opacity: 1 }, 50.27);
+    tl.fromTo("#kai-celebrate", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 50.27);
+    tl.set("#sd5", { backgroundColor: "#2A3550", color: "#ffffff" }, 61.77);
+    tl.set("#sd4", { backgroundColor: "rgba(0,0,0,0)", color: "#8C97AD" }, 61.77);
+    tl.fromTo("#cd5", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 61.77);
+    tl.to("#cd4", { opacity: 0, x: -40, duration: 0.2 }, 61.57);
+    tl.fromTo("#cd5 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 63.37);
+    tl.set("#kai-celebrate", { opacity: 0 }, 61.77); tl.set("#kai-present", { opacity: 1 }, 61.77);
+    tl.fromTo("#kai-present", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 61.77);
+    tl.set("#sd6", { backgroundColor: "#2A3550", color: "#ffffff" }, 70.54);
+    tl.set("#sd5", { backgroundColor: "rgba(0,0,0,0)", color: "#8C97AD" }, 70.54);
+    tl.fromTo("#cd6", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.45, ease: "expo.out" }, 70.54);
+    tl.to("#cd5", { opacity: 0, x: -40, duration: 0.2 }, 70.34);
+    tl.fromTo("#cd6 .pill", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 72.14);
+    tl.set("#kai-present", { opacity: 0 }, 70.54); tl.set("#kai-think", { opacity: 1 }, 70.54);
+    tl.fromTo("#kai-think", { scale: 0.92 }, { scale: 1, duration: 0.35, ease: "back.out(2.2)" }, 70.54);
+    tl.to(["#top", "#dir", "#hk"], { opacity: 0, duration: 0.2 }, 76.87);
+    window.__timelines["show"] = tl;
+  </script>
+</template>
