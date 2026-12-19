@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ck-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ck-title .b { color: var(--blue, #2E7CF6); }
+    .ck-row { position: absolute; left: 80px; width: 840px; display: flex; gap: 28px; align-items: flex-start; background: #fff; border-radius: 26px; padding: 26px 32px; box-shadow: 0 10px 28px rgba(10,22,40,.08); }
+    .ck-num { flex: 0 0 70px; height: 70px; border-radius: 50%; color: #fff; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 40px; display: flex; align-items: center; justify-content: center; }
+    .ck-h { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -.01em; line-height: 1.1; }
+    .ck-d { margin-top: 8px; font-size: 32px; line-height: 1.3; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="listb" data-width="1080" data-height="1920">
+    <div class="ck-title" id="listb-title">Three <span class="b">more.</span></div>
+    <div class="ck-row" id="listb-r0" style="top: 360px"><div class="ck-num" style="background:var(--blue, #2E7CF6)">5</div><div><div class="ck-h">HubSpot</div><div class="ck-d">&ldquo;Which leads have gone quiet?&rdquo;</div></div></div>
+    <div class="ck-row" id="listb-r1" style="top: 560px"><div class="ck-num" style="background:var(--blue, #2E7CF6)">6</div><div><div class="ck-h">Xero</div><div class="ck-d">&ldquo;Which invoices are overdue?&rdquo;</div></div></div>
+    <div class="ck-row" id="listb-r2" style="top: 760px"><div class="ck-num" style="background:#0E8F6B">7</div><div><div class="ck-h">Notion</div><div class="ck-d">&ldquo;Turn our process into a checklist.&rdquo;</div></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#listb-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#listb-r0", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 0.1);
+    tl.fromTo("#listb-r1", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 3.18);
+    tl.fromTo("#listb-r2", { opacity: 0, x: 90 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 6.2);
+    tl.to(["#listb-title", "#listb-r0", "#listb-r1", "#listb-r2"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 9.14);
+    window.__timelines["listb"] = tl;
+  </script>
+</template>

@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    #st-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 76px; line-height: 1.04; letter-spacing: -.02em; }
+    .st-card { position: absolute; left: 80px; width: 840px; background: #fff; border-radius: 30px; padding: 36px 44px 40px; box-shadow: 0 14px 36px rgba(10,22,40,.10); }
+    .st-big { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 150px; line-height: 1; letter-spacing: -.04em; transform-origin: 0% 60%; }
+    .st-sub { margin-top: 10px; font-size: 38px; font-weight: 600; line-height: 1.25; }
+    #st-src { position: absolute; left: 80px; right: 150px; top: 1010px; font-size: 30px; line-height: 1.35; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="stat" data-width="1080" data-height="1920">
+    <div id="st-title">The <span style="color:var(--blue,#2E7CF6)">time bit.</span></div>
+    <div class="st-card" id="st-c1" style="top: 330px">
+      <div class="st-big" style="color:var(--navy,#0A1628)">2 hours</div>
+      <div class="st-sub">saved a week on searching and chasing.</div>
+    </div>
+    <div class="st-card" id="st-c2" style="top: 650px">
+      <div class="st-big" id="st-b2" style="color:#0B8F6C">96 hours</div>
+      <div class="st-sub">back over a 48-week year.</div>
+    </div>
+    <div id="st-src">Our example, not a promise. 11 hours: Amex SME Barometer 2026.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#st-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#st-c1", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.3);
+    tl.fromTo("#st-c2", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 2.47);
+    tl.fromTo("#st-b2", { scale: 0.85 }, { scale: 1, duration: 0.4, ease: "back.out(2)" }, 3.45);
+    tl.fromTo("#st-src", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 3.05);
+    tl.to(["#st-title", "#st-c1", "#st-c2", "#st-src"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 7.97);
+    window.__timelines["stat"] = tl;
+  </script>
+</template>
