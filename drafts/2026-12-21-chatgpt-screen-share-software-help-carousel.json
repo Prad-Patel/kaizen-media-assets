@@ -1,0 +1,83 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ChatGPT screen sharing",
+   "title": [
+    "ChatGPT:",
+    "it can see your",
+    "screen now."
+   ],
+   "subtitle": "Get talked through any software job instead of Googling it. About 40 hours a year back.",
+   "icon": "phone",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "On 18 December OpenAI added live video and screen sharing to ChatGPT's voice mode on iPhone and Android, for Plus, Pro, Business and Enterprise plans.",
+   "start": "Free and Go plans don't get the video part.",
+   "icon": "data"
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Update the app",
+   "detail": "Update ChatGPT on your phone and sign in on a paid plan. It's rolling out gradually, so if the video icon isn't there yet, check again in a few days.",
+   "start": "Phone app only for now.",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Open the job",
+   "detail": "Open the app you're stuck in on your phone. If the job is on your laptop (Xero, Excel, your website), prop the phone up so the camera can see the screen.",
+   "start": "Close anything private first.",
+   "icon": "invoice"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Share your screen",
+   "detail": "Start a voice chat. Tap + and then Share screen. Or tap the video icon at the top right to use the camera instead.",
+   "start": "It now sees what you see.",
+   "icon": "phone"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Say this",
+   "detail": "Say it out loud, with your app and job filled in:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "I'm sharing my screen in [app]. I want to [job]. Talk me through it one step at a time and wait for me to say done before the next step.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 5: You do the clicking",
+   "detail": "Do each step yourself and say \"done\". At the end, ask it for a numbered checklist of what you did, so next time you don't need it.",
+   "start": "One fiddly job becomes a written process.",
+   "icon": "team"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "Two \"how do I do this?\" jobs a week, 30 minutes of help pages each, down to about 5 minutes shown live. Over 48 weeks that's about 40 hours a year. Our illustration, not a promise.",
+   "start": "A full working week back.",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "OpenAI says it can still miss quick movements, misread small print or think you did a step you skipped. Go slowly and never read out passwords or card numbers.",
+   "start": "Show it only what it needs.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": ["Share it.", "Say it.", "Click it."],
+   "body": "Want help setting AI up for jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "What software job do you always end up Googling?",
+   "icon": "phone"
+  }
+ ]
+}
