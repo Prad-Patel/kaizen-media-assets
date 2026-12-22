@@ -1,0 +1,80 @@
+<p>Twenty minutes. That is about how long we would allow to have Claude's newest model read a year of bills from five suppliers and list every line that looks wrong: charged twice, priced above what you agreed, or quietly creeping up. The model is called Claude Sonnet 5.6, it was released on 21 December 2026, and it works on the free plan.</p>
+
+<p>Most owners check a bill once, when it looks bigger than usual. Nobody has a spare afternoon to compare twelve months of invoices against an old quote. That is exactly the kind of dull, careful reading worth handing over. Here is how to do it, what to paste, and what to check before you ask anyone for money back.</p>
+
+<h2>What is new, and why it suits this job</h2>
+
+<p>Anthropic, the company behind Claude, <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">released two new models on 21 December</a>: Opus 5.6 and Sonnet 5.6. Sonnet 5.6 is now the default model on the free plan, so if you open Claude on a free account you should already be using it. Opus 5.6 is for paid plans.</p>
+
+<p>One result in the announcement caught our eye. An external tester asked Sonnet 5.6 to audit 540 pages of company documents that had mistakes planted in them. It found 94% of the planted errors. The version before it, Sonnet 5.5, found 65%.</p>
+
+<p>That is a single test, published by the company that makes the model, and it was not run on supplier bills. It also means some errors were still missed. Even so, checking a pile of paperwork for things that do not match is the same kind of work, and a second pair of eyes that catches most problems beats no check at all.</p>
+
+<h2>Step 1: Pick one supplier and gather 12 months of bills</h2>
+
+<p>Start with one supplier, not all of them. The best candidates are the ones who bill you every month with several lines on each bill: phone and broadband, card processing, waste collection, packaging, cleaning, software, stock.</p>
+
+<p>Download the last 12 bills as PDFs from the supplier's website or your email. According to <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" target="_blank" rel="noopener">Claude's help centre</a>, you can add up to 20 files to one chat, so a year of monthly bills plus your agreement fits comfortably.</p>
+
+<h2>Step 2: Find the price you actually agreed</h2>
+
+<p>This is the step people skip, and it is the one that makes the check worth doing. Without it, Claude can only spot bills that disagree with each other. With it, Claude can spot bills that disagree with your deal.</p>
+
+<p>Look for the original quote, the contract, the welcome email or the last price rise letter. If all you have is a phone call you remember, type the price into the chat yourself and say it came from memory.</p>
+
+<h2>Step 3: Add everything to one chat and paste the prompt</h2>
+
+<p>Open a new chat at claude.ai, attach the bills and the agreed price, and paste this underneath.</p>
+
+<h3>The simple prompt</h3>
+
+<blockquote><p>Here are 12 months of bills from one supplier, and the price we agreed. Check every line. List anything charged twice, priced above what we agreed, or gone up without notice. Give me the bill, date and amount for each. If you're not sure, say so.</p></blockquote>
+
+<p>The last two sentences do the heavy lifting. Asking for the bill, date and amount means you can check each finding in seconds. Asking it to say when it is unsure gives you a short "worth a look" list instead of false confidence.</p>
+
+<h3>The detailed prompt</h3>
+
+<p>For a supplier you spend serious money with, use the fuller version. Fill in the parts in square brackets.</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are helping me, the owner of a small business, check a year of bills from one supplier. I want to find every charge that does not match what we agreed, so I can query it.</p>
+<p><strong>My business:</strong> [what you do, and what you buy from this supplier].</p>
+<p><strong>The agreement:</strong> [attached quote, contract or email, or type the agreed prices here]. It started on [date]. Price changes I was told about: [list them with dates, or "none"].</p>
+<p><strong>The bills:</strong> The attached files are every bill from [supplier] between [date] and [date]. There should be [number] of them.</p>
+<p><strong>What I want you to check:</strong></p>
+<ol>
+<li>The same item, delivery or service period charged more than once, within a bill or across two bills.</li>
+<li>Any unit price, fee or discount that differs from the agreement.</li>
+<li>Any charge that has gone up during the year, with the date it changed.</li>
+<li>Any new charge that was not on the earlier bills.</li>
+<li>Sums that do not add up, including VAT.</li>
+</ol>
+<p><strong>Hard rules:</strong> Use only the files and details I have given you. Never estimate a missing figure. Quote the exact line from the bill for every finding. If a page is unreadable or a bill is missing, tell me. Keep definite errors separate from things that only look unusual.</p>
+<p><strong>Preferences:</strong> Plain British English, amounts in pounds, biggest amount first.</p>
+<p><strong>Output layout:</strong> Table 1, definite errors: bill number, date, exact line, what I was charged, what I should have been charged, difference. Table 2, worth asking about, with one line on why. Then the total difference for Table 1, and a short, polite email to the supplier that covers Table 1 only.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything unclear. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: the agreement and the bills sit in their own labelled blocks, so the model knows which one is the truth and which one is being tested. The hard rules are separate from the preferences, so it knows which lines it can never cross. Splitting definite errors from "worth asking about" stops you sending a supplier a complaint you cannot back up. The questions step catches things only you know, such as the month you ordered double on purpose.</p>
+
+<h2>Step 4: Open the bill before you pick up the phone</h2>
+
+<p>Claude can still misread a line or miss one. For every finding, open the actual bill, find the line and check the sum yourself. It takes a few seconds because you have the bill, the date and the amount in front of you.</p>
+
+<p>Then ask nicely. Most billing mistakes are just that, and a clear email with the bill number and the difference is easy for a supplier to put right.</p>
+
+<h2>What it could be worth</h2>
+
+<p>Here is our own illustration, not a forecast. Say three of your suppliers each charge you &pound;25 a month more than you agreed. That is &pound;75 a month, or &pound;900 a year. Your bills might be spotless, or one forgotten discount might be worth more than that.</p>
+
+<p>The time side is our estimate too. Five suppliers with 12 bills each is 60 bills. At three minutes a bill, checking them by hand takes three hours. One chat per supplier at about four minutes each is 20 minutes, plus the time it takes you to download the bills and check what it finds. The free plan has usage limits, so you may need to spread the five chats over a day or two.</p>
+
+<h2>One setting to look at first</h2>
+
+<p>Supplier bills can include account numbers and bank details, so remove or black out anything the check does not need. On personal plans, including the free one, there is also a setting that decides whether your chats can be used to improve Claude. Anthropic explains <a href="https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings" target="_blank" rel="noopener">how to switch it off</a> in its privacy centre: open Settings, then Privacy.</p>
+
+<h2>Where this fits</h2>
+
+<p>Do one supplier this week, while things are quiet. If it finds something, do the next four. Then put a reminder in the calendar to run it again every six months.</p>
+
+<p>If you would rather it happened on its own, this is the sort of job that can be automated: each new bill gets compared with the agreed price as it arrives, and you only hear about it when something does not match. If you would like help setting that up, book a free call with us.</p>
