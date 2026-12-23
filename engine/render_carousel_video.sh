@@ -44,29 +44,35 @@ const path = require('path');
 (async () => {
   const w = parseInt(process.env.W, 10), h = parseInt(process.env.H, 10);
   const fps = parseInt(process.env.FPS, 10);
-  const browser = await chromium.launch({
-    executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium',
-    args: ['--force-device-scale-factor=1', '--disable-lcd-text', '--hide-scrollbars'],
-  });
-  const page = await browser.newPage({ viewport: { width: w, height: h } });
-  await page.goto('file://' + path.join(process.cwd(), 'carousel_anim.html'));
-  await page.waitForFunction('typeof window.__seek === "function"');
-  await page.evaluate(() => document.fonts.ready);
-  // Fit every slide once up front so the scale is identical on every frame.
-  // __seek only writes transforms on [data-a] children and .icon, never on
-  // .fit itself, so this survives the whole capture.
-  const fits = await page.evaluate(() => window.__autofit(1.45));
-  fits.filter(f => f.scale !== 1).forEach(f => console.log(`==> slide ${f.slide} fit to ${f.scale}`));
-  await page.waitForTimeout(300);
-  const dur = await page.evaluate(() => window.__duration);
-  const total = Math.round(dur * fps);
-  for (let i = 0; i < total; i++) {
-    await page.evaluate((t) => window.__seek(t), i / fps);
-    await page.waitForTimeout(6);
-    await page.screenshot({ path: path.join(process.env.FRAMES, `f${String(i).padStart(5, '0')}.png`) });
-    if (i % 60 === 0) console.log(`frame ${i}/${total}`);
-  }
-  await browser.close();
+  // Frames are independent (__seek is absolute), so three browsers share the
+  // capture (three pages in one browser queue behind a single compositor).
+  const WORKERS = 3;
+  let dur, total;
+  await Promise.all(Array.from({ length: WORKERS }, async (_, k) => {
+    const browser = await chromium.launch({
+      executablePath: process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium',
+      args: ['--force-device-scale-factor=1', '--disable-lcd-text', '--hide-scrollbars'],
+    });
+    const page = await browser.newPage({ viewport: { width: w, height: h } });
+    await page.goto('file://' + path.join(process.cwd(), 'carousel_anim.html'));
+    await page.waitForFunction('typeof window.__seek === "function"');
+    await page.evaluate(() => document.fonts.ready);
+    // Fit every slide once up front so the scale is identical on every frame.
+    // __seek only writes transforms on [data-a] children and .icon, never on
+    // .fit itself, so this survives the whole capture.
+    const fits = await page.evaluate(() => window.__autofit(1.45));
+    if (k === 0) fits.filter(f => f.scale !== 1).forEach(f => console.log(`==> slide ${f.slide} fit to ${f.scale}`));
+    await page.waitForTimeout(300);
+    dur = await page.evaluate(() => window.__duration);
+    total = Math.round(dur * fps);
+    for (let i = k; i < total; i += WORKERS) {
+      await page.evaluate((t) => window.__seek(t), i / fps);
+      await page.waitForTimeout(6);
+      await page.screenshot({ path: path.join(process.env.FRAMES, `f${String(i).padStart(5, '0')}.png`) });
+      if (i % 60 === 0) console.log(`frame ${i}/${total}`);
+    }
+    await browser.close();
+  }));
   console.log(`capture done: ${total} frames, ${dur.toFixed(1)}s`);
 })().catch((e) => { console.error(e); process.exit(1); });
 JS
