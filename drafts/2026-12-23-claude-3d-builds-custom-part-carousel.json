@@ -1,0 +1,99 @@
+{
+ "footer": "kaizenaiconsulting.com",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Claude 3D Builds",
+   "title": [
+    "Claude 3D Builds:",
+    "skip the £120",
+    "design bill."
+   ],
+   "subtitle": "Describe a custom part in plain English and get a file you can have 3D printed.",
+   "icon": "grid",
+   "highlight": "Simple prompt on slide 6"
+  },
+  {
+   "type": "item",
+   "label": "What's new",
+   "detail": "Since 21 December, Claude can turn a description, photo or sketch into a 3D model. You change it by asking, then download it for printing.",
+   "start": "Beta on Pro, Max and Ultra plans.",
+   "start_label": "Who gets it",
+   "icon": "data"
+  },
+  {
+   "type": "shot",
+   "label": "The part we'd start with",
+   "image": "/home/user/kaizen-media-assets/image/2026-12-23-claude-3d-builds-custom-part-mock.png",
+   "caption": "A counter stand for your card reader. Our own drawing, not a Claude screenshot."
+  },
+  {
+   "type": "item",
+   "label": "Step 1: Switch it on",
+   "detail": "In Claude's Settings, turn on \"Cloud code execution and file creation\". Some accounts call it \"Create and edit files\".",
+   "start": "Use a computer. It works best there.",
+   "start_label": "Tip",
+   "icon": "repeat"
+  },
+  {
+   "type": "item",
+   "label": "Step 2: Measure twice",
+   "detail": "Write down the width, depth and height of the thing it has to fit, in millimetres. Take a photo as well.",
+   "start": "2 mm out and it won't fit.",
+   "start_label": "Why it matters",
+   "icon": "target"
+  },
+  {
+   "type": "item",
+   "label": "Step 3: Paste this prompt",
+   "detail": "In a new chat, with your sizes filled in:",
+   "start": "The detailed prompt is on our blog.",
+   "icon": "quote",
+   "feature": true,
+   "quote": "Use 3D Builds to design a counter stand for my card reader. The reader is [width] x [depth] x [height] mm. Tilt it towards the customer, add a lip so it can't slide off, and leave a gap at the back for the cable. I'll have it 3D printed.",
+   "start_label": "Want better results?"
+  },
+  {
+   "type": "item",
+   "label": "Step 4: Fix it by asking",
+   "detail": "Turn the model around and say what's wrong: \"make the lip 5 mm taller\". Use Measure to check the sizes against your notes.",
+   "start": "Changes on screen cost nothing to print.",
+   "start_label": "Tip",
+   "icon": "task"
+  },
+  {
+   "type": "item",
+   "label": "Step 5: Get one printed",
+   "detail": "Click Share, then Export, and pick STL or 3MF. Upload that file to a UK printing service and order one to test.",
+   "start": "Check it fits, then order the rest.",
+   "start_label": "Tip",
+   "icon": "invoice"
+  },
+  {
+   "type": "item",
+   "label": "What it could save",
+   "detail": "Small design jobs: from £30 an hour, 2 to 6 hours (Bicester3D). At 4 hours that's £120. Printing a 30 g bracket: £10.85 delivered (Sync 3D). Our worked example, not a quote.",
+   "start": "You keep the file and reorder any time.",
+   "start_label": "Bonus",
+   "icon": "cost"
+  },
+  {
+   "type": "item",
+   "label": "One thing to watch",
+   "detail": "Claude's stress test is only an estimate. Start with parts that hold very little, and get anything safety-related checked by a professional.",
+   "start": "A card reader stand, not a shelf bracket.",
+   "icon": "alert"
+  },
+  {
+   "type": "end",
+   "title": [
+    "Measure it.",
+    "Describe it.",
+    "Print it."
+   ],
+   "body": "Want help putting AI to work on jobs like this? We offer a free 30 minute AI audit. Details at kaizenaiconsulting.com.",
+   "cta": "What's held together with tape in your business right now?",
+   "icon": "target"
+  }
+ ]
+}

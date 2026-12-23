@@ -1,0 +1,114 @@
+<p>Claude 3D Builds turns a plain English description, a photo or a rough sketch into a 3D model you can have printed as a real object. For a small business, that means the odd custom part (a card reader stand, a shelf clip, a cable guide) without first paying someone to draw it. On published UK rates, that drawing work is roughly £120 for a small part.</p>
+
+<p>Anthropic released it in beta on 21 December for the Pro, Max and Ultra plans, <a href="https://claude.com/changelog/design-3d-parts-in-claude" target="_blank" rel="noopener">according to its changelog</a>. It works in the browser, the desktop app, and on iPhone and Android. You do not need to know any design software.</p>
+
+<p>Here is how we would use it for a real job on a shop counter, step by step.</p>
+
+<h2>What it actually does</h2>
+
+<p>You tell Claude what you need and the key measurements. It builds a 3D model in the chat that you can turn around, resize and change by asking. When you are happy, you download a file that a 3D printer, or a printing company, can use.</p>
+
+<p>Three parts of it matter to an owner:</p>
+<ul>
+<li><strong>You change it by talking.</strong> "Make the lip 5 mm taller" is enough. You can also click a part and type an exact size.</li>
+<li><strong>You can test it on screen.</strong> Claude can run a simulation, or an early estimate of where a part might bend or break.</li>
+<li><strong>It gives you standard files.</strong> STL and 3MF are the two formats 3D printers use. STEP is the one a professional designer would ask for.</li>
+</ul>
+
+<h2>What it could save you</h2>
+
+<p>Getting a small part made has always had two costs: someone to design it, and someone to print it. The printing is cheap. The design is not.</p>
+
+<p><a href="https://bicester3d.co.uk/services/custom-cad" target="_blank" rel="noopener">Bicester3D</a>, a UK print and design firm, quotes design work from £30 an hour and says most small jobs take 2 to 6 hours. Take the middle, 4 hours, and that is <strong>£120 before anything is printed</strong>. That is our worked example from its published rate, not a quote.</p>
+
+<p>Printing the finished file costs far less. <a href="https://sync-3d.co.uk/3d-printing-faq" target="_blank" rel="noopener">Sync 3D</a> in London prices a small part at £3.50 to about £10, and gives the example of a 30 g bracket at £10.85 including tracked delivery. So if Claude does the design, the part on your counter costs about the price of lunch, plus the Claude plan you may already be paying for.</p>
+
+<p>To be fair to the professionals: Sync 3D will also design a simple clip or bracket from photos from £20. If you need one basic part, once, and do not already pay for Claude, that is the better deal. Claude earns its place when you want several parts, several versions, or something a bit unusual.</p>
+
+<h2>Good first parts to try</h2>
+
+<p>Start with something small that holds very little weight, where a bad first attempt costs you a few pounds:</p>
+<ul>
+<li>A counter stand for your card reader or tablet</li>
+<li>Clips or holders for price tickets on an odd-sized shelf</li>
+<li>A cable guide for the back of a desk or till</li>
+<li>A holder for business cards, leaflets or QR codes, in your own shape</li>
+<li>A drawer divider or tool holder cut to your exact space</li>
+</ul>
+
+<h2>How to do it, step by step</h2>
+
+<ol>
+<li><strong>Switch it on.</strong> In Claude's Settings, turn on "Cloud code execution and file creation" (in the newer layout it is called "Create and edit files"). 3D Builds needs it, <a href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds" target="_blank" rel="noopener">Anthropic's help page says</a>. It works best on a computer.</li>
+<li><strong>Measure the thing it has to fit.</strong> Width, depth and height in millimetres, measured twice. Take a photo too.</li>
+<li><strong>Paste the simple prompt below</strong> into a new chat and attach the photo. The first design usually takes several minutes.</li>
+<li><strong>Fix it by asking.</strong> Turn the model around, then tell Claude what is wrong. Use Measure to check the sizes that matter against your own notes.</li>
+<li><strong>Download the file.</strong> Click Share, then Export, and choose STL or 3MF.</li>
+<li><strong>Get one printed.</strong> Upload the file to a UK printing service for a price, or use a printer you can borrow. Order one, check it fits, then order the rest.</li>
+</ol>
+
+<h2>The simple prompt</h2>
+
+<p>Fill in the brackets and paste it in:</p>
+
+<blockquote><p>"Use 3D Builds to design a counter stand for my card reader. The reader is [width] x [depth] x [height] mm. Tilt it towards the customer, add a lip so it can't slide off, and leave a gap at the back for the cable. I'll have it 3D printed."</p></blockquote>
+
+<h2>The detailed prompt</h2>
+
+<p>Use this one when the part has to fit something exactly, or when you want to print more than one. It is built the way we teach clients to prompt.</p>
+
+<pre><code>ROLE AND GOAL
+You are a product designer who makes small 3D printed parts for shops
+and offices. Use 3D Builds to design one part that fits first time and
+prints without problems.
+
+THE JOB (fill in)
+- What it is: [e.g. counter stand for a card reader]
+- What it has to hold or fit: [item, make and model]
+- Exact size of that item: [width x depth x height in mm]
+- Where it will live: [e.g. shop counter, near the till, indoors]
+- Space available: [maximum width x depth x height in mm]
+- Weight it will carry: [e.g. 300 g]
+- Photo or sketch: [attached / none]
+
+HOW IT WILL BE MADE
+- 3D printed by [a UK printing service / my own printer: model]
+- Material: [e.g. PETG, or "recommend one and say why"]
+- Quantity: [e.g. 1 to test, then 4]
+
+HARD RULES
+- Work in millimetres. Use my measurements exactly and list any size
+  you had to assume.
+- Leave a small clearance gap wherever my item slides in, and tell me
+  how much you used.
+- No sharp corners where a hand or cable will touch.
+- One piece, no screws or glue, with as little support material as
+  possible.
+- If my measurements do not work together, stop and tell me.
+
+PREFERENCES
+- Simple, tidy shape that suits a shop counter.
+- Use as little material as you can without making it flimsy.
+
+OUTPUT
+1. The 3D model.
+2. A short table of every key measurement, so I can check it with a
+   ruler.
+3. The two things most likely to go wrong with this print.
+4. Which file to download and the print settings to pass on.
+
+BEFORE YOU START
+Ask me up to five questions about anything you need to know. Do not
+guess.</code></pre>
+
+<p>Why it is built like this: a part that is 2 mm out is scrap, so the measurements sit in their own block and Claude has to list anything it assumed. The clearance rule covers the most common beginner mistake, which is making a slot exactly the size of the thing that goes in it. The measurement table gives you something to check with a ruler before you spend a penny on printing.</p>
+
+<h2>One thing to watch</h2>
+
+<p>The stress test is an estimate. Anthropic says to try anything that holds weight or affects safety in real life too, and to have a qualified person look at anything that could hurt someone if it failed. So start with the card reader stand, not the shelf bracket above a customer's head.</p>
+
+<p>Two smaller points. Each design uses up more of your Claude allowance than a normal chat, so have your measurements ready before you start. And Anthropic's pages do not list countries, so check that 3D Builds shows up in your own account before you plan a job around it.</p>
+
+<h2>Try it on one annoying thing</h2>
+
+<p>Every counter, van and stockroom has something held up with tape or a folded bit of card. Pick that. Measure it, describe it, and get one printed. If it fits, you have a file you can reorder from whenever you open another till.</p>
