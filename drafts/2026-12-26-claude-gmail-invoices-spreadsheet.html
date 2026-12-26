@@ -1,0 +1,67 @@
+<p>Somewhere in your inbox is a whole year of supplier invoices. They came from a dozen different senders, under subject lines like "Your December statement" and "Document attached", and getting them into one list means opening every single one. For a typical small business that is an afternoon of clicking, squinting and typing.</p>
+
+<p>Claude can now do the opening and the typing. Connect it to Gmail and it can find the emails, open the attached PDFs, read what is inside and hand you back a spreadsheet: supplier, date, invoice number, amount. On our own worked example, that takes a three hour job down to about 20 minutes. Here is how we would set it up, with the prompt to paste, for the quiet days before New Year.</p>
+
+<h2>What Claude can do with your Gmail attachments</h2>
+
+<p>Until recently, connecting Claude to Gmail mostly meant it could read the email itself. In November, Anthropic announced that the Gmail connector can <a href="https://claude.com/changelog/claude-reads-gmail-attachments" target="_blank" rel="noopener">download a file attached to an email</a>, such as a PDF or an Office document, and then work with it. That is the bit that matters here, because the useful numbers are nearly always in the attachment.</p>
+
+<p>Three things to know before you start:</p>
+
+<ul>
+<li><strong>You need a paid plan.</strong> Anthropic lists attachments as working on Pro, Max, Ultra, Team and Enterprise. If you are on Free, you can still save the PDFs yourself and upload them to a chat.</li>
+<li><strong>Each file can be up to about 12 MB.</strong> That is the limit on Anthropic's <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" target="_blank" rel="noopener">Google Workspace connectors page</a>, and most invoices are far smaller.</li>
+<li><strong>It makes a real Excel file.</strong> You get a spreadsheet you can open, sort and send to your bookkeeper, not a table stuck in a chat window.</li>
+</ul>
+
+<h2>Step 1: Connect Gmail and check one setting</h2>
+
+<p>In a Claude chat, click the plus sign, hover over Connectors and choose Manage connectors. Click the plus next to Connectors, pick Gmail, click Connect and sign in with the Google account your invoices go to. If you use a separate accounts inbox, connect that one.</p>
+
+<p>Then open Settings, go to Capabilities and make sure "Code execution and file creation" is switched on. In the newer settings layout it is called "Create and edit files". It is usually on already, and Claude needs it both to open attachments and to build the spreadsheet.</p>
+
+<h2>Step 2: Work through the year three months at a time</h2>
+
+<p>You could ask for the whole of 2026 in one go, but we would not. A year of invoices is a lot of files for one conversation, and a list of 90 rows is hard to check. Do January to March first, look it over, then start a new chat for the next three months. Four short batches are quicker to trust than one long one.</p>
+
+<h2>Step 3: Paste the prompt</h2>
+
+<p><strong>The simple prompt.</strong> Make sure Gmail is switched on for the chat, then paste this:</p>
+
+<blockquote><p>Search my Gmail for every invoice and receipt I was sent between 1 January and 31 March 2026. Open each attachment and make an Excel file with the supplier, date, invoice number and amount. Then tell me which regular suppliers have a month missing.</p></blockquote>
+
+<p>That last sentence is the part most people would not think to ask for. A list of what you have is useful. A list of what you do not have is what saves you hunting for a missing bill weeks later, when somebody needs it.</p>
+
+<p><strong>The detailed prompt.</strong> For a list you can hand straight to whoever does your books, use this one:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are a careful bookkeeping assistant for a small UK business. Build me one accurate list of the purchase invoices and receipts in my Gmail for the period below.</p>
+<p><strong>My business:</strong> [what you do, and the email address or label your invoices usually go to]</p>
+<p><strong>Period:</strong> [for example, 1 January to 31 March 2026]</p>
+<p><strong>Suppliers I expect to see:</strong> [list your regulars and how often they bill, for example "electricity, monthly" or "packaging, about every six weeks"]</p>
+<p><strong>Ignore:</strong> [for example, invoices I sent to customers, personal orders, quotes and order confirmations]</p>
+<p><strong>Hard rules:</strong> Open every attachment and take the figures from the document itself, never from the email text or the subject line. Do not guess. If you cannot open a file or read a figure, still give it a row and write "check" in that cell. If the same invoice was sent twice, list it once and tell me. Do not send, delete, label or move any emails.</p>
+<p><strong>Preferences:</strong> Dates as DD/MM/YYYY. Oldest first. Supplier names written the same way every time.</p>
+<p><strong>Output layout:</strong> An Excel file with three sheets. (1) Invoices: date, supplier, invoice number, net, VAT, total, what it was for, email subject. (2) Missing: each regular supplier with a gap, and the month it should have been. (3) Check by hand: anything unreadable, plus emails that mention an invoice but have no file attached. Underneath, tell me how many emails you searched, how many files you opened and the total value.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything that would change the result. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: naming the suppliers you expect gives Claude something to check against, so gaps show up. Telling it to read the document and not the email avoids picking up an old balance from the message. And the "check by hand" sheet matters because plenty of suppliers do not attach anything. They send a link to a portal, and those invoices you will still need to download yourself.</p>
+
+<h2>Step 4: Check it against your bank</h2>
+
+<p>Pick five rows at random and open the original emails. Then run your eye down the bank statement for the same three months and see whether each supplier payment has a matching row. If those line up, move on to the next batch. If a scan was crumpled or a photo was blurry, expect to correct a few figures by hand.</p>
+
+<p>Leave the original emails where they are. The spreadsheet is a list of your invoices, not a replacement for them, and <a href="https://www.gov.uk/self-employed-records/what-records-to-keep" target="_blank" rel="noopener">GOV.UK's guide to business records</a> covers what to keep.</p>
+
+<h2>What it could save</h2>
+
+<p>Here is our own example, so swap in your numbers. Say you were sent 90 invoices this year. Finding each one, opening it and typing out the details takes about two minutes, which is three hours. In four batches at roughly five minutes each, including the quick check, call it 20 minutes. A messier inbox will take longer the first time.</p>
+
+<p>That is one job out of a big pile. The <a href="https://smebusinessnews.co.uk/2026/07/20/amex-sme-barometer-small-business-owners-spend-nearly-twice-the-time-on-admin-than-growing-their-business/" target="_blank" rel="noopener">American Express SME Business Barometer</a> from July 2026 found that UK small business owners spend an average of 11 hours a week on admin and finance tasks. Jobs like this one, where the information already exists and just needs moving, are the easiest hours to win back.</p>
+
+<h2>Make it a monthly habit</h2>
+
+<p>Once the 2026 list is done, keep the prompt somewhere handy and run it on the first of each month with the new dates. It is a few minutes instead of an afternoon, and you will spot a missing invoice while the supplier still remembers sending it. If you connect Google Drive as well, you can ask Claude to save each finished spreadsheet there.</p>
+
+<p>Start with one batch this week: January to March, the simple prompt, and a five row check. If you would like help setting up AI for the admin in your business, our free 30 minute AI audit is a good place to begin.</p>
