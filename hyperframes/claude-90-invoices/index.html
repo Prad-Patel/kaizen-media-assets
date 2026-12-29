@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Claude: 90 invoices</title>
+<style>
+@font-face{font-family:SG;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0}html,body{background:#2E7CF6}body{width:1080px;height:1920px;overflow:hidden;font-family:IN;color:#0A1628}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.l{position:absolute;left:0;top:0;will-change:transform}
+#cap{position:absolute;left:60px;right:60px;top:1160px;text-align:center;font:800 84px/1.06 IN;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:15px #0A1628;paint-order:stroke fill;stroke-linejoin:round}
+#cap span{display:inline-block;margin:0 .12em}
+#ui{position:absolute;inset:0;background:rgba(18,72,184,.70);overflow:hidden}
+#box{position:absolute;left:84px;width:912px;top:392px;border-radius:56px;background:#fff;box-shadow:0 50px 120px rgba(4,20,60,.5);padding:56px 56px 150px;font:600 58px/1.34 IN;min-height:700px}
+#box mark{background:#C9F5E6;color:inherit;border-radius:10px;padding:2px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#send{position:absolute;right:38px;bottom:36px;width:96px;height:96px;border-radius:50%;background:#2673F2;display:grid;place-items:center}
+#send svg{width:46px}#cur{width:74px}
+#who{position:absolute;left:96px;top:290px;font:700 60px SG;color:#fff}
+.tag{position:absolute;left:96px;font:600 28px IN;color:#DCE8FF}
+#pill{position:absolute;inset:0}.chip{position:absolute;left:0;top:0;width:800px;height:92px;background:#0A1628;color:#fff;border-radius:24px;padding:0 34px;display:flex;align-items:center;justify-content:space-between;font:700 52px SG;white-space:nowrap;box-shadow:0 18px 40px rgba(4,20,60,.35)}
+.chip small{font:600 32px IN;color:#7FE9CB}
+#num{position:absolute;left:0;right:0;top:560px;text-align:center;font:700 190px/1 SG;color:#fff;letter-spacing:-.04em}#num small{display:block;font:700 74px/1.1 SG;letter-spacing:-.01em}
+#note{position:absolute;left:0;right:0;top:1272px;text-align:center;font:600 30px/1.35 IN;color:#0A1628}
+#com{position:absolute;left:100px;width:880px;top:948px;height:170px;border-radius:85px;background:#fff;box-shadow:0 30px 70px rgba(4,20,60,.35);display:flex;align-items:center;gap:26px;padding:0 34px}
+#com i{width:104px;height:104px;border-radius:50%;background:#34D3A6;flex:none;display:grid;place-items:center;font:700 52px SG;color:#0A1628}#com b{font:700 82px SG;letter-spacing:.01em}#com u{position:absolute;right:40px;text-decoration:none;font:700 44px SG;color:#2673F2}
+#cnt{position:absolute;left:96px;top:270px;display:flex;align-items:baseline;gap:16px;background:#0A1628;border-radius:30px;padding:10px 34px 16px;font:700 104px/1 SG;color:#fff;letter-spacing:-.03em}#cnt small{font:600 34px IN;letter-spacing:0;color:#7FE9CB}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="cnt"><span></span><small>of 90 read</small></div>
+<div id="pill"></div>
+<div id="num"><span></span><small></small></div><div id="note">Our example: 90 invoices at 2 minutes each by hand,<br>or four batches of about 5 minutes with Claude.</div>
+<div id="ui"><div id="who">New chat</div><div id="box"><span id="txt"></span><div id="send"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div><div class="tag" style="top:1112px">Recreated screen. Needs a paid Claude plan.</div><svg id="cur" class="l" viewBox="0 0 20 24"><path d="M2 1l15 12-7 .8L6 21z" fill="#0A1628" stroke="#fff" stroke-width="1.6"/></svg></div>
+<div id="com"><i>S</i><b></b><u>Post</u></div>
+<div id="cap"></div>
+</div>
+<script type="module">
+import * as F from './film.js';
+const {B,p,E,cl,mix,TM}=F,$=i=>document.getElementById(i);
+const PROMPT=[['Find every invoice in my Gmail since January. Open each one and list the supplier, date and amount. ',0],['Then tell me which months are missing.',1]],LEN=PROMPT.reduce((n,x)=>n+x[0].length,0);
+// caption groups, in spoken order
+const G="Sam's got|90 invoices|buried in|his inbox|By hand|that's three hours|of opening|squinting|and typing|So instead|he sends|Claude this|And it opens|every single one|Supplier|date|amount|all of it|straight into|one spreadsheet|But here's|the clever bit|It spots|the one that|never arrived|February's|tool hire|missing|So three hours|of admin|becomes about|20 minutes|Comment|invoices|and we'll|send you|the exact prompt".split('|').map(x=>x.split(' ').length);
+const groups=[];{let i=0;for(const n of G){groups.push(TM.words.slice(i,i+n));i+=n}if(i!==TM.words.length)throw Error('caption groups cover '+i+' of '+TM.words.length+' words')}
+groups.forEach((g,i)=>{g.a=g[0][1]-.04;const nx=groups[i+1];g.z=Math.min(nx?nx[0][1]-.04:1e9,g.at(-1)[2]+.3)});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const vis=(e,k)=>{e.style.opacity=k;e.style.visibility=k>.001?'visible':'hidden'};
+const chips=[['Supplier','Harbour Electrical',.0,.585,F.wordAt('Supplier')],['Date','14 February',-.03,.36,F.wordAt('date')],['Amount','£318.40',.2,-.55,F.wordAt('amount')]];
+$('pill').innerHTML=chips.map(c=>`<div class="chip"><small>${c[0]}</small>${c[1]}</div>`).join('');
+let last;
+function dom(t){
+  const g=groups.find(g=>t>=g.a&&t<g.z);
+  if(g){$('cap').innerHTML=g.map(w=>{const k=p(t,w[1]-.05,w[1]+.13,E.back),on=t>=w[1]-.04&&t<w[2]+.05;return `<span style="opacity:${t<w[1]-.05?0:1};transform:translateY(${(1-k)*26}px) scale(${.7+.3*k+(on?.05:0)});color:${on?'#5CF2C6':'#fff'}">${esc(w[0])}</span>`}).join(' ')}
+  const mute=t>12.3&&t<14.45;vis($('cap'),g&&!mute?1:0);$('cap').style.top=(t<4.6?1130:t<7.05?1180:t<10.3?1190:t<15.6?1160:t<18.5?1246:t<22.4?1262:1160)+'px';$('gl').style.filter=t>7&&t<B.click+.36?`blur(${20*p(t,7,7.5)*(1-p(t,10.3,10.5))}px)`:'none';$('gl').style.transform=t>7&&t<B.click+.24?`scale(${1.06+.05*p(t,7,10.3,k=>k)})`:'none';
+  // chat screen
+  const ui=t>B.white-.02&&t<B.click+.36;vis($('ui'),ui?p(t,B.white-.02,B.white+.2,E.sm):0);
+  if(ui){const n=Math.floor(LEN*p(t,B.type0,B.type1,k=>k));let c=n,h='';for(const[s,m]of PROMPT){const v=s.slice(0,Math.max(0,c));c-=s.length;if(v)h+=m?`<mark>${esc(v)}</mark>`:esc(v)}
+    $('txt').innerHTML=h+`<span style="border-left:5px solid #2673F2;margin-left:3px;opacity:${t<B.type1||Math.floor(t*3)%2?1:0}"></span>`;
+    const bk=p(t,B.white+.05,B.white+.55,E.back),press=p(t,B.click-.1,B.click,E.in)-p(t,B.click,B.click+.1);$('box').style.transform=`translateY(${(1-bk)*340}px) scale(${.84+.12*bk+.045*p(t,B.type0,B.click,E.sm)})`;$('who').style.opacity=p(t,B.white+.2,B.white+.5);
+    const z=p(t,B.click+.02,B.click+.36,E.in);$('send').style.transform=`scale(${1-.16*press+z*36})`;$('send').querySelector('svg').style.opacity=1-p(t,B.click,B.click+.1);$('box').style.overflow='visible';$('cap').style.zIndex=z>0?0:3;
+    const m=p(t,9.55,B.click-.12,E.io);$('cur').style.transform=`translate(${mix(1120,905,m)}px,${mix(1500,1010,m)}px) scale(${1-.12*press})`;$('cur').style.opacity=1-p(t,B.click,B.click+.12);
+    vis($('ui'),t>B.click+.24?1-p(t,B.click+.24,B.click+.36,E.sm):+$('ui').style.opacity)}
+  // counter
+  const cw=t>10.55&&t<15.1;vis($('cnt'),cw?p(t,10.55,10.8)*(1-p(t,14.8,15.1)):0);if(cw){const n=Math.min(90,Math.round(t<12.2?66*p(t,10.5,12.2,k=>k):t<14.3?mix(66,71,p(t,12.2,14.3,k=>k)):mix(71,90,p(t,14.3,14.8,k=>k))));$('cnt').firstElementChild.textContent=n}
+  // labels peeling off the hero sheet
+  [...$('pill').children].forEach((e,i)=>{const c=chips[i],k=p(t,c[4]-.06,c[4]+.26,E.back),o=p(t,14.3,14.55);if(k<=0||o>=1){e.style.visibility='hidden';return}e.style.visibility='visible';const[x,y]=F.project(F.HERO,c[2],c[3]),kk=p(t,c[4]-.06,c[4]+.42,E.io),arc=Math.sin(kk*Math.PI)*-40;e.style.opacity=cl(k*4)*(1-o);e.style.transform=`translate(${mix(x-400,140,kk)}px,${mix(y-46,1080+i*106,kk)+arc+o*220}px) scale(${mix(.55,1,kk)})`});
+  // clock numerals
+  const nk=p(t,22.62,22.95,E.back)*(1-p(t,25.35,25.6));vis($('num'),cl(nk));if(nk>0){const left=t<B.unwind0?180:Math.max(20,Math.round((180-160*p(t,B.unwind0,B.unwind1+.02,k=>k))/2)*2),h=left===180;$('num').firstElementChild.textContent=h?'3':left;$('num').lastElementChild.textContent=h?'hours':'minutes';const pop=t>B.unwind1?Math.exp(-(t-B.unwind1)*7)*.22:0;$('num').style.transform=`scale(${.6+.4*nk+pop})`;$('num').style.color=t>24.5&&t<25.6?'#0A1628':'#fff'}
+  vis($('note'),p(t,24.6,24.8)*(1-p(t,25.3,25.45)));
+  // comment
+  const ck=p(t,B.comment-.02,B.comment+.4,E.back)*(t>B.loop?1-p(t,B.loop,B.loop+.18,E.in):1);vis($('com'),cl(ck*2));if(ck>0){const n=Math.floor(8.99*p(t,F.wordAt('invoices',1)-.08,F.wordAt('invoices',1)+.45,k=>k));$('com').querySelector('b').innerHTML='INVOICES'.slice(0,n)+`<span style="border-left:6px solid #2673F2;margin-left:6px;opacity:${Math.floor(t*2.5)%2}"></span>`;$('com').style.transform=`translateY(${(1-ck)*160}px) scale(${.8+.2*ck})`}
+}
+function renderAt(t){t=cl(t,0,29.9999);F.render(t);dom(t)}
+await F.init($('gl'));renderAt(0);window.__ready=true;window.__renderAt=renderAt;window.__film=F;
+window.addEventListener('hf-seek',e=>renderAt(e.detail.time));
+</script></body></html>

@@ -25,6 +25,71 @@ One topic from the queue becomes six pieces of output:
 Prad approves the drafts before anything goes live. Nothing publishes
 unattended.
 
+## READ FIRST: video direction (set by Prad, 2026-12-29)
+
+Prad's words: the videos are "not engaging enough" and boring next to what is out
+there, and "the animation needs to be more 'wow' and engaging... the bar for videos
+is a lot higher". The plan he agreed to is at
+https://claude.ai/artifact/WqUztpbzeWGMhqu24mxgJB (private to him). This section
+overrides every older video, format and LinkedIn calendar instruction in this file.
+The topic and hook rule below still holds.
+
+**Agreed by Prad on 2026-12-29**
+- **Four videos a week, not seven**, from Monday 4 January 2027. Blog, Google
+  Business and X carry on daily.
+- **Sam and Kai as a Sunday series**, on trial. Kai stays locked to design D1.
+- **A cap of 1,000 Higgsfield credits a month** for these videos. The balance is
+  shared with his other projects, so log what each video used.
+- **Screen recordings**: he will record if told exactly what is needed. Ask for one
+  a week, naming the task, the first thing on screen and the last.
+
+| Day | Instagram and TikTok | LinkedIn |
+|---|---|---|
+| Monday | Watch it work: one tool, one job, start to finish, 30 to 50s | the same video |
+| Wednesday | Watch it work | PDF carousel using the new example screens, as the comparison |
+| Friday | Inside a real build: a tour of something we made | the longer cut, up to 90s |
+| Sunday | Sam's week: one bad moment fixed by one tool | nothing |
+
+**Two-week test** (re-check every tool fact on the day; client builds need Prad's OK
+on what can be shown): Mon 4 Jan Claude finds 90 invoices in Gmail and the missing
+one. Wed 6 Jan Gemini fixes one thing in a product photo. Fri 8 Jan inside the
+worktop price calculator. Sun 10 Jan Sam misses the call. Mon 11 Jan a rambling voice
+note becomes a finished quote. Wed 13 Jan Gemini Notebook answers the staff question.
+Fri 15 Jan inside the home extension planner. Sun 17 Jan Sam does quotes at 10pm.
+The new style becomes the standard if at least five of the eight double the 3.1s
+Instagram watch time (median, October to December). If not, change the openings first.
+
+**What every video must do**
+1. Open on the problem or the result, already moving. No title card, no logo.
+2. Follow one named person with one job. Sam and any other character are fictional
+   and never give a testimonial.
+3. Fill the frame, and change something every 3 to 5 seconds.
+4. Have a twist worth waiting for, like the one invoice that never arrived.
+5. Make the motion carry the story. Things turn into other things (paper, then rows,
+   then a clock, then the logo). Slides that fade in are the old style.
+6. End on one action, and loop cleanly back into the first frame.
+7. Label recreated screens and example data. Our own sums are shown as ours.
+
+**The example to copy from** is `hyperframes/claude-90-invoices/`. It is awaiting
+Prad's verdict, so check this section for his answer before treating it as final.
+- `film.js` is one Three.js scene drawn as a pure function of time, `index.html` holds
+  the captions and screens over it, `timing.json` is the voice edit, `mix.py` the sound.
+- Look first: `node render.js stills 0,1.5,3 out.png`. Then render frames in parallel,
+  `node render.js frames <dir> <0..3> 900 4` four times over, and join with ffmpeg.
+- The container has no graphics card, so 3D is slow. Get stills right before rendering.
+- Averaging several sub-frames per frame gives the motion blur and depth of field. Fast
+  moves need 10 to 14 or the blur turns into visible steps.
+
+**Tools that turned out to work**
+- faster-whisper runs in the Higgsfield sandbox (`sandbox_exec`): real word timings for
+  captions, and a transcript of the final mix to check the voice is clear over the music.
+- Higgsfield has a sound effects library (`search_sound_effects`) and music
+  (`generate_audio`). Every video now gets both, with the voice on top.
+- The session still cannot reach the Higgsfield CDN. Fetch through n8n `T89V0h08JMpWkCE5`.
+- **Mits Jagani on Instagram** is Prad's style reference. The session cannot watch
+  Instagram (login wall), so nothing here is based on those reels yet. Prad has been
+  asked for two or three as files.
+
 ## READ FIRST: topic and hook rule (set by Prad, 2026-11-24, overrides everything below)
 
 Prad rejected the 2026-11-24 draft ("AI use doubled, savings didn't", built on the
