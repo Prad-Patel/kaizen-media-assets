@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Tax return: the claim with no receipt</title>
+<style>
+@font-face{font-family:SG;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0}html,body{background:#2E7CF6}body{width:1080px;height:1920px;overflow:hidden;font-family:IN;color:#0A1628}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+#root>div{position:absolute}
+#cap{left:60px;right:60px;top:1160px;text-align:center;font:800 84px/1.06 IN;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:15px #0A1628;paint-order:stroke fill;stroke-linejoin:round}
+#cap span{display:inline-block;margin:0 .12em}
+#ui{inset:0;background:rgba(18,72,184,.72);overflow:hidden}#ui>*{position:absolute}
+.card{left:84px;width:912px;border-radius:56px;background:#fff;box-shadow:0 50px 120px rgba(4,20,60,.5)}
+#box{top:392px;padding:56px 56px 150px;font:600 58px/1.34 IN;min-height:640px}
+#box mark{background:#C9F5E6;color:inherit;border-radius:10px;padding:2px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#send{position:absolute;right:38px;bottom:36px;width:96px;height:96px;border-radius:50%;background:#2673F2;display:grid;place-items:center}#send svg{width:46px}
+#who{left:96px;top:290px;font:700 60px SG;color:#fff}.tag{left:96px;font:600 28px IN;color:#DCE8FF}
+#day{top:300px;height:820px;overflow:hidden}#day h2{background:#34D3A6;font:700 74px SG;padding:26px 48px 30px;display:flex;justify-content:space-between;align-items:center}#day h2 small{font:600 34px IN}
+#day svg{position:absolute;left:0;top:130px;width:912px;height:540px}#day p{position:absolute;left:48px;right:48px;bottom:34px;font:700 54px SG;display:flex;justify-content:space-between}#day p b{color:#0B8F6C}
+#sheet{top:236px;overflow:hidden;border-radius:36px;padding-bottom:14px}#sheet h3{background:#0B8F6C;color:#fff;font:700 44px SG;padding:18px 36px 20px;display:flex;justify-content:space-between;align-items:center}#sheet h3 small{font:600 30px IN;opacity:.95}
+#sheet div{display:grid;grid-template-columns:280px 1fr 190px;padding:0 36px;font:600 42px/84px IN;border-top:3px solid #E3E9F2}#sheet div.h{font-size:30px;line-height:58px;color:#5B6880;border:0;background:#F3F6FB}#sheet i{font:700 50px/84px SG;text-align:right}#sheet .h i{font:600 30px/58px IN}
+#odo{left:84px;top:236px;background:#0A1628;border-radius:34px;padding:20px 36px 22px;color:#fff;display:flex;align-items:center;gap:22px;box-shadow:0 24px 60px rgba(4,20,60,.4)}
+#odo .d{display:flex;gap:8px}#odo .d span{position:relative;width:86px;height:128px;overflow:hidden;background:#17294A;border-radius:12px}#odo .d em{position:absolute;left:0;right:0;top:0;text-align:center;font:700 112px/128px SG;will-change:transform;white-space:pre}#odo .d u{text-decoration:none;font:700 100px/150px SG;margin:0 -4px}
+#odo small{font:700 50px/1.12 SG}#odo small b{display:block;color:#5CF2C6}
+.lab{font:700 80px/1 SG;color:#fff;text-align:center;width:460px;left:0;top:0}.lab small{display:block;font:600 34px IN;margin-top:4px}
+#less{left:84px;top:236px;font:700 176px/.95 SG;color:#fff;letter-spacing:-.04em;transform-origin:0 50%}#less small{display:block;font:700 86px/1 SG;letter-spacing:-.02em;color:#5CF2C6}
+.note{left:70px;right:70px;text-align:center;font:600 31px/1.36 IN;color:#fff}
+#com{left:100px;width:880px;top:948px;height:170px;border-radius:85px;background:#fff;box-shadow:0 30px 70px rgba(4,20,60,.35);display:flex;align-items:center;gap:26px;padding:0 34px}
+#com i{width:104px;height:104px;border-radius:50%;background:#34D3A6;flex:none;display:grid;place-items:center;font:700 52px SG;color:#0A1628}#com b{font:700 82px SG;letter-spacing:.01em}#com u{position:absolute;right:40px;text-decoration:none;font:700 44px SG;color:#2673F2}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="46" data-width="1080" data-height="1920">
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="odo"><div class="d"></div><small><b>miles</b><span></span></small></div>
+<div id="sheet" class="card"></div>
+<div id="l1" class="lab">£560<small>petrol receipts</small></div><div id="l2" class="lab">£2,360<small>mileage</small></div>
+<div id="less">£468<small>less tax</small></div>
+<div id="n1" class="note" style="top:512px;left:90px;right:auto;text-align:left">The extra £1,800 she can<br>claim, at 20% Income Tax<br>+ 6% National Insurance.</div>
+<div id="n2" class="note" style="top:1204px">For sole traders, in place of fuel, insurance and repairs.<br>Not for a vehicle whose costs you've already claimed.<br>Example figures. General information: check gov.uk.</div>
+<div id="ui"><div id="who">New chat</div>
+<div id="box" class="card"><span id="txt"></span><div id="send"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div>
+<div id="day" class="card"><h2>Tue 3 June<small>3 clients</small></h2><svg viewBox="0 0 912 540" fill="none"><g stroke="#E3E9F2" stroke-width="16"><path d="M0 110H912M0 270H912M0 430H912M130 0V540M340 0V540M560 0V540M780 0V540"/></g><path id="rt" d="M130 430V270H340V110H560H780V270V430H560H130" stroke="#13B98A" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/><g id="pins"></g></svg><p><span>One round trip</span><b>? miles</b></p></div>
+<div class="tag" id="tag" style="top:1132px">Recreated screens, example data.</div></div>
+<div id="com"><i>M</i><b></b><u>Post</u></div>
+<div id="cap"></div>
+</div>
+<script type="module">
+import * as F from './film.js';
+import TM from './timing.js';
+const {B,p,E,cl,mix,LOG}=F,$=i=>document.getElementById(i),lin=k=>k;
+const PROMPT=[['Find every client visit in my calendar since 6 April 2025, with the postcode. ',0],['Treat each day as one round trip from home.',1]],LEN=PROMPT.reduce((n,x)=>n+x[0].length,0);
+const G="The biggest claim|on Maya's|first tax return|doesn't have|a receipt|She's a mobile|hairdresser|and she'd dug out|£560 of|petrol receipts|But HMRC|lets you claim|a flat 45p|a mile instead|And she'd|never logged|a single mile|Her calendar|had though|So she asks|Claude to pull out|every client visit|with the postcodes|and treat each day|as one round trip|Then a free script|in Google Sheets|looks up the|real road miles|5,244 miles|At 45p|that's £2,360|That's £468|less tax than|those petrol|receipts|One trap though|You'll see|55p online|That's for|next year's return|This one's|still 45p|Comment MILES|and we'll|send you|the prompt|and the script".split('|').map(x=>x.split(' '));
+const groups=[];{let i=0;for(const g of G){const w=TM.words.slice(i,i+g.length);g.forEach((x,k)=>{if(!w[k]||w[k][0]!==x)throw Error('caption mismatch at '+x)});groups.push(w);i+=g.length}if(i!==TM.words.length)throw Error('captions stop early')}
+groups.forEach((g,i)=>{g.a=g[0][1]-.04;const nx=groups[i+1];g.z=Math.min(nx?nx[0][1]-.04:1e9,g.at(-1)[2]+.35)});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),vis=(e,k)=>{e.style.opacity=k;e.style.visibility=k>.001?'visible':'hidden'};
+const STOPS=['NG9, DE7','NG16, NG10','DE72, NG2, NG9'];
+$('sheet').innerHTML='<h3>Google Sheets<small>road miles script running</small></h3><div class="h"><span>Day</span><span>Clients</span><i>Miles</i></div>'+STOPS.map((s,i)=>`<div><span>${F.dayName(i+1)}</span><span>${s}</span><i></i></div>`).join('');
+const PIN=[[130,430,'Home',0,18.45],[340,110,'NG9',.36,18.95],[780,110,'DE7',.62,19.3],[560,430,'NG16',.83,19.6]];
+$('pins').innerHTML=PIN.map(q=>`<g><circle cx="${q[0]}" cy="${q[1]}" r="34" fill="${q[3]?'#0A1628':'#FF4D55'}" stroke="#fff" stroke-width="10"/><text x="${q[0]+(q[0]>700?-46:50)}" y="${q[1]-30}" text-anchor="${q[0]>700?'end':'start'}" font-family="SG" font-weight="700" font-size="52" fill="#0A1628" stroke="#fff" stroke-width="12" paint-order="stroke">${q[2]}</text></g>`).join('');
+document.querySelector('#odo .d').innerHTML='<span><em></em></span><u>,</u><span><em></em></span><span><em></em></span><span><em></em></span>';
+document.querySelectorAll('#odo em').forEach(e=>e.textContent=[0,1,2,3,4,5,6,7,8,9,0].join('\n'));
+const miles=t=>F.MILES*p(t,B.drop+.1,B.count1,k=>1-(1-k)**2.2);
+function dom(t){
+  const g=groups.find(g=>t>=g.a&&t<g.z);
+  if(g)$('cap').innerHTML=g.map(w=>{const k=p(t,w[1]-.05,w[1]+.13,E.back),on=t>=w[1]-.04&&t<w[2]+.05;return `<span style="opacity:${t<w[1]-.05?0:1};transform:translateY(${(1-k)*26}px) scale(${.7+.3*k+(on?.05:0)});color:${on?'#5CF2C6':'#fff'}">${esc(w[0])}</span>`}).join(' ');
+  const mute=t>B.drop&&t<27.4||t>29.5&&t<B.pull;vis($('cap'),g&&!mute?1:0);$('cap').style.top=(t<B.road?1190:t<B.log-.1?1180:t<13.5?770:t<B.chat?1210:t<B.city?1196:t<31.6?1190:t<B.trap?1236:t<B.cta?1090:1160)+'px';
+  const ui=t>B.chat-.02&&t<B.city+.15,bl=ui||t>B.chat-.2&&t<B.city+.3?20*p(t,B.chat-.2,B.chat+.2)*(1-p(t,B.city-.05,B.city+.3)):0;$('gl').style.filter=bl>.1?`blur(${bl}px)`:'none';
+  vis($('ui'),ui?p(t,B.chat-.02,B.chat+.2,E.sm)*(1-p(t,B.city-.12,B.city+.15,E.sm)):0);
+  if(ui){const n=Math.floor(LEN*p(t,B.type0,B.type1,lin));let c=n,h='';for(const[s,m]of PROMPT){const v=s.slice(0,Math.max(0,c));c-=s.length;if(v)h+=m?`<mark>${esc(v)}</mark>`:esc(v)}
+    $('txt').innerHTML=h+`<span style="border-left:5px solid #2673F2;margin-left:3px;opacity:${t<B.type1||Math.floor(t*3)%2?1:0}"></span>`;
+    const bk=p(t,B.chat,B.chat+.5,E.back),press=p(t,B.click-.1,B.click,E.in)-p(t,B.click,B.click+.12),fl=p(t,B.card-.12,B.card+.36,E.io),out=p(t,B.city-.16,B.city+.12,E.in);
+    $('box').style.transform=`perspective(2200px) translateY(${(1-bk)*340}px) rotateY(${fl*180}deg) scale(${.84+.14*bk+.02*p(t,B.type0,B.click,E.sm)})`;$('box').style.visibility=fl<.5?'inherit':'hidden';$('who').style.opacity=p(t,B.chat+.15,B.chat+.4)*(1-p(t,B.card-.1,B.card+.1));$('send').style.transform=`scale(${1-.18*press})`;
+    $('day').style.visibility=fl>=.5?'inherit':'hidden';$('day').style.transform=`perspective(2200px) rotateY(${(fl-1)*180}deg) scale(${mix(1,.3,out)})`;const dr=p(t,18.5,20.15,E.sm);$('rt').style.strokeDasharray=`${dr} 2`;$('rt').style.opacity=dr>.002?1:0;[...$('pins').children].forEach((e,i)=>{const k=p(t,PIN[i][4]-.08,PIN[i][4]+.2,E.back);e.style.transformOrigin=`${PIN[i][0]}px ${PIN[i][1]}px`;e.style.transform=`scale(${Math.max(.001,k)})`});
+    $('day').querySelector('p').style.opacity=p(t,19.55,19.75);$('tag').style.opacity=1-out}
+  const sk=p(t,B.rise-.15,B.rise+.35,E.back)*(1-p(t,B.drop-.22,B.drop,E.in));vis($('sheet'),cl(sk*1.5));$('sheet').style.transform=`translateY(${(1-sk)*-420}px)`;[...$('sheet').children].slice(2).forEach((e,i)=>{const t0=B.rows[i]+.45,k=p(t,t0,t0+.2,E.back),c=e.lastElementChild;c.textContent=k>0?LOG[i+1].mi:'.'.repeat(1+Math.floor(t*8)%3);c.style.transform=`scale(${k>0?.7+.3*k:1})`;c.style.color=k>0?'#0B8F6C':'#8894A8';e.style.background=k>0?`rgba(52,211,166,${.35*(1-p(t,t0,t0+.7))})`:'none'});
+  const ok=p(t,B.drop+.02,B.drop+.35,E.back)*(1-p(t,B.morph+.55,B.morph+.8,E.in));vis($('odo'),cl(ok*2));if(ok>0){const v=miles(t),fast=t<B.count1-.35;document.querySelectorAll('#odo em').forEach((e,i)=>{const q=10**(3-i),r=v/q,f=i===3?(fast?r%1:0):Math.max(0,(r%1)*10-9)*(fast?1:0),d=(fast||i<3?Math.floor(r+1e-9):Math.round(r))%10;e.style.transform=`translateY(${-(d+f)*128}px)`;e.style.filter=fast&&i>1?`blur(${i===3?3:1.2}px)`:'none'});document.querySelector('#odo small span').textContent=Math.round(F.DAYS*v/F.MILES)+' days';$('odo').style.transform=`translateY(${(1-ok)*-300}px) scale(${1+.08*Math.exp(-Math.max(0,t-B.count1)*8)*(t>B.count1?1:0)})`}
+  const tw=p(t,32.65,32.95)*(1-p(t,B.trap-.05,B.trap+.12));for(const[id,x,y,d]of[['l1',-10,13,0],['l2',9.2,24,.12]]){vis($(id),tw*p(t,32.6+d,32.85+d));if(tw>0){const q=F.project(x,y,0);$(id).style.transform=`translate(${q[0]-230}px,${q[1]-126}px)`}}
+  const lk=p(t,33.0,33.35,E.back)*(1-p(t,B.trap-.1,B.trap+.1));vis($('less'),cl(lk*1.6));$('less').style.transform=`scale(${.6+.4*lk})`;vis($('n1'),p(t,33.2,33.5)*(1-p(t,B.trap-.1,B.trap+.05)));vis($('n2'),p(t,36.7,37.0)*(1-p(t,B.cta-.15,B.cta)));
+  const ck=p(t,B.word-.25,B.word+.2,E.back)*(1-p(t,B.lens+.1,B.lens+.32,E.in));vis($('com'),cl(ck*2));if(ck>0){const n=Math.floor(5.99*p(t,B.word+.02,B.word+.5,lin));$('com').querySelector('b').innerHTML='MILES'.slice(0,n)+`<span style="border-left:6px solid #2673F2;margin-left:6px;opacity:${Math.floor(t*2.5)%2}"></span>`;$('com').style.transform=`translateY(${(1-ck)*160}px) scale(${.8+.2*ck})`}
+}
+function renderAt(t){t=cl(t,0,B.end-.0001);F.render(t);dom(t)}
+await F.init($('gl'));renderAt(0);window.__ready=true;window.__renderAt=renderAt;window.__film=F;
+window.addEventListener('hf-seek',e=>renderAt(e.detail.time));
+</script></body></html>

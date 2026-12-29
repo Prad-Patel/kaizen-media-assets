@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Tax return: what have I missed?</title>
+<style>
+@font-face{font-family:SG;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0}html,body{background:#2E7CF6}body{width:1080px;height:1920px;overflow:hidden;font-family:IN;color:#0A1628}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+#root>div{position:absolute}
+#cap{left:60px;right:60px;top:1160px;text-align:center;font:800 84px/1.06 IN;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:15px #0A1628;paint-order:stroke fill;stroke-linejoin:round}
+#cap span{display:inline-block;margin:0 .12em}
+#ui{inset:0;background:rgba(18,72,184,.72);overflow:hidden}#ui>*{position:absolute}
+.card{left:84px;width:912px;border-radius:56px;background:#fff;box-shadow:0 50px 120px rgba(4,20,60,.5)}
+#box{top:270px;padding:44px 50px 144px;font:600 56px/1.32 IN;min-height:820px}
+#box mark{background:#C9F5E6;color:inherit;border-radius:10px;padding:2px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#send{position:absolute;right:38px;bottom:36px;width:96px;height:96px;border-radius:50%;background:#2673F2;display:grid;place-items:center}#send svg{width:46px}
+#who{left:96px;top:176px;font:700 60px SG;color:#fff}.tag{left:96px;font:600 28px IN;color:#DCE8FF}
+#att{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:34px}#att b{background:#EDF1F7;border-radius:24px;font:600 36px/84px IN;padding:0 20px;display:flex;align-items:center;gap:16px;white-space:nowrap;color:#0A1628}#att i{width:40px;height:48px;border-radius:9px;flex:none}
+#sum{left:44px;right:44px;top:0;height:344px;background:#0A1628;border-radius:0 0 44px 44px;padding:180px 46px 30px;color:#fff;font:700 104px/1 SG;letter-spacing:-.03em;display:flex;align-items:center;gap:24px;box-shadow:0 24px 60px rgba(4,20,60,.4)}#sum small{font:600 34px/1.2 IN;letter-spacing:0;color:#5CF2C6}
+#head{left:0;right:0;top:170px;text-align:center;font:700 84px/1.02 SG;color:#fff}
+.note{left:70px;right:70px;text-align:center;font:600 31px/1.36 IN;color:#fff}
+#com{left:100px;width:880px;top:948px;height:170px;border-radius:85px;background:#fff;box-shadow:0 30px 70px rgba(4,20,60,.35);display:flex;align-items:center;gap:26px;padding:0 34px}
+#com i{width:104px;height:104px;border-radius:50%;background:#34D3A6;flex:none;display:grid;place-items:center;font:700 52px SG;color:#0A1628}#com b{font:700 82px SG;letter-spacing:.01em}#com u{position:absolute;right:40px;text-decoration:none;font:700 44px SG;color:#2673F2}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="46" data-width="1080" data-height="1920">
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="sum"><span></span><small>worth<br>asking about</small></div>
+<div id="head">Take these to<br>your accountant</div>
+<div id="n1" class="note" style="top:1276px">Based on Claude's real answer to made-up records.<br>Four of its six findings shown.</div>
+<div id="ui"><div id="who">New chat</div>
+<div id="box" class="card"><div id="att"></div><span id="txt"></span><div id="send"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div>
+<div class="tag" id="tag" style="top:1330px;left:60px;right:60px;text-align:center;font-size:32px;line-height:1.36;color:#fff">Take out your account numbers, tax reference<br>and National Insurance number first.</div></div>
+<div id="com"><i>M</i><b></b><u>Post</u></div>
+<div id="cap"></div>
+</div>
+<script type="module">
+import * as F from './film.js';
+import TM from './timing.js';
+const {B,p,E,cl,mix}=F,$=i=>document.getElementById(i),lin=k=>k;
+const PROMPT=[["Don't fill in my tax return. Tell me ",0],['what I might have missed',1],[', roughly what it could save me, and ',0],['the exact question to ask my accountant.',1]],LEN=PROMPT.reduce((n,x)=>n+x[0].length,0);
+const G="Don't ask AI|to do your|tax return|Ask it what|you've missed|Maya's a mobile|hairdresser|doing her|first one|So she gives|Claude her|bank statements|her receipts|her calendar|and a few|notes about|herself|Then she asks|what have|I missed|and what|should I ask|my accountant|It goes through|her whole year|and hands back|a report|Business miles|she'd never|claimed|Working from|home|Kit she bought|before day one|And a marriage|allowance|nobody had|mentioned|That's £946|she might|have missed|And a warning|January's bill|could be half|as big again|Now we're not|accountants|and neither|is Claude|so get one|to check it|That's why|every line|comes with|a question|to ask them|Comment TAX|and we'll|send you|the prompt".split('|').map(x=>x.split(' '));
+const groups=[];{let i=0;for(const g of G){const w=TM.words.slice(i,i+g.length);g.forEach((x,k)=>{if(!w[k]||w[k][0]!==x)throw Error('caption mismatch at '+x)});groups.push(w);i+=g.length}if(i!==TM.words.length)throw Error('captions stop early')}
+groups.forEach((g,i)=>{g.a=g[0][1]-.04;const nx=groups[i+1];g.z=Math.min(nx?nx[0][1]-.04:1e9,g.at(-1)[2]+.35)});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),vis=(e,k)=>{e.style.opacity=k;e.style.visibility=k>.001?'visible':'hidden'};
+$('att').innerHTML=['Bank statements|#2673F2','Receipts|#FF4D55','Calendar|#34D3A6','About me|#FFB020'].map(s=>{const[a,c]=s.split('|');return `<b><i style="background:${c}"></i>${a}</b>`}).join('');
+function dom(t){
+  const g=groups.find(g=>t>=g.a&&t<g.z);
+  if(g)$('cap').innerHTML=g.map(w=>{const k=p(t,w[1]-.05,w[1]+.13,E.back),on=t>=w[1]-.04&&t<w[2]+.05;return `<span style="opacity:${t<w[1]-.05?0:1};transform:translateY(${(1-k)*26}px) scale(${.7+.3*k+(on?.05:0)});color:${on?'#5CF2C6':'#fff'}">${esc(w[0])}</span>`}).join(' ');
+  vis($('cap'),g?1:0);$('cap').style.top=(t<B.con?1150:t<B.chat?1270:t<B.open?1186:t<B.sec[0]-.2?1190:t<B.jan-.2?1170:t<B.stamp-.2?1190:t<B.cards?1290:t<B.cta?1200:1160)+'px';
+  const ui=t>B.chat-.02&&t<B.open+.32,bl=t>B.chat-.05&&t<B.open?20*p(t,B.chat-.05,B.chat+.3):0;$('gl').style.filter=bl>.1?`blur(${bl}px)`:'none';
+  vis($('ui'),ui?p(t,B.chat-.02,B.chat+.2,E.sm)*(1-p(t,B.open+.02,B.open+.32,E.sm)):0);
+  if(ui){const n=Math.floor(LEN*p(t,B.type0,B.type1,lin));let c=n,h='';for(const[s,m]of PROMPT){const v=s.slice(0,Math.max(0,c));c-=s.length;if(v)h+=m?`<mark>${esc(v)}</mark>`:esc(v)}
+    $('txt').innerHTML=h+`<span style="border-left:5px solid #2673F2;margin-left:3px;opacity:${t<B.type1||Math.floor(t*3)%2?1:0}"></span>`;[...$('att').children].forEach((e,i)=>{const k=p(t,B.chat+.12+i*.07,B.chat+.42+i*.07,E.back);e.style.transform=`scale(${Math.max(.001,k)})`});
+    const bk=p(t,B.chat,B.chat+.5,E.back),press=p(t,B.click-.1,B.click,E.in)-p(t,B.click,B.click+.1),z=p(t,B.click+.04,B.open,E.in);$('box').style.transform=`translateY(${(1-bk)*340}px) scale(${.84+.14*bk+.02*p(t,B.type0,B.click,E.sm)})`;$('who').style.opacity=p(t,B.chat+.15,B.chat+.4);$('send').style.transform=`scale(${1-.18*press+z*38})`;$('send').style.background=z>0?'#1F6BEE':'#2673F2';$('send').querySelector('svg').style.opacity=1-p(t,B.click,B.click+.1);$('tag').style.opacity=p(t,B.chat+.5,B.chat+.8)*(1-z)}
+  const sk=p(t,B.sec[0]+.15,B.sec[0]+.5,E.back)*(1-p(t,B.tot-.3,B.tot-.05,E.in));vis($('sum'),cl(sk*2));if(sk>0){let v=0,pop=0;F.AMT.forEach((a,k)=>{v+=a*p(t,B.sec[k]+.3,B.sec[k]+.75,lin);if(t>B.sec[k]+.75)pop=Math.exp(-(t-B.sec[k]-.75)*9)*.07});$('sum').firstElementChild.textContent='£'+Math.round(v);$('sum').style.transform=`translateY(${(1-sk)*-260}px) scale(${1+pop})`}
+  vis($('n1'),p(t,B.sec[0]+.3,B.sec[0]+.6)*(1-p(t,B.jan-.4,B.jan-.15)));
+  const hk=p(t,B.cards+.35,B.cards+.75,E.back)*(1-p(t,B.cta-.3,B.cta-.1));vis($('head'),cl(hk*1.5));$('head').style.transform=`translateY(${(1-hk)*-80}px)`;
+  const ck=p(t,B.word-.25,B.word+.2,E.back)*(1-p(t,B.lens+.1,B.lens+.32,E.in));vis($('com'),cl(ck*2));if(ck>0){const n=Math.floor(3.99*p(t,B.word+.02,B.word+.4,lin));$('com').querySelector('b').innerHTML='TAX'.slice(0,n)+`<span style="border-left:6px solid #2673F2;margin-left:6px;opacity:${Math.floor(t*2.5)%2}"></span>`;$('com').style.transform=`translateY(${(1-ck)*160}px) scale(${.8+.2*ck})`}
+}
+function renderAt(t){t=cl(t,0,B.end-.0001);F.render(t);dom(t)}
+await F.init($('gl'));renderAt(0);window.__ready=true;window.__renderAt=renderAt;window.__film=F;
+window.addEventListener('hf-seek',e=>renderAt(e.detail.time));
+</script></body></html>

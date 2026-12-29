@@ -51,11 +51,22 @@ The topic and hook rule below still holds.
 | Sunday | Sam's week: one bad moment fixed by one tool | nothing |
 
 **Two-week test** (re-check every tool fact on the day; client builds need Prad's OK
-on what can be shown): Mon 4 Jan Claude finds 90 invoices in Gmail and the missing
-one. Wed 6 Jan Gemini fixes one thing in a product photo. Fri 8 Jan inside the
-worktop price calculator. Sun 10 Jan Sam misses the call. Mon 11 Jan a rambling voice
-note becomes a finished quote. Wed 13 Jan Gemini Notebook answers the staff question.
-Fri 15 Jan inside the home extension planner. Sun 17 Jan Sam does quotes at 10pm.
+on what can be shown). The sharper angles were proposed on 2026-12-29 and are waiting for
+his OK, except the tax video, which he asked for:
+
+| Date | Topic | What they'll learn |
+|---|---|---|
+| Mon 4 Jan | Tax return: ask AI what you've missed | The useful output is questions for your accountant |
+| Wed 6 Jan | Gemini fixes a product photo | Tell it what must not change, or it quietly alters your product |
+| Fri 8 Jan | Inside the worktop price calculator | What happens when customers can price the job themselves |
+| Sun 10 Jan | Sam misses the call | The caller rings the next firm, so the text back has to go in seconds |
+| Mon 11 Jan | A voice note becomes a quote | Have AI ask what you forgot to price before you leave the job |
+| Wed 13 Jan | Gemini Notebook answers staff | The questions it can't answer show what your handbook is missing |
+| Fri 15 Jan | Inside the extension planner | Customers explain what they want better when they can move it |
+| Sun 17 Jan | Sam does quotes at 10pm | Let AI draft, but keep the price yours |
+
+The Gmail invoices film is finished and held as a spare. These angles still need
+checking against real sources before any claim goes in a script.
 The new style becomes the standard if at least five of the eight double the 3.1s
 Instagram watch time (median, October to December). If not, change the openings first.
 
@@ -70,8 +81,25 @@ Instagram watch time (median, October to December). If not, change the openings 
 6. End on one action, and loop cleanly back into the first frame.
 7. Label recreated screens and example data. Our own sums are shown as ours.
 
-**The example to copy from** is `hyperframes/claude-90-invoices/`. It is awaiting
-Prad's verdict, so check this section for his answer before treating it as final.
+**Style approved by Prad, 2026-12-29** ("yes this is great!"). It is the standard for all
+four weekly videos. His one change: the subject has to be "a bit more insightful",
+because the invoices example was "a bit basic".
+
+**The insight test, before any build.** Say in one line what the viewer will know
+afterwards that they didn't before. "AI can do X for you" fails. These pass: "don't ask
+AI to do your tax return, ask it what you've missed" and "January's bill can be half as
+big again". If the line isn't there, change the angle, not the animation.
+- Run the prompt for real on made-up records before writing the script, without hinting at
+  the answer. Show what came back. If it doesn't work, drop the topic.
+- On tax, money, health or law: we're not the professional, so say it in the voiceover,
+  and give the viewer the question to ask theirs. Prad asked for this on tax. This is
+  also why the 2026-11-24 ban on tax and deadline topics doesn't apply here: he asked
+  for it, and it is a tip, not a news item.
+
+**Films to copy from:** `hyperframes/claude-90-invoices/` (paper) and
+`hyperframes/tax-missed/` (calendar, city, report). `hyperframes/tax-mileage/` is a third,
+about claiming mileage from your calendar. It was stopped at the stills stage when Prad
+asked for a general tax video. It has no soundtrack and is not approved.
 - `film.js` is one Three.js scene drawn as a pure function of time, `index.html` holds
   the captions and screens over it, `timing.json` is the voice edit, `mix.py` the sound.
 - Look first: `node render.js stills 0,1.5,3 out.png`. Then render frames in parallel,
