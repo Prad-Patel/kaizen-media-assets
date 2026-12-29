@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .ck-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 80px; line-height: 1.04; letter-spacing: -.02em; }
+    .ck-title .b { color: var(--blue, #2E7CF6); }
+    #p-sub { position: absolute; left: 80px; right: 150px; top: 290px; font-size: 38px; font-weight: 600; line-height: 1.3; color: #3B4A63; }
+    #st-prompt { position: absolute; left: 80px; width: 840px; top: 380px; background: var(--navy, #0A1628); color: #fff; border-radius: 26px; padding: 34px 40px; font-size: 38px; line-height: 1.36; }
+    #st-prompt .lab { font-weight: 600; font-size: 28px; letter-spacing: .12em; text-transform: uppercase; color: var(--teal, #34D3A6); margin-bottom: 10px; }
+    #p-note { position: absolute; left: 80px; top: 1060px; right: 150px; font-size: 32px; line-height: 1.4; font-weight: 600; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="prompt" data-width="1080" data-height="1920">
+    <div class="ck-title" id="p-title">Paste <span class="b">this.</span></div>
+    <div id="p-sub">In the Copilot box, next to your list:</div>
+    <div id="st-prompt" data-hold><div class="lab">Simple prompt</div>&ldquo;Use the list in this workbook to build a <span id="f1">13-week cash flow forecast</span> starting Monday 4 January 2027, with <span id="f2">a closing bank balance for each week.</span> <span id="f3">Highlight any week that ends below &pound;1,000</span> and add a chart. <span id="f4">Then tell me which week is the tightest and what is causing it.</span>&rdquo;</div>
+    <div id="p-note">Change the date and the &pound;1,000 to suit you.<br />The detailed prompt is on our blog.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#p-sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.4);
+    tl.fromTo("#st-prompt", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.6);
+    tl.fromTo("#p-note", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 11.8);
+    tl.set(["#f1", "#f2", "#f3", "#f4"], { color: "#FFFFFF" }, 0);
+    tl.to("#f1", { color: "#7FB2FF", duration: 0.3 }, 2.2);
+    tl.to("#f2", { color: "#7FB2FF", duration: 0.3 }, 3.9);
+    tl.to("#f3", { color: "#FF9C9F", duration: 0.3 }, 5.8);
+    tl.to("#f4", { color: "#34D3A6", duration: 0.3 }, 9.9);
+    tl.to(["#p-title", "#p-sub", "#st-prompt", "#p-note"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 13.83);
+    window.__timelines["prompt"] = tl;
+  </script>
+</template>
