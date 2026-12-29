@@ -29,46 +29,71 @@ unattended.
 
 Prad's words: the videos are "not engaging enough" and boring next to what is out
 there, and "the animation needs to be more 'wow' and engaging... the bar for videos
-is a lot higher". The plan he agreed to is at
+is a lot higher". The research behind this is at
 https://claude.ai/artifact/WqUztpbzeWGMhqu24mxgJB (private to him). This section
 overrides every older video, format and LinkedIn calendar instruction in this file.
 The topic and hook rule below still holds.
 
 **Agreed by Prad on 2026-12-29**
-- **Four videos a week, not seven**, from Monday 4 January 2027. Blog, Google
-  Business and X carry on daily.
+- **Every post from Monday 4 January 2027 is in the new style.** His words: "any post
+  after that, we're just doing this new style". So no carousels, slide videos or hybrid
+  videos from then on, and no Wednesday LinkedIn carousel.
+- **Four videos a week**: Monday, Wednesday, Friday, Sunday.
+- **The tax video is Monday 4 January's post.** He approved the video. He has not seen
+  the blog, captions, covers or reply message yet, so nothing goes out until he does.
 - **Sam and Kai as a Sunday series**, on trial. Kai stays locked to design D1.
 - **A cap of 1,000 Higgsfield credits a month** for these videos. The balance is
   shared with his other projects, so log what each video used.
-- **Screen recordings**: he will record if told exactly what is needed. Ask for one
-  a week, naming the task, the first thing on screen and the last.
+- **Screen recordings**: he will record if told exactly what is needed.
 
-| Day | Instagram and TikTok | LinkedIn |
-|---|---|---|
-| Monday | Watch it work: one tool, one job, start to finish, 30 to 50s | the same video |
-| Wednesday | Watch it work | PDF carousel using the new example screens, as the comparison |
-| Friday | Inside a real build: a tour of something we made | the longer cut, up to 90s |
-| Sunday | Sam's week: one bad moment fixed by one tool | nothing |
+**The two-week plan** is at https://claude.ai/artifact/1qgLWudaMyv94TK4TiNZUp (private to
+him). It replaces the topics in the 28 December plan, because six of those seven were
+already posted between October and December. **Sent to him on 2026-12-29. Everything in it
+except the tax video is waiting for his OK**, so check here for his answer first.
 
-**Two-week test** (re-check every tool fact on the day; client builds need Prad's OK
-on what can be shown). The sharper angles were proposed on 2026-12-29 and are waiting for
-his OK, except the tax video, which he asked for:
+| Post | Build | Opening line | Keyword |
+|---|---|---|---|
+| Mon 4 Jan | Wed 30 Dec (film done) | Don't ask AI to do your tax return. Ask it what you've missed | TAX |
+| Wed 6 Jan | Thu 31 Dec | Your busiest job could be your worst paid | RATE |
+| Fri 8 Jan | Sat 2 Jan | Nobody ever filmed this video (how the tax film was made) | MAKE |
+| Sun 10 Jan | Mon 4 Jan | Sam's not too dear. He's too slow | QUOTE |
+| Mon 11 Jan | Tue 5 Jan | Paid late? You're owed at least £40 each time | LATE |
+| Wed 13 Jan | Thu 7 Jan | Your reviews sell you better than you do | REVIEWS |
+| Fri 15 Jan | Sat 9 Jan | Three builders priced three different jobs | PLAN |
+| Sun 17 Jan | Mon 11 Jan | "Can you just..." cost Sam £285 | EXTRAS |
 
-| Date | Topic | What they'll learn |
-|---|---|---|
-| Mon 4 Jan | Tax return: ask AI what you've missed | The useful output is questions for your accountant |
-| Wed 6 Jan | Gemini fixes a product photo | Tell it what must not change, or it quietly alters your product |
-| Fri 8 Jan | Inside the worktop price calculator | What happens when customers can price the job themselves |
-| Sun 10 Jan | Sam misses the call | The caller rings the next firm, so the text back has to go in seconds |
-| Mon 11 Jan | A voice note becomes a quote | Have AI ask what you forgot to price before you leave the job |
-| Wed 13 Jan | Gemini Notebook answers staff | The questions it can't answer show what your handbook is missing |
-| Fri 15 Jan | Inside the extension planner | Customers explain what they want better when they can move it |
-| Sun 17 Jan | Sam does quotes at 10pm | Let AI draft, but keep the price yours |
+Prompts, test results and the facts still to check for each one are in
+`drafts/2026-12-29-two-week-tests/results.md`. Opening-frame mock-ups are beside it. Give
+each video its own ground colour and its own 3D story. Don't reuse the flying paper.
 
-The Gmail invoices film is finished and held as a spare. These angles still need
-checking against real sources before any claim goes in a script.
-The new style becomes the standard if at least five of the eight double the 3.1s
-Instagram watch time (median, October to December). If not, change the openings first.
+**What the 8am run does from Wednesday 30 December**
+- **On a build day**, make that row's full package: film, blog with the simple and detailed
+  prompt, captions, covers and the keyword reply. Send it to Prad and stop. No old-style
+  daily post. The 27 December (Google Vids) and 29 December (Copilot in Excel) drafts stay
+  unpublished unless he asks for them.
+- **On 30 December** the film is finished (`video/2026-12-29-tax-what-have-i-missed.mp4`).
+  Make the rest from `drafts/2026-12-29-tax-what-have-i-missed.md`.
+- **When he approves in that session**, schedule the Zernio posts for the post date. The
+  n8n publisher can't schedule, so the blog and Google Business post go live straight away.
+- **On other days**, check that scheduled posts went out, and stop. No build on 1 January.
+  14 January is spare for changes.
+- **Channels:** Instagram, TikTok, X, blog and Google Business on all four days. LinkedIn
+  (Prad's profile) gets the same video on Monday, Wednesday and Friday only.
+- **Sam's films are 3D too**, not generated clips. That is about 10 credits, not 130. Use
+  Kai's approved pose artwork inside the 3D scene. Never remodel him.
+- **Keyword replies:** Zernio comment automations. Instagram can send a DM (the WEBSITE
+  offer already does). TikTok and LinkedIn can only reply publicly. X can't do it. Show
+  Prad the wording and get his yes before creating one. Bind it to the post with `post_id`
+  and use `match_mode: word`.
+- **Needed from Prad:** a one-minute recording of the extension planner by Friday 8 January,
+  from the plain house to the finished extension turning round.
+- **Check results** after 10 January and on Monday 18 January.
+
+The Gmail invoices film is finished and held as a spare.
+
+**Targets:** Instagram watch time 8s or more (3.1s now, median October to December),
+skipped early under 65% (82% now), TikTok likes 5 or more a post (1.6 now), LinkedIn over
+300 impressions (71 to 133 in December). If openings lose people, change those first.
 
 **What every video must do**
 1. Open on the problem or the result, already moving. No title card, no logo.

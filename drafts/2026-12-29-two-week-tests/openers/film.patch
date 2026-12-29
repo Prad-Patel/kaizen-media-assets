@@ -1,0 +1,29 @@
+46c46,51
+< const slip = i => window.CFG.slip(cv, text, i, hash);
+---
+> const slip = i => cv(300, 540, (x, w, h) => {
+>   const [a, b] = SHOP[i % 8], amt = 6 + Math.round(hash(i, 8) * 6000) / 100; x.fillStyle = '#FDFDFB'; x.beginPath(); x.moveTo(0, 0); for (let k = 0; k <= 12; k++) x.lineTo(k * 25, h - (k % 2 ? 0 : 14)); x.lineTo(w, 0); x.fill();
+>   text(x, a, w / 2, 74, `700 ${a.length > 7 ? 46 : 56}px SG`, NAVY, 'center'); text(x, b, w / 2, 112, '600 24px IN', '#7B879B', 'center');
+>   x.fillStyle = '#C3CCDA'; for (let k = 0; k < 5; k++) { x.fillRect(30, 158 + k * 38, 90 + hash(i, k) * 70, 11); x.fillRect(218, 158 + k * 38, 52, 11); }
+>   x.fillStyle = NAVY; x.fillRect(30, 372, 240, 4); text(x, 'TOTAL', 30, 424, '600 28px IN', NAVY); text(x, '£' + amt.toFixed(2), 270, 480, '700 56px SG', NAVY, 'right');
+> });
+104c109
+<   ground = new T.Mesh(new T.PlaneGeometry(1600, 1600), new T.MeshBasicMaterial({ color: '#1F6BEE' })); ground.rotation.x = -Math.PI / 2; ground.position.y = -.01; shade = new T.Mesh(new T.PlaneGeometry(1600, 1600), new T.ShadowMaterial({ color: window.CFG.sh||'#0A2F86', opacity: .55 })); shade.rotation.x = -Math.PI / 2; shade.receiveShadow = true; S.add(ground, shade);
+---
+>   ground = new T.Mesh(new T.PlaneGeometry(1600, 1600), new T.MeshBasicMaterial({ color: '#1F6BEE' })); ground.rotation.x = -Math.PI / 2; ground.position.y = -.01; shade = new T.Mesh(new T.PlaneGeometry(1600, 1600), new T.ShadowMaterial({ color: '#0A2F86', opacity: .55 })); shade.rotation.x = -Math.PI / 2; shade.receiveShadow = true; S.add(ground, shade);
+109c114
+<   { const c=window.CFG,pw=Math.min(4.55,1.0+c.a.length*.27),px=c.a.length>12?132:158; row(slab(plate(c.a, c.col||RED, c.fg||'#fff', Math.round(pw*302), 290, px), pw, .96, '#ffffff', c.side||'#B32F38', 8, .16), 5.35, rowsA); row(flat(typ(c.b, c.bs||(c.b.length>16?104:c.b.length>13?118:150), c.ink||NAVY, 1100, 210), 4.4, .84), 4.45, rowsA); row(slab(typ(c.c, c.cs||(c.c.length>11?215:270), '#fff', 1500, 380), 5.0, 1.267, '#ffffff', '#A9C4F5'), 3.5, rowsA); }
+---
+>   row(slab(plate("DON'T ASK AI", RED, '#fff'), 4.1, .96, '#ffffff', '#B32F38', 8, .16), 5.35, rowsA); row(navyT('to do your'), 4.45, rowsA); row(bigT('tax return'), 3.5, rowsA);
+148c153
+< const CC=window.CFG.cam||[0,0,0]; const cp = track([[-.3, [.45, 3.0, 12.7]], [0, [.35, 3.0, 12.4], E.lin], [B.flip, [-.35, 3.1, 11.6], E.lin], [B.con - .2, [.3, 3.3, 11.4], E.lin], [B.con + .9, [-1.5, 5.0, 14.6]], [B.chat + .2, [1.2, 4.6, 13.7], E.sm]]);
+---
+> const cp = track([[-.3, [.45, 3.0, 12.7]], [0, [.35, 3.0, 12.4], E.lin], [B.flip, [-.35, 3.1, 11.6], E.lin], [B.con - .2, [.3, 3.3, 11.4], E.lin], [B.con + .9, [-1.5, 5.0, 14.6]], [B.chat + .2, [1.2, 4.6, 13.7], E.sm]]);
+159c164
+<   if (A0) { P = V(...cp(a)).add(V(CC[0], CC[1], AZ+CC[2])); L = V(...cq(a)).add(V(0, 0, AZ)); roll = .03 * Math.sin(a * .9 + 1); }
+---
+>   if (A0) { P = V(...cp(a)).add(V(0, 0, AZ)); L = V(...cq(a)).add(V(0, 0, AZ)); roll = .03 * Math.sin(a * .9 + 1); }
+212c217
+< const cBlue = new T.Color(window.CFG.bg||'#1F6BEE'), cNavy = new T.Color('#0B1F45'), cc = new T.Color();
+---
+> const cBlue = new T.Color('#1F6BEE'), cNavy = new T.Color('#0B1F45'), cc = new T.Color();
