@@ -46,7 +46,7 @@ $('att').innerHTML=['Bank statements|#2673F2','Receipts|#FF4D55','Calendar|#34D3
 function dom(t){
   const g=groups.find(g=>t>=g.a&&t<g.z);
   if(g)$('cap').innerHTML=g.map(w=>{const k=p(t,w[1]-.05,w[1]+.13,E.back),on=t>=w[1]-.04&&t<w[2]+.05;return `<span style="opacity:${t<w[1]-.05?0:1};transform:translateY(${(1-k)*26}px) scale(${.7+.3*k+(on?.05:0)});color:${on?'#5CF2C6':'#fff'}">${esc(w[0])}</span>`}).join(' ');
-  vis($('cap'),g?1:0);$('cap').style.top=(t<B.con?1150:t<B.chat?1270:t<B.open?1186:t<B.sec[0]-.2?1190:t<B.jan-.2?1170:t<B.stamp-.2?1190:t<B.cards?1290:t<B.cta?1200:1160)+'px';
+  vis($('cap'),g?1:0);$('cap').style.top=(t<B.con+.14?1150:t<B.chat?1270:t<B.open?1186:t<B.sec[0]-.2?1190:t<B.jan-.2?1170:t<B.stamp-.2?1190:t<B.cards?1290:t<B.cta?1200:1160)+'px';
   const ui=t>B.chat-.02&&t<B.open+.32,bl=t>B.chat-.05&&t<B.open?20*p(t,B.chat-.05,B.chat+.3):0;$('gl').style.filter=bl>.1?`blur(${bl}px)`:'none';
   vis($('ui'),ui?p(t,B.chat-.02,B.chat+.2,E.sm)*(1-p(t,B.open+.02,B.open+.32,E.sm)):0);
   if(ui){const n=Math.floor(LEN*p(t,B.type0,B.type1,lin));let c=n,h='';for(const[s,m]of PROMPT){const v=s.slice(0,Math.max(0,c));c-=s.length;if(v)h+=m?`<mark>${esc(v)}</mark>`:esc(v)}
