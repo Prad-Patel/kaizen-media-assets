@@ -230,7 +230,7 @@ function state(t) {
   gate.visible = t > B.world - .05 && t < 15.5; const gk = p(t, 10.4, 10.9, E.out) * (1 - p(t, 14.7, 15.3)); gate.scale.setScalar(Math.max(.001, gk)); gateGlow.material.opacity = .16 + .05 * Math.sin(t * 9);
 }
 
-const SUB = t => (t < 3 ? 6 : t < 7.02 ? 8 : t < 10.3 ? 4 : t < 12.2 ? 10 : t < 14.2 ? 6 : t < 16.6 ? 14 : t < 18 ? 3 : t < 19.4 ? 9 : t < 21.1 ? 3 : t < 23 ? 14 : t < 25.3 ? 8 : t < 26.4 ? 12 : t < 29.5 ? 3 : 12);
+const SUB = t => (t < 2.5 ? 18 : t < 3 ? 6 : t < 7.02 ? 8 : t < 10.3 ? 4 : t < 12.2 ? 10 : t < 14.2 ? 6 : t < 16.6 ? 14 : t < 18 ? 3 : t < 19.4 ? 9 : t < 21.1 ? 3 : t < 23 ? 14 : t < 25.3 ? 8 : t < 26.4 ? 12 : t < 29.5 ? 3 : 12);
 export const frame = { subs: 0 };
 export function render(t, { subs = 0, shutter = .5 } = {}) {
   t = cl(t, 0, B.end - 1e-4); if (t > 7.02 && t < B.click + .02) { if (frame.pile) return; t = 7.02; frame.pile = true; } else frame.pile = false;

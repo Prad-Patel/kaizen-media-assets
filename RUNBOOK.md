@@ -78,7 +78,10 @@ Prad's verdict, so check this section for his answer before treating it as final
   `node render.js frames <dir> <0..3> 900 4` four times over, and join with ffmpeg.
 - The container has no graphics card, so 3D is slow. Get stills right before rendering.
 - Averaging several sub-frames per frame gives the motion blur and depth of field. Fast
-  moves need 10 to 14 or the blur turns into visible steps.
+  moves need 10 to 18 or the blur turns into visible steps, above all in the first second.
+- The sample is `video/2026-12-29-claude-90-invoices-sample.mp4` (30s, 19.2 MB). It is not
+  published. It used about 5 Higgsfield credits, for the music. The render took about 10
+  minutes. Two-pass at 4.9 Mbit/s keeps it under the 20 MB limit.
 
 **Tools that turned out to work**
 - faster-whisper runs in the Higgsfield sandbox (`sandbox_exec`): real word timings for
