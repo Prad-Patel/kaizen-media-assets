@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Kaizen Inter", sans-serif; color: var(--navy, #0A1628); }
+    .c-title { position: absolute; left: 80px; right: 150px; top: 190px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 68px; line-height: 1.06; letter-spacing: -.02em; }
+    #c-t2, #c-g1, #c-g2 { opacity: 0; }
+    #c-card { position: absolute; left: 80px; width: 840px; top: 380px; height: 690px; background: #fff; border-radius: 30px; box-shadow: 0 14px 36px rgba(10,22,40,.10); }
+    #c-lab { position: absolute; left: 116px; top: 404px; font-size: 30px; font-weight: 600; color: #3B4A63; }
+    #c-zero { position: absolute; left: 104px; width: 792px; top: 940px; height: 3px; background: #0A1628; }
+    .bar { position: absolute; width: 44px; border-radius: 6px; }
+    .wk { position: absolute; width: 58px; top: 952px; text-align: center; font-size: 28px; font-weight: 600; color: #3B4A63; }
+    .tag { position: absolute; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 60px; line-height: 1; letter-spacing: -.02em; color: #fff; padding: 14px 22px; border-radius: 18px; }
+    #c-src { position: absolute; left: 80px; right: 150px; top: 1096px; font-size: 30px; line-height: 1.35; font-weight: 600; color: #3B4A63; }
+  </style>
+  <div id="root" data-composition-id="chart" data-width="1080" data-height="1920">
+    <div class="c-title" id="c-t1">Week 5 ends <span style="color:#D93A3F">&pound;700 overdrawn.</span></div>
+    <div class="c-title" id="c-t2">Paid 2 weeks sooner: <span style="color:#0B8F6C">&pound;2,100 in the bank.</span></div>
+    <div id="c-card"></div>
+    <div id="c-lab">Bank balance at the end of each week</div>
+    <div class="bar" id="b1" style="left:112px;top:659px;height:281px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:105px">1</div>
+    <div class="bar" id="b2" style="left:172px;top:573px;height:367px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:165px">2</div>
+    <div class="bar" id="b3" style="left:232px;top:488px;height:452px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:225px">3</div>
+    <div class="bar" id="b4" style="left:292px;top:729px;height:211px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:285px">4</div>
+    <div class="bar" id="b5" style="left:352px;top:940px;height:55px;background:#D93A3F;transform-origin:50% 0%"></div>
+    <div class="bar" id="b6" style="left:412px;top:690px;height:250px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:405px">6</div>
+    <div class="bar" id="b7" style="left:472px;top:605px;height:335px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:465px">7</div>
+    <div class="bar" id="b8" style="left:532px;top:846px;height:94px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:525px">8</div>
+    <div class="bar" id="b9" style="left:592px;top:846px;height:94px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:585px">9</div>
+    <div class="bar" id="b10" style="left:652px;top:761px;height:179px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:645px">10</div>
+    <div class="bar" id="b11" style="left:712px;top:675px;height:265px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:705px">11</div>
+    <div class="bar" id="b12" style="left:772px;top:917px;height:23px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:765px">12</div>
+    <div class="bar" id="b13" style="left:832px;top:917px;height:23px;background:#2E7CF6;transform-origin:50% 100%"></div>
+    <div class="wk" style="left:825px">13</div>
+    <div class="wk" id="w5" style="left:345px;top:1006px">5</div>
+    <div class="bar" id="n4" style="left:292px;top:511px;height:218px;background:#0E8F6B;transform-origin:50% 100%"></div>
+    <div class="bar" id="n5" style="left:352px;top:776px;height:164px;background:#0E8F6B;transform-origin:50% 100%"></div>
+    <div id="c-zero"></div>
+    <div class="tag" id="c-g1" style="left:404px;top:478px;background:#D93A3F">VAT + rent</div>
+    <div class="tag" id="c-g2" style="left:404px;top:478px;background:#0E8F6B">1 invoice moved</div>
+    <div id="c-src">Made-up example. Use your own numbers.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const old = ["#b1","#b2","#b3","#b4","#b6","#b7","#b8","#b9","#b10","#b11","#b12","#b13"];
+    tl.fromTo(["#c-card", "#c-lab", "#c-zero", ".wk", "#c-src"], { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 0.05);
+    tl.fromTo(old, { scaleY: 0 }, { scaleY: 1, duration: 0.45, ease: "power3.out", stagger: 0.05 }, 0.2);
+    tl.fromTo("#c-t1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 0.05);
+    tl.fromTo("#b5", { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: "back.out(2)" }, 1.5);
+    tl.to(old, { opacity: 0.35, duration: 0.3 }, 1.6);
+    tl.fromTo("#c-g1", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 4.5);
+    tl.to("#c-g1", { opacity: 0, duration: 0.2 }, 6.6);
+    tl.fromTo("#c-g2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 7.0);
+    tl.to("#b4", { opacity: 1, duration: 0.2 }, 7.4);
+    tl.fromTo("#n4", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: "power3.out" }, 7.5);
+    tl.to("#c-t1", { opacity: 0, duration: 0.2 }, 8.8);
+    tl.to("#b5", { scaleY: 0, duration: 0.25, ease: "power2.in" }, 8.8);
+    tl.fromTo("#n5", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "back.out(1.6)" }, 9.05);
+    tl.fromTo("#c-t2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 9.0);
+    tl.to(old, { opacity: 1, duration: 0.4 }, 10.4);
+    tl.to(["#c-t2", "#c-card", "#c-lab", "#c-zero", ".wk", ".bar", "#c-g2", "#c-src"], { opacity: 0, duration: 0.2, ease: "power3.in" }, 12.65);
+    window.__timelines["chart"] = tl;
+  </script>
+</template>

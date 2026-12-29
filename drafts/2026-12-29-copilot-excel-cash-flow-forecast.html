@@ -1,0 +1,82 @@
+<p>Most cash problems are visible weeks before they arrive. The rent date is fixed, the VAT date is fixed, payday is fixed, and you know roughly when your customers pay. The trouble is that the dates live in your head, your inbox and three different apps, so nobody lines them up until the week the bank balance goes red.</p>
+
+<p>Copilot in Excel can line them up for you. Give it one plain list of what is coming in and what is going out, and it can build a 13-week cash flow forecast, draw the chart and point at the week that needs your attention. Allow about 20 minutes: ten to write the list, five for Copilot and five to check it. Here is how we would do it, with the prompt to paste.</p>
+
+<h2>Check whether you already have Copilot in Excel</h2>
+
+<p>Before you buy anything, look at the plan you are on. Microsoft's <a href="https://support.microsoft.com/en-us/office/frequently-asked-questions-about-copilot-in-excel-7a13758f-d61e-4a56-8440-f2c9a07802ec" target="_blank" rel="noopener">Copilot in Excel FAQ</a> says it works with any one of these:</p>
+
+<ul>
+<li>A Microsoft 365 business subscription that is eligible for Copilot Chat. You get standard access, labelled "Basic", without paying for the Copilot add-on.</li>
+<li>The paid Copilot add-on, labelled "Premium", which gives you priority access.</li>
+<li>Microsoft 365 Premium, or a Personal or Family plan that comes with AI credits.</li>
+</ul>
+
+<p>Open a workbook and look for the Copilot icon in the lower-right corner. If it is there, try this job on what you have first. If you do decide to pay, Microsoft's <a href="https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing" target="_blank" rel="noopener">UK pricing page</a> lists Copilot Business at £16.10 per user a month before VAT, on a yearly commitment. It was discounted to £13.80 for the first year when we checked on 29 December 2026, in an offer due to end on 31 December.</p>
+
+<h2>Step 1: Write one plain list</h2>
+
+<p>Open a blank workbook and make five columns: what it is, in or out, amount, date, and how often it repeats. Then fill it in from your bank app, your unpaid invoices and your diary. It does not need to be pretty.</p>
+
+<ul>
+<li><strong>Your bank balance today.</strong> Put it at the top, on its own line.</li>
+<li><strong>Money in.</strong> Regular takings, plus each unpaid invoice on the date you honestly expect the money. If a customer always pays two weeks late, use the late date.</li>
+<li><strong>Money out.</strong> Wages, rent, suppliers, loan payments, insurance and your own drawings.</li>
+<li><strong>The big irregular ones.</strong> VAT is the classic. For most quarterly returns the money is due <a href="https://www.gov.uk/submit-vat-return" target="_blank" rel="noopener">one calendar month and seven days</a> after the period ends, so a quarter ending 31 December means a bill by 7 February.</li>
+</ul>
+
+<p>Save the file to OneDrive. That way you also have Version History if you want to go back to an earlier copy.</p>
+
+<h2>Step 2: Paste the prompt</h2>
+
+<p>Click the Copilot icon. On Windows, Mac and the web it opens in edit mode, which means it works directly in your spreadsheet. On a phone or tablet the options are more limited, so do this one at a computer.</p>
+
+<p><strong>The simple prompt.</strong> Change the date and the £1,000 to suit you:</p>
+
+<blockquote><p>Use the list in this workbook to build a 13-week cash flow forecast starting Monday 4 January 2027, with a closing bank balance for each week. Highlight any week that ends below £1,000 and add a chart. Then tell me which week is the tightest and what is causing it.</p></blockquote>
+
+<p>The last sentence is the one that earns its keep. A table of numbers still leaves you to do the thinking. Asking for the tightest week, and the reason, gives you something to act on.</p>
+
+<p><strong>The detailed prompt.</strong> For a forecast you can update every week and show to your accountant or your bank, use this one:</p>
+
+<blockquote>
+<p><strong>Role and goal:</strong> You are a careful finance assistant for a small UK business. Build a 13-week cash flow forecast in this workbook that shows when money actually reaches and leaves my bank account.</p>
+<p><strong>My business:</strong> [what you do, how many staff, and whether you are VAT registered]</p>
+<p><strong>Starting point:</strong> My bank balance is [£ amount] on [date]. Week 1 starts on Monday [date].</p>
+<p><strong>My list:</strong> The money in and out is on the sheet called [sheet name].</p>
+<p><strong>My safety level:</strong> I want at least [£ amount] in the bank at the end of every week.</p>
+<p><strong>Hard rules:</strong> Leave my original list exactly as it is and build on new sheets. Use live formulas that point back to my list, never typed-in totals. Put each item in the week the cash moves, not the week it was invoiced. Do not invent, round or leave out any amount. If a date or figure is missing or looks wrong, list it as a question and do not fill it in for me.</p>
+<p><strong>Preferences:</strong> Weeks across the top, starting on Mondays. Pounds with no pence. Red for any week below my safety level.</p>
+<p><strong>Output layout:</strong> Three new sheets. (1) Forecast: opening balance, each type of money in, total in, each type of money out, total out, closing balance. (2) Chart: closing balance by week, with my safety level as a line. (3) What if: a copy of the forecast where I can move the date of any invoice or bill and see the new closing balances. Then tell me the three tightest weeks, what causes each one, and which single change would help most.</p>
+<p><strong>Before you start:</strong> Ask me up to five questions about anything that would change the result. Do not guess.</p>
+</blockquote>
+
+<p>Why it is built this way: live formulas mean the forecast updates when your list does, so you are not starting again next week. Keeping your list untouched gives you something to check against. And the "what if" sheet is where the forecast starts being useful, because it lets you test a fix before you pick up the phone.</p>
+
+<h2>What it could show you</h2>
+
+<p>Here is an example we made up, so swap in your own numbers. A small shop starts January with £2,500 in the bank. It takes £1,700 a week and spends £600 a week with suppliers. Wages of £4,200 go out in the last week of the month, and rent of £1,100 on the first. One customer owes £2,800 and is expected to pay in week 6.</p>
+
+<p>For a month it looks comfortable. Week 3 ends with £5,800 in the bank. Then wages go out, and in week 5, the first week of February, the rent and a £3,400 VAT bill land together. That week ends <strong>£700 overdrawn</strong>, and the £2,800 that would have covered it arrives a week later.</p>
+
+<p>Now move one thing. If that customer pays two weeks sooner, in week 4, the same week 5 ends with <strong>£2,100 in the bank</strong>. The sales and the bills have not changed, only the date of one payment. Seen in early January, that is a friendly phone call. Found out on the day, it is an overdraft.</p>
+
+<p>The same forecast shows a second tight spot at the end of March, when the balance falls to £300. It is still above zero, but it is worth knowing before you order new stock.</p>
+
+<h2>Step 3: Check it before you rely on it</h2>
+
+<p>Copilot can get things wrong, and Microsoft itself says to avoid using it for decisions in sensitive areas such as finance. Treat it as the thing that builds the spreadsheet, and keep the decisions for you and your accountant. Three quick checks catch most problems:</p>
+
+<ol>
+<li>Add up one week by hand: opening balance, plus money in, minus money out. It should match the closing balance.</li>
+<li>Click on a few totals and make sure you see a formula, not a typed number.</li>
+<li>Count the rows in your list and check the big ones, such as VAT, wages and rent, have each landed in the right week.</li>
+</ol>
+
+<p>Copilot's changes go straight into the workbook. According to Microsoft's <a href="https://support.microsoft.com/en-us/office/edit-with-copilot-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a" target="_blank" rel="noopener">getting started guide</a>, you can select "Review edits" under its reply to see what changed and undo it. That button is still being rolled out, so you may not have it yet.</p>
+
+<h2>Five minutes every Monday</h2>
+
+<p>A forecast goes stale quickly. Each Monday, update the bank balance, change the date on anything that has slipped and look at the next few weeks. If a red week appears, you have time to chase an invoice, ask a supplier for longer or hold off on a purchase.</p>
+
+<p>Start with the list today, even if it only has ten lines on it. If you would like help turning this into something that updates itself from your accounts software, our free 30 minute AI audit is a good place to begin.</p>
