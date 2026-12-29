@@ -39,8 +39,16 @@ The topic and hook rule below still holds.
   after that, we're just doing this new style". So no carousels, slide videos or hybrid
   videos from then on, and no Wednesday LinkedIn carousel.
 - **Four videos a week**: Monday, Wednesday, Friday, Sunday.
-- **The tax video is Monday 4 January's post.** He approved the video. He has not seen
-  the blog, captions, covers or reply message yet, so nothing goes out until he does.
+- **The tax video is Monday 4 January's post.** He approved the video. The blog, captions,
+  covers and TAX replies were made on 2026-12-29 and sent to him. Nothing goes out until
+  he approves them (status below).
+- **All eight topics in the table below**, on 2026-12-29: "perfect! looks good. Happy to
+  proceed with that." He hadn't followed the first version because the lines were too
+  clever, so say every topic as the plain question the owner would ask.
+- **The blog keeps its look**: "let's keep the same style for consistency". So the article
+  format and the illustrated 3:2 Gemini cover stay as they were, on the blog and Google
+  Business. The 3D look is for social: a 4:5 frame rendered from the film's own scene, for
+  X and as the reel and TikTok cover.
 - **Sam and Kai as a Sunday series**, on trial. Kai stays locked to design D1.
 - **A cap of 1,000 Higgsfield credits a month** for these videos. The balance is
   shared with his other projects, so log what each video used.
@@ -48,19 +56,25 @@ The topic and hook rule below still holds.
 
 **The two-week plan** is at https://claude.ai/artifact/1qgLWudaMyv94TK4TiNZUp (private to
 him). It replaces the topics in the 28 December plan, because six of those seven were
-already posted between October and December. **Sent to him on 2026-12-29. Everything in it
-except the tax video is waiting for his OK**, so check here for his answer first.
+already posted between October and December. **Topics and dates approved 2026-12-29.** Each
+finished package still needs his yes before it goes out.
 
-| Post | Build | Opening line | Keyword |
-|---|---|---|---|
-| Mon 4 Jan | Wed 30 Dec (film done) | Don't ask AI to do your tax return. Ask it what you've missed | TAX |
-| Wed 6 Jan | Thu 31 Dec | Your busiest job could be your worst paid | RATE |
-| Fri 8 Jan | Sat 2 Jan | Nobody ever filmed this video (how the tax film was made) | MAKE |
-| Sun 10 Jan | Mon 4 Jan | Sam's not too dear. He's too slow | QUOTE |
-| Mon 11 Jan | Tue 5 Jan | Paid late? You're owed at least £40 each time | LATE |
-| Wed 13 Jan | Thu 7 Jan | Your reviews sell you better than you do | REVIEWS |
-| Fri 15 Jan | Sat 9 Jan | Three builders priced three different jobs | PLAN |
-| Sun 17 Jan | Mon 11 Jan | "Can you just..." cost Sam £285 | EXTRAS |
+| Post | Build | The question it answers | What the viewer learns | Keyword |
+|---|---|---|---|---|
+| Mon 4 Jan | made 29 Dec | What have I missed on my tax return? | Don't ask AI to do it, ask what you've missed | TAX |
+| Wed 6 Jan | Thu 31 Dec | Which of my jobs actually make money? | A gardener's hedge jobs earn £22 an hour, patios £52 | RATE |
+| Fri 8 Jan | Sat 2 Jan | How did we make Monday's video? | Nobody filmed it | MAKE |
+| Sun 10 Jan | Mon 4 Jan | Why am I losing quotes? | Sam isn't too expensive, he replies too slowly | QUOTE |
+| Mon 11 Jan | Tue 5 Jan | What am I owed for late payments? | At least £40 for each late invoice | LATE |
+| Wed 13 Jan | Thu 7 Jan | What do my customers love that my website doesn't mention? | A dog groomer's reviews say it for her | REVIEWS |
+| Fri 15 Jan | Sat 9 Jan | Why do builders' quotes vary so much? | They each priced a different job | PLAN |
+| Sun 17 Jan | Mon 11 Jan | How much work am I doing for free? | "Can you just..." cost Sam £285 | EXTRAS |
+
+**Monday 4 January package: MADE, WAITING FOR HIS APPROVAL (2026-12-29).** Files:
+`drafts/2026-12-29-tax-return-what-have-i-missed.html` and `-captions.md`,
+`image/2026-12-29-tax-return-what-have-i-missed-3x2.jpg` and `-4x5.jpg`,
+`video/2026-12-29-tax-what-have-i-missed.mp4`. If this still says waiting, the 30 December
+run sends it to him again and stops. Don't remake it.
 
 Prompts, test results and the facts still to check for each one are in
 `drafts/2026-12-29-two-week-tests/results.md`. Opening-frame mock-ups are beside it. Give
@@ -71,8 +85,8 @@ each video its own ground colour and its own 3D story. Don't reuse the flying pa
   prompt, captions, covers and the keyword reply. Send it to Prad and stop. No old-style
   daily post. The 27 December (Google Vids) and 29 December (Copilot in Excel) drafts stay
   unpublished unless he asks for them.
-- **On 30 December** the film is finished (`video/2026-12-29-tax-what-have-i-missed.mp4`).
-  Make the rest from `drafts/2026-12-29-tax-what-have-i-missed.md`.
+- **On 30 December** Monday's package is already made (see above). If he has approved it,
+  start 6 January's film.
 - **When he approves in that session**, schedule the Zernio posts for the post date. The
   n8n publisher can't schedule, so the blog and Google Business post go live straight away.
 - **On other days**, check that scheduled posts went out, and stop. No build on 1 January.
@@ -84,7 +98,8 @@ each video its own ground colour and its own 3D story. Don't reuse the flying pa
 - **Keyword replies:** Zernio comment automations. Instagram can send a DM (the WEBSITE
   offer already does). TikTok and LinkedIn can only reply publicly. X can't do it. Show
   Prad the wording and get his yes before creating one. Bind it to the post with `post_id`
-  and use `match_mode: word`.
+  and use `match_mode: word`. A TikTok comment holds 150 characters, so its reply points
+  to the blog. An Instagram message has room for the simple prompt and the link.
 - **Needed from Prad:** a one-minute recording of the extension planner by Friday 8 January,
   from the plain house to the finished extension turning round.
 - **Check results** after 10 January and on Monday 18 January.
