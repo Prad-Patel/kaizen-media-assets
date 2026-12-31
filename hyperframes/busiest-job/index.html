@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Which jobs actually pay?</title>
+<style>
+@font-face{font-family:SG;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0}html,body{background:#12A06F}body{width:1080px;height:1920px;overflow:hidden;font-family:IN;color:#0A1628}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+#root>div{position:absolute}
+#cap{left:60px;right:60px;top:1160px;text-align:center;font:800 84px/1.06 IN;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:15px #0A1628;paint-order:stroke fill;stroke-linejoin:round}
+#cap span{display:inline-block;margin:0 .12em}
+#ui{inset:0;background:rgba(3,71,47,.74);overflow:hidden}#ui>*{position:absolute}
+.card{left:84px;width:912px;border-radius:56px;background:#fff;box-shadow:0 50px 120px rgba(4,20,60,.5)}
+#box{top:270px;padding:44px 50px 144px;font:600 56px/1.32 IN;min-height:700px}
+#box mark{background:#C9F5E6;color:inherit;border-radius:10px;padding:2px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#send{position:absolute;right:38px;bottom:36px;width:96px;height:96px;border-radius:50%;background:#2673F2;display:grid;place-items:center}#send svg{width:46px}
+#who{left:96px;top:176px;font:700 60px SG;color:#fff}.tag{left:96px;font:600 28px IN;color:#D8FFE9}
+#att{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:34px}#att b{background:#EDF1F7;border-radius:24px;font:600 36px/84px IN;padding:0 20px;display:flex;align-items:center;gap:16px;white-space:nowrap;color:#0A1628}#att i{width:40px;height:48px;border-radius:9px;flex:none}
+#sum{left:44px;right:44px;top:0;height:344px;background:#0A1628;border-radius:0 0 44px 44px;padding:180px 46px 30px;color:#fff;font:700 104px/1 SG;letter-spacing:-.03em;display:flex;align-items:center;gap:24px;box-shadow:0 24px 60px rgba(4,20,60,.4)}#sum small{font:600 34px/1.2 IN;letter-spacing:0;color:#5CF2C6}
+#kpi{left:44px;right:44px;top:0;height:352px;background:#0A1628;border-radius:0 0 44px 44px;padding:176px 50px 0;color:#fff;display:flex;justify-content:space-between;box-shadow:0 24px 60px rgba(4,20,60,.4)}#kpi b{display:block;font:700 92px/1 SG;letter-spacing:-.03em;white-space:nowrap}#kpi small{display:block;font:600 32px/1.2 IN;color:#9FD9C2;margin-bottom:8px}#kpi div:last-child{text-align:right}
+#head{left:0;right:0;top:170px;text-align:center;font:700 84px/1.02 SG;color:#fff}
+.note{left:70px;right:70px;text-align:center;font:600 31px/1.36 IN;color:#fff}
+#com{left:100px;width:880px;top:948px;height:170px;border-radius:85px;background:#fff;box-shadow:0 30px 70px rgba(4,20,60,.35);display:flex;align-items:center;gap:26px;padding:0 34px}
+#com i{width:104px;height:104px;border-radius:50%;background:#34D3A6;flex:none;display:grid;place-items:center;font:700 52px SG;color:#0A1628}#com b{font:700 82px SG;letter-spacing:.01em}#com u{position:absolute;right:40px;text-decoration:none;font:700 44px SG;color:#2673F2}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="48" data-width="1080" data-height="1920">
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="kpi"><div><small>His time on one hedge</small><b id="k1"></b></div><div><small>Which works out at</small><b id="k2"></b></div></div>
+<div id="head"></div>
+<div id="n1" class="note"></div>
+<div id="ui"><div id="who">New chat</div>
+<div id="box" class="card"><div id="att"></div><span id="txt"></span><div id="send"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div>
+<div class="tag" id="tag" style="top:1290px;left:60px;right:60px;text-align:center;font-size:32px;line-height:1.36;color:#fff">Dan and his records are made up.<br>The answer is Claude's own.</div></div>
+<div id="com"><i>D</i><b></b><u>Post</u></div>
+<div id="cap"></div>
+</div>
+<script type="module">
+import * as F from './film.js';
+import TM from './timing.js';
+const {B,p,E,cl,mix}=F,$=i=>document.getElementById(i),lin=k=>k;
+const PROMPT=[["This is every job I did last year, what I charged and how long it took, including driving. ",0],['Which jobs actually pay',1],[', and ',0],['what am I getting wrong?',1]],LEN=PROMPT.reduce((n,x)=>n+x[0].length,0);
+const G="Your busiest job|could be your|worst paid|Dan's a gardener|Last year|he did 154 jobs|and 61 of them|were hedges|So he gave|Claude the|whole list|and asked|which jobs|actually pay?|Patios made him|£52 an hour|Fences £49|Lawns £38|And hedges?|£22|Because it's|not just|the cutting|it's the|drive there|the trip|to the tip|and the|drive home|That's over|four hours|of his day|for £94|A patio|takes him|just as long|and pays £222|So Claude said|charge £145|for a hedge|Even if a third|of them say no|Dan takes the|same money|and gets|90 hours back|Comment RATE|and we'll|send you|the prompt".split('|').map(x=>x.split(' '));
+const groups=[];{let i=0;for(const g of G){const w=TM.words.slice(i,i+g.length);g.forEach((x,k)=>{if(!w[k]||w[k][0]!==x)throw Error('caption mismatch at '+x)});groups.push(w);i+=g.length}if(i!==TM.words.length)throw Error('captions stop early')}
+groups.forEach((g,i)=>{g.a=g[0][1]-.04;const nx=groups[i+1];g.z=Math.min(nx?nx[0][1]-.04:1e9,g.at(-1)[2]+.35)});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),vis=(e,k)=>{e.style.opacity=k;e.style.visibility=k>.001?'visible':'hidden'};
+$('att').style.gridTemplateColumns='1fr';$('att').innerHTML='<b><i style="background:#0B8F6C"></i>jobs-2026.csv</b>';
+const NOTES=[[B.col[0],B.day-.1,'Before fuel, tip fees and materials.<br>Example records. Figures from Claude\'s real answer.',1700],[B.top+.6,B.field-.3,'Averages for one job, door to door.',1720],[B.flip+.5,B.cta-.2,'£145 is Claude\'s suggestion. 61 hedges at £94, or 40 at £145.<br>Example only, not a promise.',1660]];
+function dom(t){
+  const g=groups.find(g=>t>=g.a&&t<g.z);
+  if(g)$('cap').innerHTML=g.map(w=>{const k=p(t,w[1]-.05,w[1]+.13,E.back),on=t>=w[1]-.04&&t<w[2]+.05;return `<span style="opacity:${t<w[1]-.05?0:1};transform:translateY(${(1-k)*26}px) scale(${.7+.3*k+(on?.05:0)});color:${on?'#FFD84D':'#fff'}">${esc(w[0])}</span>`}).join(' ');
+  vis($('cap'),g?1:0);$('cap').style.top=(t<B.gar?1240:t<B.chat?1480:t<B.open?1130:t<B.day?1540:t<B.top?1440:t<B.field?1575:t<B.back?1340:t<B.cta?1480:1330)+'px';
+  const ui=t>B.chat-.02&&t<B.open+.32,bl=t>B.chat-.05&&t<B.open?20*p(t,B.chat-.05,B.chat+.3):0;$('gl').style.filter=bl>.1?`blur(${bl}px)`:'none';
+  vis($('ui'),ui?p(t,B.chat-.02,B.chat+.2,E.sm)*(1-p(t,B.open+.02,B.open+.32,E.sm)):0);
+  if(ui){const n=Math.floor(LEN*p(t,B.type0,B.type1,lin));let c=n,h='';for(const[s,m]of PROMPT){const v=s.slice(0,Math.max(0,c));c-=s.length;if(v)h+=m?`<mark>${esc(v)}</mark>`:esc(v)}
+    $('txt').innerHTML=h+`<span style="border-left:5px solid #2673F2;margin-left:3px;opacity:${t<B.type1||Math.floor(t*3)%2?1:0}"></span>`;[...$('att').children].forEach((e,i)=>{const k=p(t,B.chat+.12+i*.07,B.chat+.42+i*.07,E.back);e.style.transform=`scale(${Math.max(.001,k)})`});
+    const bk=p(t,B.chat,B.chat+.5,E.back),press=p(t,B.click-.1,B.click,E.in)-p(t,B.click,B.click+.1),z=p(t,B.click+.04,B.open,E.in);$('box').style.transform=`translateY(${(1-bk)*340}px) scale(${.84+.14*bk+.02*p(t,B.type0,B.click,E.sm)})`;$('who').style.opacity=p(t,B.chat+.15,B.chat+.4);$('send').style.transform=`scale(${1-.18*press+z*38})`;$('send').style.background=z>0?'#12A06F':'#2673F2';$('send').querySelector('svg').style.opacity=1-p(t,B.click,B.click+.1);$('tag').style.opacity=p(t,B.chat+.5,B.chat+.8)*(1-z)}
+  const h=t>B.open+.4&&t<B.day-.1?p(t,B.open+.4,B.open+.75,E.back)*(1-p(t,B.day-.35,B.day-.12,E.in)):0;vis($('head'),cl(h*1.5));$('head').innerHTML='£ an hour,<br>door to door';$('head').style.transform=`translateY(${(1-h)*-90}px)`;
+  const kk=p(t,B.day+.12,B.day+.45,E.back)*(1-p(t,B.pat-.35,B.pat-.1,E.in));vis($('kpi'),cl(kk*2));if(kk>0){const m=Math.min(F.DAYH,Math.max(F.HEDGE.site*p(t,B.day+.4,B.seg[0]+1.2,lin),-F.clock(t)/5)),mm=Math.round(m*60),r=m<F.HEDGE.site-.01?null:Math.round(F.HEDGE.price/m);$('k1').textContent=`${Math.floor(mm/60)}h ${String(mm%60).padStart(2,'0')}m`;$('k2').textContent=r?`£${r} an hour`:'cutting...';$('k2').style.color=r&&r<30?'#FF7A80':'#fff';$('kpi').style.transform=`translateY(${(1-kk)*-280}px)`}
+  const n=NOTES.find(n=>t>n[0]&&t<n[1]);vis($('n1'),n?p(t,n[0],n[0]+.3)*(1-p(t,n[1]-.25,n[1])):0);if(n){$('n1').innerHTML=n[2];$('n1').style.top=n[3]+'px'}
+  const ck=p(t,B.word-.25,B.word+.2,E.back)*(1-p(t,B.lens,B.lens+.25,E.in));vis($('com'),cl(ck*2));if(ck>0){const n=Math.floor(4.99*p(t,B.word+.02,B.word+.45,lin));$('com').querySelector('b').innerHTML='RATE'.slice(0,n)+`<span style="border-left:6px solid #2673F2;margin-left:6px;opacity:${Math.floor(t*2.5)%2}"></span>`;$('com').style.transform=`translateY(${(1-ck)*160}px) scale(${.8+.2*ck})`}
+}
+function renderAt(t){t=cl(t,0,B.end-.0001);F.render(t);dom(t)}
+await F.init($('gl'));renderAt(0);window.__ready=true;window.__renderAt=renderAt;window.__film=F;
+window.addEventListener('hf-seek',e=>renderAt(e.detail.time));
+</script></body></html>

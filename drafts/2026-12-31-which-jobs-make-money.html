@@ -1,0 +1,118 @@
+<p>The job you do most could be the one that pays you least. To find out, give Claude a list of last year's jobs, with what you charged and how long each one really took, and ask which ones actually pay. When we tried it on a made-up gardener's records, his most common job turned out to earn £22 an hour. His rarest earned £52.</p>
+
+<p>He'd never have guessed, because he was looking at the price of each job. Nobody sees the drive, the queue at the tip and the drive home on an invoice.</p>
+
+<h2>What we gave Claude</h2>
+
+<p>We made up a gardener called Dan and gave him a year of work: 154 jobs, each with the date, the type of job, the price, the hours on site, the hours driving and the hours at the tip. Then we pasted in the simple prompt below, with one line saying what he does. We didn't hint at what might be wrong.</p>
+
+<p>We've asked twice, in separate chats and slightly different words. The figures came back the same both times. Here's what each type of job earned per hour, door to door:</p>
+
+<table>
+<thead><tr><th>Job</th><th>How many</th><th>Average price</th><th>Average time</th><th>Per hour</th></tr></thead>
+<tbody>
+<tr><td>Patio cleaning</td><td>12</td><td>£222</td><td>4.2 hours</td><td>£52.50</td></tr>
+<tr><td>Fence repair</td><td>15</td><td>£178</td><td>3.6 hours</td><td>£48.85</td></tr>
+<tr><td>Lawn mowing</td><td>44</td><td>£35</td><td>0.9 hours</td><td>£37.73</td></tr>
+<tr><td>Border tidy</td><td>22</td><td>£110</td><td>3.2 hours</td><td>£33.96</td></tr>
+<tr><td>Hedge cutting</td><td>61</td><td>£94</td><td>4.2 hours</td><td>£22.24</td></tr>
+</tbody>
+</table>
+
+<p>That's before fuel, tip fees and materials, because Dan's list didn't include them. Hedges took up 54% of his working hours and brought in 38% of his money.</p>
+
+<h2>Why the busiest job was the worst paid</h2>
+
+<p>An average hedge took Dan about 2 hours 40 minutes to cut. For £94, that looks like £35 an hour, which sounds fine. Checkatrade's 2026 guide puts <a href="https://www.checkatrade.com/blog/cost-guides/garden-maintenance-cost/" target="_blank" rel="noopener">hedge cutting at £25 an hour on average</a>, so he'd have every reason to think he was doing well.</p>
+
+<p>Then add about 40 minutes of driving and nearly an hour at the tip. The same £94 now covers 4 hours 14 minutes, and £35 an hour becomes £22.</p>
+
+<p>A patio takes him just as long and pays £222. Dan spent the year hunting for more hedges when he needed more patios.</p>
+
+<h2>The answer was better than "put your prices up"</h2>
+
+<p>Claude suggested charging about £145 to £150 for a hedge, which brings it in line with his other regular work. Most people's first thought is that they'd lose customers. So Claude worked out how many he could afford to lose.</p>
+
+<ul>
+<li><strong>Last year:</strong> 61 hedges at about £94 each brought in £5,744 and took 258 hours.</li>
+<li><strong>At £145:</strong> 40 hedges would bring in £5,800 and take about 169 hours.</li>
+</ul>
+
+<p>A third of his hedge customers could say no and Dan would take the same money, with about 90 hours back. That's more than two full working weeks to fill with patios, or not fill at all.</p>
+
+<p>We checked those sums ourselves and they're right. It's an example, though, and we can't tell you how many of your customers would stay. Try a new price on new enquiries first.</p>
+
+<p>Claude also came up with a cheaper option for anyone who says no: leave the cuttings in the customer's green bin or compost heap and skip the tip. By its sums, about £115 to £120 without the tip run still earns Dan around £35 an hour.</p>
+
+<h2>How to do it with your own jobs</h2>
+
+<ol>
+<li><strong>Make a list.</strong> One line per job: date, type of job, what you charged. Your invoices or bank statement will give you most of it.</li>
+<li><strong>Add the time, all of it.</strong> Hours on site, driving, picking up materials, tip runs. Your calendar and your phone's map history can help you remember.</li>
+<li><strong>Keep the job names simple.</strong> Five or six types is plenty. "Hedge, front, Mrs P" and "hedge trim" should both just say "hedge".</li>
+<li><strong>Take out the names.</strong> Claude doesn't need customers' names, addresses or phone numbers to do this.</li>
+<li><strong>Upload it and paste in the prompt.</strong> A spreadsheet or <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" target="_blank" rel="noopener">CSV file works</a>. ChatGPT and Gemini can do the same job.</li>
+</ol>
+
+<p>Never written any of this down? Start with your last 20 jobs and your best guess at the times. Then keep a proper note for the next month and run it again.</p>
+
+<h2>The simple prompt</h2>
+
+<blockquote><p>"This is every job I did last year, with what I charged and how long it took, including driving. Which jobs actually pay, and what am I getting wrong? Show me what each type of job earns per hour, door to door."</p></blockquote>
+
+<p>"Door to door" matters most. Without it, you'll probably get the flattering number.</p>
+
+<h2>The detailed prompt</h2>
+
+<p>Use this one if you want prices you can start quoting. Fill in the brackets first.</p>
+
+<pre><code>YOUR JOB
+You are helping me work out which types of job make me money and
+what to charge for the ones that don't.
+
+ABOUT MY BUSINESS (fill in)
+- What I do and where: [ ]
+- Hours I want to work in a week: [ ]
+- What I need to earn an hour before tax: [ ]
+- Rough cost of fuel per mile, tip fees, materials: [ ]
+- Jobs I'd happily do less of, and jobs I'd like more of: [ ]
+
+WHAT I'VE UPLOADED
+A list of jobs with the date, type, price and the time each took:
+on site, driving, and anything else (tip runs, collecting materials).
+
+BEFORE YOU START
+Ask me up to five questions about anything that would change your
+answer. Do not guess.
+
+RULES
+- Count all the time, door to door, not just time on site.
+- Take off materials, fuel and fees where I've given them. If I
+  haven't, say the figures are before those costs.
+- If a type has fewer than five jobs, say the result is shaky.
+- Point out anything that looks like a mistake or a double entry.
+- Show your sums so I can check them.
+
+OUTPUT
+1. A table, best paid first: type of job, how many, average price,
+   average time door to door, pounds per hour, share of my hours,
+   share of my income.
+2. The one job I should reprice first, and why.
+3. A new price for it, and how many of those customers I could lose
+   before I'm worse off.
+4. A cheaper version I could offer to people who say no.
+5. What to say to a regular customer when the price goes up, in two
+   or three friendly sentences.</code></pre>
+
+<p>Why it's built like this: the fuel and materials line is there because a fence repair looks brilliant until you take off the panels. The "fewer than five" rule stops one lucky job from sending you the wrong way. And asking how many customers you could lose turns a scary decision into a number you can look at.</p>
+
+<h2>What to check before you change a price</h2>
+
+<ul>
+<li><strong>Your times.</strong> Everything rests on them. If you're guessing, guess high on the driving.</li>
+<li><strong>Costs that aren't in the list.</strong> Many council tips won't take trade waste, or charge for it, so tip fees can make a job like Dan's hedges look even worse.</li>
+<li><strong>Jobs that lead to other jobs.</strong> A cheap lawn every fortnight might be how you get the £220 patio. The list can't see that, but you can.</li>
+<li><strong>Long drives.</strong> One pricing guide for trades suggests <a href="https://www.trade2base.com/blog/trade-pricing-mistakes-uk" target="_blank" rel="noopener">putting travel on the quote as its own line</a> for jobs more than about 30 minutes away.</li>
+</ul>
+
+<p>Then change one price, for new customers only, and see what happens over a month. If they all say yes straight away, you were still too cheap.</p>
