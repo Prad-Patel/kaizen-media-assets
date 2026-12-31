@@ -1,6 +1,6 @@
 # Captions for Wednesday 6 January 2027 (LinkedIn day): Which of my jobs actually make money?
 
-Status: DRAFT, waiting for Prad's approval. Nothing published or scheduled.
+Status: APPROVED by Prad 2026-12-31. Blog and Google Business live, social scheduled (ids in the RUNBOOK run log).
 
 Blog title: Claude: Find Out Which of Your Jobs Actually Make Money
 Slug: claude-which-jobs-make-money

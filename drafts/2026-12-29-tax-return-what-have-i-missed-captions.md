@@ -1,6 +1,6 @@
 # Captions for Monday 4 January 2027 (LinkedIn day): What have I missed on my tax return?
 
-Status: DRAFT, waiting for Prad's approval. Nothing published or scheduled.
+Status: APPROVED by Prad 2026-12-31. Blog and Google Business live, social scheduled (ids in the RUNBOOK run log).
 
 Blog title: Claude: Find What You've Missed on Your Tax Return, and What to Ask Your Accountant
 Slug: claude-tax-return-what-have-i-missed
