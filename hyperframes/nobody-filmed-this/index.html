@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Nobody filmed this</title>
+<style>
+@font-face{font-family:SG;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(assets/fonts/inter-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0}html,body{background:#0A1628}body{width:1080px;height:1920px;overflow:hidden;font-family:IN;color:#0A1628}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;inset:0;width:1080px;height:1920px}
+#root>div{position:absolute}
+#cap{left:60px;right:60px;top:1160px;text-align:center;font:800 84px/1.06 IN;letter-spacing:-.02em;color:#fff;-webkit-text-stroke:15px #0A1628;paint-order:stroke fill;stroke-linejoin:round}
+#cap span{display:inline-block;margin:0 .12em}
+#ui{inset:0;background:rgba(8,92,68,.74);overflow:hidden}#ui>*{position:absolute}
+.card{left:84px;width:912px;border-radius:56px;background:#fff;box-shadow:0 50px 120px rgba(4,20,60,.5)}
+#box{top:270px;padding:44px 50px 144px;font:600 56px/1.32 IN;min-height:760px}
+#box mark{background:#C9F5E6;color:inherit;border-radius:10px;padding:2px 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#send{position:absolute;right:38px;bottom:36px;width:96px;height:96px;border-radius:50%;background:#2673F2;display:grid;place-items:center}#send svg{width:46px}
+#who{left:96px;top:176px;font:700 60px SG;color:#fff}.tag{left:96px;font:600 28px IN;color:#fff}
+#att{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:34px}#att b{background:#EDF1F7;border-radius:24px;font:600 36px/84px IN;padding:0 20px;display:flex;align-items:center;gap:16px;white-space:nowrap;color:#0A1628}#att i{width:40px;height:48px;border-radius:9px;flex:none}
+.note{left:70px;right:70px;text-align:center;font:600 31px/1.36 IN;color:#fff;top:1725px}
+#cnt{left:0;right:0;top:130px;text-align:center;font:700 190px/1 SG;letter-spacing:-.03em;color:#fff}#cnt small{display:block;font:600 44px/1.3 IN;letter-spacing:0;color:#5CF2C6}
+#code{left:60px;right:60px;border-radius:40px;background:#0A1628;border:3px solid #33508A;box-shadow:0 40px 90px rgba(0,0,0,.55);padding:34px 44px 42px;color:#DCE6FA;font:700 50px/1.35 'DejaVu Sans Mono',monospace;white-space:pre}#code small{display:block;font:600 34px/1.4 IN;color:#8FA6D2;margin-bottom:10px}#code mark{background:none;color:#FFD84D}#code i{display:inline-block;width:46px;height:46px;border-radius:12px;vertical-align:-7px;margin-right:12px}
+#rec{top:130px;left:0;right:0;text-align:center;font:700 62px/1 SG;color:#fff}#rec b{display:inline-flex;align-items:center;gap:22px;background:#0A1628;border-radius:60px;padding:24px 44px}#rec i{width:40px;height:40px;border-radius:50%;background:#FF4D55}
+#com{left:100px;width:880px;top:948px;height:170px;border-radius:85px;background:#fff;box-shadow:0 30px 70px rgba(4,20,60,.35);display:flex;align-items:center;gap:26px;padding:0 34px}
+#com i{width:104px;height:104px;border-radius:50%;background:#34D3A6;flex:none;display:grid;place-items:center;font:700 52px SG;color:#0A1628}#com b{font:700 82px SG;letter-spacing:.01em}#com u{position:absolute;right:40px;text-decoration:none;font:700 44px SG;color:#2673F2}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="50.5" data-width="1080" data-height="1920">
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="cnt"><span></span><small>pictures of one web page</small></div>
+<div id="code"></div>
+<div id="rec"><b><i></i>Recording</b></div>
+<div id="n1" class="note"></div>
+<div id="ui"><div id="who">New chat</div>
+<div id="box" class="card"><span id="txt"></span><div id="send"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></div></div>
+<div class="tag" id="tag" style="top:1290px;left:60px;right:60px;text-align:center;font-size:32px;line-height:1.36">Crumb &amp; Co is made up.<br>Our request, shortened to fit. The full one is on our blog.</div></div>
+<div id="com"><i>K</i><b></b><u>Post</u></div>
+<div id="cap"></div>
+</div>
+<script type="module">
+import * as F from './film.js';
+import TM from './timing.js';
+const {B,p,E,cl}=F,$=i=>document.getElementById(i),lin=k=>k;
+const PROMPT=[['Make me an animated advert as ',0],['one web page',1],[', tall like a phone screen. Crumb & Co, a bakery in Leeds. Fresh sourdough, £3.50, order by 6pm, collect at 8. ',0],['Draw everything in code.',1]],LEN=PROMPT.reduce((n,x)=>n+x[0].length,0);
+const G="Nobody filmed this|There's|no camera|no studio|and there's|definitely|no car|It's the video|we posted|on Monday|and every second|of it is|a web page|Claude wrote it|as code|The city|the road|even the|number plate|Then our|computer took|1,380|pictures|of that page|and played|them back|in order|And here's why|that's useful|If you want|a green car|you change|one line|New price|same thing|So don't|ask AI|for a video|Ask it for|a web page|that moves|We made up|a bakery|asked Claude|once|and this is|what came back|Record your|screen|while it plays|and you've got|an advert|Oh and|this voice?|Yeah|that's AI too|Comment MAKE|and we'll|send you|the prompt".split('|').map(x=>x.split(' '));
+const groups=[];{let i=0;for(const g of G){const w=TM.words.slice(i,i+g.length);g.forEach((x,k)=>{if(!w[k]||w[k][0]!==x)throw Error('caption mismatch at '+x)});groups.push(w);i+=g.length}if(i!==TM.words.length)throw Error('captions stop early')}
+groups.forEach((g,i)=>{g.a=g[0][1]-.04;const nx=groups[i+1];g.z=Math.min(nx?nx[0][1]-.04:1e9,g.at(-1)[2]+.35)});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),vis=(e,k)=>{e.style.opacity=k;e.style.visibility=k>.001?'visible':'hidden'};
+// every line of code shown is copied from the real source: tax-missed/film.js and assets/bakery-ad.html
+const sw=c=>`<i style="background:${c}"></i>`,CODE=[[B.city,B.road-.06,"The city","new T.<mark>BoxGeometry</mark>(1, 1, 1)"],[B.road,B.plate-.06,"The road","XS.push((b - 1) * <mark>8.3</mark> + ..."],[B.plate,B.burst-.1,"The number plate","text(x, <mark>'MAYA 1'</mark>, 170, 78"],[B.edit+1.5,B.price-.1,"The line that paints the car",t=>`color: ${t<B.green?sw('#FF4D55'):sw('#22C98F')}<mark>'${t<B.green-.3?'#FF4D55':t<B.green-.12?'#'+'_'.repeat(6):'#22C98F'}'</mark>`],[B.price+.05,B.txt-.2,"The line that prints the price",t=>`text(<mark>'£3.${t<B.newp-.2?50:t<B.newp-.05?'__':75}'</mark>, 0, 8, 150`]];
+const NOTES=[[B.edit+.6,B.txt-.3,'Real lines from the real files.'],[B.open+.5,B.bars-.1,"Claude's own answer, unedited. Shown a little faster.<br>Crumb & Co is a made-up bakery."]];
+function dom(t){
+  const g=groups.find(g=>t>=g.a&&t<g.z&&g!==groups[0]);
+  if(g)$('cap').innerHTML=g.map(w=>{const k=p(t,w[1]-.05,w[1]+.13,E.back),on=t>=w[1]-.04&&t<w[2]+.05;return `<span style="opacity:${t<w[1]-.05?0:1};transform:translateY(${(1-k)*26}px) scale(${.7+.3*k+(on?.05:0)});color:${on?'#FFB35C':'#fff'}">${esc(w[0])}</span>`}).join(' ');
+  vis($('cap'),g?1:0);$('cap').style.top=(t<B.tag-1?1700:t<B.wire-.3?1590:t<B.burst?1625:t<B.play?1520:t<B.edit?1625:t<B.txt-.1?1540:t<B.chat?1290:t<B.open?1480:t<B.bars?1605:t<B.cta?1300:1330)+'px';
+  const ui=t>B.chat-.02&&t<B.open+.32,bl=t>B.chat-.05&&t<B.open?20*p(t,B.chat-.05,B.chat+.3):0;$('gl').style.filter=bl>.1?`blur(${bl}px)`:'none';
+  vis($('ui'),ui?p(t,B.chat-.02,B.chat+.2,E.sm)*(1-p(t,B.open+.02,B.open+.32,E.sm)):0);
+  if(ui){const n=Math.floor(LEN*p(t,B.type0,B.type1,lin));let c=n,h='';for(const[s,m]of PROMPT){const v=s.slice(0,Math.max(0,c));c-=s.length;if(v)h+=m?`<mark>${esc(v)}</mark>`:esc(v)}
+    $('txt').innerHTML=h+`<span style="border-left:5px solid #2673F2;margin-left:3px;opacity:${t<B.type1||Math.floor(t*3)%2?1:0}"></span>`;
+    const bk=p(t,B.chat,B.chat+.5,E.back),press=p(t,B.click-.1,B.click,E.in)-p(t,B.click,B.click+.1),z=p(t,B.click+.04,B.open,E.in);$('box').style.transform=`translateY(${(1-bk)*340}px) scale(${.84+.14*bk+.02*p(t,B.type0,B.click,E.sm)})`;$('who').style.opacity=p(t,B.chat+.15,B.chat+.4);$('send').style.transform=`scale(${1-.18*press+z*38})`;$('send').style.background=z>0?'#E8731A':'#2673F2';$('send').querySelector('svg').style.opacity=1-p(t,B.click,B.click+.1);$('tag').style.opacity=p(t,B.chat+.5,B.chat+.8)*(1-z)}
+  const ck0=p(t,B.burst+.35,B.burst+.7,E.back)*(1-p(t,B.dive+.05,B.dive+.3,E.in));vis($('cnt'),cl(ck0*2));$('cnt').firstElementChild.textContent=Math.round(1380*p(t,B.burst+.3,18.55,lin)).toLocaleString('en-GB');$('cnt').style.transform=`translateY(${(1-ck0)*-120}px)`;
+  const c=CODE.find(c=>t>=c[0]-.05&&t<c[1]+.06);if(c){const k=p(t,c[0]-.05,c[0]+.22,E.back),q=p(t,c[1]-.1,c[1]+.05,E.in);$('code').innerHTML=`<small>${c[2]}</small>${typeof c[3]==='string'?c[3]:c[3](t)}`;vis($('code'),cl(k*2)*(1-q));$('code').style.top=(t<B.burst?1330:1240)+'px';$('code').style.transform=`translateY(${(1-k)*120-q*60}px) scale(${.9+.1*k}) rotate(${-1.2+(1-k)*3}deg)`}else vis($('code'),0);
+  const r=p(t,B.rec,B.rec+.3,E.back)*(1-p(t,B.ad-.1,B.ad+.1,E.in));vis($('rec'),cl(r*2));$('rec').style.transform=`scale(${.7+.3*r})`;$('rec').querySelector('i').style.opacity=Math.floor((t-B.rec)*3)%2?.25:1;
+  const n=NOTES.find(n=>t>n[0]&&t<n[1]);vis($('n1'),n?p(t,n[0],n[0]+.3)*(1-p(t,n[1]-.25,n[1])):0);if(n)$('n1').innerHTML=n[2];
+  const ck=p(t,B.word-.25,B.word+.2,E.back)*(1-p(t,B.lens,B.lens+.2,E.in));vis($('com'),cl(ck*2));if(ck>0){const n=Math.floor(4.99*p(t,B.word+.02,B.word+.45,lin));$('com').querySelector('b').innerHTML='MAKE'.slice(0,n)+`<span style="border-left:6px solid #2673F2;margin-left:6px;opacity:${Math.floor(t*2.5)%2}"></span>`;$('com').style.transform=`translateY(${(1-ck)*160}px) scale(${.8+.2*ck})`}
+}
+async function renderAt(t){t=cl(t,0,B.end-.0001);await F.prepare(t);F.render(t);dom(t)}
+await F.init($('gl'));await renderAt(0);window.__ready=true;window.__renderAt=renderAt;window.__film=F;
+window.addEventListener('hf-seek',e=>renderAt(e.detail.time));
+</script></body></html>
